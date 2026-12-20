@@ -1,0 +1,989 @@
+# UNIT 3 Permissioned Blockchain.pdf (Drive id 1fJ5406ELwuV3Pe_UiQO-7FyF7cIxhuIw) - typed PDF, text via Drive read_file_content
+UNIT-III
+
+What Is a Permissioned Blockchain?
+
+A permissioned blockchain is a distributed ledger that is not publicly accessible. It can only be accessed by users with permission. The users can only perform specific actions granted to them by the ledger administrators and are required to identify themselves through certificates or other digital means.
+
+You might consider the addition of permissioned users as an extra blockchain security system. Administrators maintain an access control layer to allow certain actions to be performed only by certain identifiable participants. Records are kept within the blockchain of who is involved in the transactions. This makes permissioned blockchains different from public blockchains.
+
+KEY TAKEAWAYS
+
+• Permissioned blockchains provide an additional level of security over typical blockchain systems like Bitcoin, as they require an access control layer.
+
+• These blockchains are favored by entities that require security, identity, and role definition within the blockchain.
+
+• Permissioned blockchains are becoming more common as businesses realize their benefits.
+
+Understanding Permissioned Blockchains
+
+A blockchain can be built and accessed in multiple ways. Some blockchains need special permissions to read, access, and write information. Others only require that you have the ability to connect and conduct work for the network. The intrinsic configuration of each blockchain controls the participants' transactions and defines the roles in which each participant can access and contribute to the blockchain.
+
+It may also include maintaining the identity of each blockchain participant on the network.
+
+Difference Between Permissionless and Permissioned Blockchains
+
+Permissioned blockchains are similar to permissionless blockchains because they use the same technologies. However, the main difference is in how they are accessed and who can access them.
+
+For example, a bank may be running a permissioned blockchain operated through a designated number of nodes internal to the bank to track money transfers. You cannot access this type of blockchain because you won't have the permissions required. In contrast, you could join a permissionless blockchain like a cryptocurrency mining network once you have downloaded the appropriate software and directed it toward the network and your wallet.
+
+Much of the inner workings of the blockchains are the same. The key differences between them are: • Enterprise vs. Public use
+
+• Decentralization
+
+• Development
+
+• Transparency
+
+Enterprise vs. Public Use
+
+Bitcoin, the most popular cryptocurrency permissionless blockchain, allows anyone to participate in the network in the capacity of a full node or a contributing miner. Anyone can take a read-only role or make legitimate changes to the blockchain, like adding a new block or maintaining a full copy of the entire blockchain.
+
+As blockchain uses grow and mature, more businesses and governments have realized the cost- saving benefits the technology introduces into an organization. As a result, permissioned blockchains have become popular among industry-level firms and enterprises, for which security, identity, and role definition are essential.
+
+For instance, a manufacturer producing a product may use a permissioned blockchain that ties into its supply chain management. The transactions on this blockchain would likely involve logistics partners, financing banks, and other vendors involved in the supply and financing processes. Each entity would have its own level of transparency and permissions that it could use to streamline operations, track inventory, or monitor spending and invoicing.
+
+Decentralization
+
+Permissionless blockchains are decentralized in that they allow for more users and can extend across a much larger network. On the other hand, permissioned blockchains have limited decentralization as they are generally used for enterprise and business purposes, requiring various amounts of centralization.
+
+Development
+
+Many permissionless blockchains are open-source, which means that a community develops them. They can be accessed and used by anyone. Permissioned blockchains are generally proprietary and controlled by the developers or the business using them.
+
+A developer building a permissioned blockchain may opt to make a few select records, like product names and quantities involved in transactions, available for everyone to read. However, they might allow only select participants to view the transaction price. Other implementations may include limiting participants to act as nodes on the network, enhancing the network's security.
+
+All such permissioning and profile maintenance is handled by this access-control layer. These differ from the permissionless or public blockchain networks, which don't have a control layer.
+
+Transparency
+
+Permissionless blockchains are much less transparent since they provide a certain amount of anonymity for the users. Wallet addresses cannot generally be tracked back to the blockchain users due to the encryption methods used. However, blockchains that facilitate payments are much more transparent than traditional payment methods because transaction amounts and addresses are usually publicly available.
+
+Permissioned blockchains require more transparency at certain levels since they are used for conducting business. Nodes, or the users and their connections, are known and their transactions are visible. Among many other benefits, this can prevent a company from double invoicing, spending, paying, or any other number of errors that can be made using enterprise management programs.
+
+What Is a Permissionless and a Permissioned Blockchain?
+
+A permissioned blockchain requires user approval to join and is generally used for enterprise purposes, whereas a permissionless blockchain is used for public purposes that require less transparency and control.
+
+What Are the Issues With Permissioned Blockchains?
+
+Permissioned blockchains are generally used to manage supply chains, create contracts, verify payment between parties, and much more. Their permissioned structure makes their networks smaller. While they are generally secured by credentials and permissioned access, this can lead to problems if accounts with control permissions are hacked.
+
+Is Ethereum a Permissioned Blockchain?
+
+Ethereum is not a permissioned blockchain. However, it can be further developed into permissioned blockchains for use in environments that require it.
+
+The Bottom Line
+
+Permissioned blockchains are distributed ledgers that only allow access to users who have been granted access. They are used in specific circumstances, such as business or government applications, to secure data and information.
+
+Permissionless and permissioned blockchains compared (overview)
+
+Permissioned Permissionless
+
+Alternate designations Private, permissioned sandbox Public, trustless
+
+Examples Ripple Bitcoin, Ethereum
+
+Key attributes
+
+• Controlled transparency
+
+• Development by private entities
+
+• Not anonymous Identity of members is known by the operators of the blockchain, but not necessarily by all participants
+
+• Privacy based on governance decision
+
+• No single authority
+
+• May or may not involve digital assets
+
+• Full transparency
+
+• Development is open source
+
+• Mostly anonymous
+
+• Privacy dependent on technological limitations
+
+• No control authority
+
+• Involves digital assets
+
+Benefits
+
+• Incremental decentralization
+
+• Strong privacy
+
+• Customizable
+
+• Faster, scalable Since consensus protocols depend on knowing who the members are (e.g., PBFT), less nodes are needed, allowing for greater performance
+
+• Broader decentralization
+
+• Highly transparent
+
+• Censorship resistant
+
+• Security resilience
+
+• Less energy efficient Requires computationally and energy-intensive mining processes to cryptographically add blocks to the chain
+
+• Slow and difficult to scale Consensus models based on computationally expensive algorithms requiring the processing power of many nodes to ensure security
+
+• Less user privacy
+
+Use cases
+
+• Limited decentralization
+
+Drawbacks
+
+• Override risk
+
+• Less transparent
+
+• B2B
+
+• B2C
+
+• Government to Organizations
+
+• P2P
+
+• B2C
+
+• Government to Citizens
+
+Aspects of a permissioned blockchain
+
+Decisions are authorized by a private group Decisions are made by the owners of the network through a central, pre-defined level.
+
+Security Permissioned blockchains provide the operating organization granular control over permissions, data access, and the scope of user roles.
+
+Decentralization isn’t fixed Permissioned blockchains can either be fully centralized or partially decentralized. Its members typically decide on the network’s level of decentralization and the mechanisms for consensus.
+
+Transparency is not required Unlike permissionless blockchains, permissioned blockchains do not need to be transparent. Transparency is optional, as most permissioned blockchain networks are specifically intended to not be transparent for security purposes. Levels of transparency usually depend on the goals of the organization running the blockchain network. In the meantime, the ledger maintains a record of every transaction and the identities of the participating parties.
+
+Lack of anonymity Access to the identify of every transactional participant can be crucial information for private entities concerned with accountability and a provable chain of custody. Every change is tracked to a specific user, so network administrators can have instantaneous access to has made a change to the system and when.
+
+Consensus mechanisms
+
+Because of the structure of permissioned blockchains, they don’t use the same types of consensus protocols as permissionless ones. Most commonly, organizations that deploy permissioned blockchains use one (or more) of the following three protocols: Practical Byzantine Fault Tolerance (PBFT), federated, or round-robin consensus.
+
+PBFT – PBFT is an improved version of the original BFT protocol where all voting nodes much reach a consensus, but one or more parties are considered unreliable. In this model, a network’s safety and stability are guaranteed so long as the required minimum percentage of nodes are behaving honestly and properly. Federated (or Federated Byzantine Consensus) - In a federated consensus, there’s a set of transaction validators trusted by each node in the blockchain that receives and sorts the transactions. Once a minimum number of these validators agree, a consensus is reached. Round-robin - In a round-robin consensus, nodes are selected pseudo-randomly to create blocks. Once chosen, a node must pass through a cooling-off period before it can reenter the pool and be available again for consensus participation. Advantages of permissioned blockchain
+
+One of the most significant advantages of permissioned blockchains is the high level of privacy and security they can provide. Without a verified set of credentials and access, no user can access or alter transaction information without permission.
+
+Another advantage is flexibility when it comes to decentralization. It can be incremental or fully centralized, giving businesses more freedom to participate without having to worry about the risks associated with a highly centralized network.
+
+Permissioned blockchains are also highly customizable and can accommodate configurations and integrations based on an organization’s needs. And with knowledge of every user and their actions on the network, a verifiable chain of custody can be established for every transaction.
+
+Lastly, these types of blockchains are both scalable and highly performant due to the limited number of nodes needed to manage transaction verifications.
+
+Disadvantages of permissioned blockchain
+
+While lack of transparency can be a potential point of concern for permissioned blockchains, the issue is usually mitigated by the implicit trust placed in the governing authority. In a business
+
+context, consensus mechanisms and the smart contracts that moderate transactions on the network are agreed upon by the participating parties and maintained in secure, isolated containers. With this additional layer of computational security and measure of implicit trust, a properly provisioned permissioned blockchain can offset the security risk posed by bad actors.
+
+Why permissioned blockchains are ideal for business applications
+
+Many enterprise use cases require performance characteristics that permissionless blockchain technologies are presently unable to deliver because of limitations due to inefficiency and scalability. Additionally, in instances where permissioned blockchains are replacing existing secure, centralized networks, the identity of the participants is an essential requirement, such as in the case of financial transactions where Know-Your-Customer (KYC), Anti-Money Laundering (AML), and supply-chain provenance regulations must be followed.
+
+In general, then, for a blockchain network to be ready for enterprise use, it should possess the following requirements:
+
+• Participants must be identified/identifiable
+
+• Networks need to be permissioned
+
+• High transaction throughput performance
+
+• Low latency of transaction confirmation
+
+• Privacy and confidentiality of transactions and data pertaining to business transactions Business value
+
+Let’s quickly review and see how permissioned blockchains stack up against these requirements. In terms of added value, permissioned blockchains:
+
+• Increase business velocity by accelerating transactions, enabling new business models and revenue streams
+
+• Automate multi-party business processes
+
+• Reduce the cost and risk of using intermediaries
+
+• Reduce the cost of fraud and regulatory compliance
+
+• Improve data quality and timeliness by avoiding offline reconciliation and manual exception handling
+
+• Increase auditability and trust; reduce audit costs Comparing the two, permissioned blockchains are well positioned to achieve all the stated business requirements.
+
+Use case examples
+
+So, how are permissioned blockchains being used by businesses? While still an emerging business model, they have already found a wide variety of applications. Permissioned blockchains have been used to manage supply chains, create contracts, handle claims, verify payment between parties, and administer user identity.
+
+Oracle Blockchain Platform (OBP) – extending the paradigm
+
+Now that we’ve explored permissioned blockchains and the ways in which they can be ideal for business, let’s take a quick look at how Oracle is adding value to the blockchain platform. The Oracle Cloud Infrastructure Blockchain Platform is a tokenless managed blockchain service for running smart contracts and maintaining a tamper-proof distributed ledger. Built on the open source Hyperledger Fabric, it simplifies the development of secure and verifiable applications that share immutable, trusted data with third parties such as suppliers and financial institutions. OBP goes further by extending Hyperledger Fabric with several enhancements for greater resilience, performance, scalability, security, manageability, and enterprise integration. As a preassembled Platform as a Service (PaaS), OBP includes all the dependencies required to support a blockchain network: compute, storage, containers, identity services, event services, and management services. OBP is deeply integrated with foundational services in Oracle Cloud and provides additional capabilities (e.g., REST proxy for synchronous transactions and an operations console with several configuration, administration, and monitoring capabilities) while maintaining compatibility with Hyperledger Fabric at the protocol and API level.
+
+Additionally, OBP includes the blockchain network console to support integrated operations. This helps you start developing applications within minutes and enables you to complete a proof of concept in days or weeks rather than months.
+
+OBP has had proven successes in a wide variety of settings, including:
+
+• banking and financial services
+
+• retail
+
+• manufacturing and logistics
+
+• food, agriculture, and Consumer Packaged Goods (CPG)
+
+• transportation and logistics
+
+• healthcare and life sciences How to get started with OBP
+
+If you’d like to learn more about OBP and begin your development journey, check out some of the following resources:
+
+• Using Oracle Blockchain Platform
+
+• Oracle Blockchain Platform tutorials
+
+• REST API for Oracle Blockchain Platform on Oracle Cloud Infrastructure
+
+Glossary of terms
+
+• Consensus protocol
+
+A consensus mechanism is the way in which blockchains come into agreement about how transactions are processed and immutably stored on the platform.
+
+Since blockchains are dynamic and constantly changing states, the shared ledger technologies that they rely upon require an efficient, reliable, and secure mechanism to ensure that all the transactions occurring on the network are genuine and that all participants agree on the state of the ledger. This way, ledgers are protected against potential threats or anomalous states by reaching a mutual agreement about how the ledger should look.
+
+At its core, the consensus mechanism is a fault-tolerant set of rules that decides on the legitimacy of contributions made by the various participants of the blockchain.
+
+• Distributed ledger
+
+A distributed ledger is a database that is synchronously shared across different nodes in a network. It helps retain a record of transactions or contracts that have been created by participants in the system.
+
+Participating nodes are expected to be able to access the shared ledger and possess an identical copy of it. Any changes or additions made to the ledger are reflected and copied to all participants.
+
+• Smartcontract
+
+Smart contracts are essentially self-executing pieces of business logic that mediate a specific transaction on the blockchain.
+
+Contained within the code of the transaction is details of the agreement between each of the participants. This code autonomously controls the execution of the smart contract and ensures transactions are trackable and irreversible.
+
+Permissioned Blockchain – State Machine Replication
+
+By Notepub (Official) / May 1, 2021
+
+The state machine replication helps us to achieve a consensus in a permission model. We do not need to execute a smart contract to all the nodes. Rather, the selected subset of contract executor executes it and propagates it with other nodes to ensure the contract’s status is propagated to all the nodes uniformly in the network, and they are on the same page. The distributed state machine replication technology ensures consensus in a permission blockchain environment.
+
+Table of Contents hide
+
+1 Understanding of State Machine Concept
+
+2 Example of State Machine: Smart Contract – Crowd-Funding
+
+3 Distributed State Machine Replication Mechanism
+
+4 Why do we apply the state machine replication-based consensus algorithm in a permissioned model compared to the challenge-response-based consensus algorithm in the permissionless model?
+
+5 Summary
+
+6 References
+
+7 Share this:
+
+8 Like this:
+
+Understanding of State Machine Concept
+
+State Machine is characterized by a set of parameters such as set of Inputs, set of Outputs, and the Transition States.
+
+• A set of state (S) based on the system design
+
+• A set of inputs (I)
+
+• A set of outputs (O)
+
+• A transition function S x I –\> S; takes the current state and input value and produces a set as the output.
+
+• A output function S x I –\> O
+
+• A start state
+
+Example of State Machine: Smart Contract – Crowd-Funding
+
+In general any algorithm can be represented by the finite state machine and we will understand it with an example of Crowdfunding platform in smart contract. The smart contract state machine representation are as follows:
+
+In the crowdfunding platform, there are mainly two parties which include the project proposes and project funders. The project proposers propose the project to the funders, and if they are interested, they will invest money in their project. The funders will release funds after the completion of a certain job. In the above diagram, Alice and Bob are the two funders, and they are transferring money after completing the proposed jobs by the proposers. Once the entire job is completed, money will be transferred to them.
+
+Distributed State Machine Replication Mechanism
+
+In a typical distributed architecture, the distributed state machine replication mechanism work in the following way.
+
+It has multiple distributed servers which work independently in a distributed fashion. Initially, copies of the state machine are placed on each server that resides in the closed network, assume that each server knows the information about other servers.
+
+In the distributed setup, it may be possible that different users are communicating to different servers. The servers get the client’s request independently. In our example, Alice and Bob are two clients who are transferred their share of money via the distributed network. However, at this moment, this information is locally stored in the connected servers. The end goal is to ensure that all three servers reach the same state after a certain time. i.e., Each server must have information about Alice and Bob have transferred their share of the money.
+
+To achieve this, the state machine replication mechanism works in this principle that, individually, all the servers propagate their state to others. However the problem is to understand ordering or sequences in which requests came from the users.
+
+This can be achieved using the timestamp concept. So, whenever Alice and Bob are making the transactions, the transactions are associated with the timestamp. This way, information will be executed in each server in that particular ordering algorithm. Consequently, all will execute in the same order in which it was support to be executed. This way, all servers are reaching the same state.
+
+Once execution is finished, then the states should be propagated in the entire network. It might be possible that one of the servers was offline due to some failure. This way, all the servers will have a state copy. So that update is done through synchronization of the state machine.
+
+At the end, there will be certain outputs and those outputs will be updated to clients.
+
+In the entire procedure, there are two glitches. The first one is that we need to maintain ordering in service, and the second is that in the presence of failure, the system needs to ensure that all the individual servers are on the same page. From our example, in the end, all the three servers must know that Alice and Bob had shared their money, and money has been transferred to the recipient.
+
+Why do we apply the state machine replication-based consensus algorithm in a permissioned model compared to the challenge-response- based consensus algorithm in the permissionless model?
+
+There is a natural reason to use state machine replication-based consensus over permissioned blockchains are there as follows:
+
+• The network is closed, the nodes know each other, so state replication is possible among the known nodes.
+
+• Avoid mining overhead, do not need to spend anything like power, time, bitcoin other than message passing.
+
+• However, the consensus is still required as machines can be faulty or behave maliciously. Summary
+
+We have seen and understand with a toy example of state machine replication consensus algorithm in the permissioned model, comparing why state machine replication consensus algorithm is suitable in the permissioned model compared to the challenge-response based consensus algorithm.
+
+PAXOS and RAFT
+
+Paxos and Raft are both consensus algorithms used to achieve fault tolerance and data consistency in distributed systems, including blockchain technology. Both algorithms ensure that a group of nodes in a distributed network agree on a single value or sequence of operations. However, they have different approaches and trade-offs:
+
+• Paxos A more complex algorithm that has been used in distributed systems for decades.
+
+• Raft A more recent algorithm that is easier to understand and implement. Raft was
+
+designed to improve on the perceived weaknesses of Paxos.
+
+Here are some differences between Paxos and Raft:
+
+• Leader: Raft is a leader-based log replication protocol, while Paxos is leaderless.
+
+• Simplicity: Raft is designed to be simpler and more intuitive than Paxos.
+
+• Ease of use: Raft is known for its simplicity and ease of use.
+
+• Topology changes: Raft defines a protocol for adding and removing members from a group, making it a natural fit for managing topology changes in distributed systems
+
+Permissioned Blockchain – Raft Consensus
+
+By Notepub (Official) / May 8, 2021
+
+The idea behind the Raft consensus algorithm is that the nodes (i.e., server computers) collectively select a leader, and the remaining nodes become the followers. The leader is responsible for state transition log replication across the followers under the closed distributed environment, assuming that all the nodes are trustworthy and have no malicious intent.
+
+The basic idea of Raft came from the fact that in a distributed environment, we can come to a consensus based on the Paxos algorithm and elect a leader. Interestingly, if we have a leader in the system, we can avoid multiple proposers proposing something altogether.
+
+In the case of Paxos, we don’t have any straightforward mechanism to elect a leader. However, to elect a leader, multiple proposers propose the thing simultaneously. Consequently, the protocol becomes complex, and the acceptors have to accept one of the proposals from the proposer. In that case, we use the highest proposal number for the tie-breaking mechanism and embed a certain algorithm in Paxos to ensure that every proposal coming from a different proposer is unique. Thus, all these internal details make the Paxos more complicated.
+
+In a distributed environment and under a synchronous assumption (closed environment), it is possible to design a consensus algorithm. First, we will elect a leader and then the tasks of the leader to propose something. There will be a single proposer, and all the acceptors are followers of the leader. They may either accept or reject the leader’s opinion.
+
+Table of Contents hide
+
+1 Raft Overview
+
+2 Raft Consensus Algorithm
+
+2.1 Electing the Leader: Voting Request
+
+2.2 Electing the Leader: Follower Node’s Decision Making
+
+2.3 Electing the Leader: Majority Voting
+
+2.4 Multiple Leader Candidates: Current Leader Failure
+
+2.5 Multiple Leader Candidates: Simultaneous Request Vote
+
+2.6 Committing Entry Log
+
+2.7 Handling Failure
+
+2.8 References
+
+2.9 Share this:
+
+2.10 Like this:
+
+Raft Overview
+
+The system starts up and has a set of follower nodes. The follower nodes look for a leader. If a timeout happens, there is no leader, and there is a need to elect a leader in the system. A few candidates stand for a leader in the election process, and the remaining nodes vote for the candidate. The candidates who receive the majority votes become the leader. The leader proposes a proposal, and the followers can either vote for or against that proposal.
+
+Raft consensus algo
+
+An example from the database replication: We have distributed multiple replicated servers, and we want to build a consensus among these multiple replicated servers. Whenever some transactions are coming up from the clients, we want these replicated servers to decide whether to commit those transactions collectively.
+
+Raft Consensus Algorithm
+
+Electing the Leader: Voting Request
+
+The first part of the Raft is to elect a leader, and for that, there should be some leader candidates. The nodes sense the network, and if there is no leader candidate, then one of the nodes will announce that I want to be a leader. The leader candidate requests the votes. This voting request contains 2 parameters:
+
+• Team: The last calculated number known to candidate + 1.
+
+• Index: Committed transactions available to the candidate.
+
+These algorithms work in multiple rounds, and the term indicates a new voting round. If the last voting finishes, then the next term will be old term number + 1; The index indicates committed transactions available to the candidate. It is just like an increasing number to distinguish between already committed and new transactions.
+
+Electing the Leader: Follower Node’s Decision Making
+
+Once the nodes receive a voting request, their task is to vote pro or against the candidate. So, this is the mechanism to elect a leader in the Raft consensus algorithm. Each node compares the received term and index with the corresponding current known values.
+
+• The node(i) receives the voting request. It compares the already seen team with the newly received team. If a newly received team is less than the already seen team, then it discards because the node considers this request as an old request.
+
+• The newly received team is greater than the already seen team. It checks for the newly received index number with the already seen index number. If the newly received index number is greater than already seen, it votes for the candidate; else, it declines. Electing the Leader: Majority Voting
+
+Every node sends their vote and candidates who get majority vote becomes a leader, and commit the corresponding log entry. in other words, If a certain leader candidate, receives majority of the vote from the nodes, then that particular candidate becomes a leader and other becomes the follower of that node.
+
+Multiple Leader Candidates: Current Leader Failure
+
+Let us understand a scenario where there is a leader, and three followers and the current team is 10, and the commit index value is 100. Suppose the leader node has failed or followers didn’t receive a heartbeat message within the heartbeat timeout period.
+
+After the timeout, one of the nodes will become a leader candidate, initiates a leader election, and becomes a new leader with team 11 and commit index value 100. The new leader periodically sends the heartbeat message to everyone to indicate his presence.
+
+In the meantime, the old leader gets recovered, and he also receives a heartbeat message from the new leader. The old leader understands that a new term has started. Then the old leader will change his status from leader to follower. So this is the one way to handling a new leader by utilizing the team parameter.
+
+Multiple Leader Candidates: Simultaneous Request Vote
+
+Let us understand a scenario where there is a leader, and three followers and the current team is 20, and the commit index value is 200. Suppose the leader node has failed or followers didn’t receive a heartbeat message within the heartbeat timeout period. It may be possible that multiple followers sense the timeout period simultaneously and become a leader candidate, and initiates the leader election procedure independently. Two nodes send the request messages with team 21 at the same time in the network.
+
+There are two leader candidates, and both are sending voting request messages, at the same time, for round (term) 21. Then, they look for the majority voting. In this example, the first candidate receives two votes, and the second candidate receives one vote, so based on the majority voting, the first candidate is a winner.
+
+The node which gets the majority votes send a heartbeat message to everyone. Another leader candidate also received the heartbeat message from the winner, and this leader candidate falls back to a follower from the leader candidate.
+
+Committing Entry Log
+
+In the above sections, we have seen the procedure to elect a leader and other special cases. Now we will understand how the transactions are managed in a closed distributed environment. Let us consider that the current term value is 10, and the index value is 100, which means most of the nodes have seen and committed transaction index value number 100.
+
+The leader proposes a new transaction, adds an entry log with term 10 and the new transaction index value as 101. Further, the leader sends a message called append entries to all the followers, and they collectively vote either for or against this transaction.
+
+The leader receives the vote for this transaction index value 101. The followers’ node votes for or against this transaction. If the majority says that they are fine with committing this particular log. Then, the leader considers that the transaction log is approved by the followers.
+
+After successful acceptance of the entry log, the leader sends an accept message based on the majority voting to all the individual followers to update the committed index to 101.
+
+Handling Failure
+
+Multiple kinds of failures exist in the environment. However, Paxos and Raft consensus algorithms only support Crash or Network fault. The followers may have crashed, but the system can tolerate up to N/2 -1, where N is the total number of nodes in the environment, as it does not affect the system due to the majority voting. This indicates that the majority of the followers are non-faulty, and they can send a vote. The leader can take the majority decision whether to accept or reject a particular transaction.
+
+PAXOS Consensus Algorithm
+
+Last Updated : 21 Jun, 2024
+
+• •
+
+The PAXOS consensus algorithm is a foundational algorithm in distributed computing. It was introduced by Leslie Lamport in 1989. It was designed to solve the consensus problem in the network of asynchronous processes. This article focuses on discussing the PAXOS algorithm in detail.
+
+Table of Content
+
+• What is the PAXOS Consensus Algorithm?
+
+• History of PAXOS Algorithm
+
+• Objectives of the PAXOS Algorithm
+
+• Assumptions of PAXOS
+
+• Roles in PAXOS
+
+• How Does the PAXOS Consensus Algorithm Work?
+
+• Problems with PAXOS
+
+• Addressing PAXOS Issues
+
+• Conclusion
+
+• FAQs What is the PAXOS Consensus Algorithm? The PAXOS Consensus Algorithm is a powerful device used in distributed structures to ensure all of the network's machines (nodes) agree on a single fee, even if confronted with network issues or node failures. 1. The objective of PAXOS is to settle on a single value amongst multiple nodes in a
+
+dispensed machine, even in the presence of disasters. 2. It ensures all nodes have the same records, stopping inconsistencies. 3. The device can retain its characteristics even though a few nodes fail. 4. The PAXOS consensus algorithm operates in phases:
+
+1\. Prepare Phase: A node proposing a value initiates this phase by sending other
+
+nodes a "prepare" message. 2. Promise Phase: Nodes respond with a "promise" message, indicating they
+
+won't accept proposals with a lower number (proposal ID). 3. Accept Phase: The proposer sends an "accept" message with the proposed
+
+value to the nodes. Nodes that were promised in the previous phase accept the value. 5. PAXOS is known for its complexity. Understanding the intricacies of message
+
+exchanges and failure scenarios can be challenging.
+
+While PAXOS offers a robust solution for distributed consensus, its complexity can be a hurdle. Other algorithms like Raft, inspired by PAXOS, aim to achieve similar results with a simpler design. History of PAXOS Algorithm Invented via Leslie Lamport in 1989, PAXOS changed inspired using the idea of a functioning parliament wherein members can come and cross, yet selections can still be made. It was formally posted in a research paper in 1998. The name itself is a connection with the ancient parliament on the Greek island of Paxos, regarded for its complex political landscape. Origins (1989)
+
+• Leslie Lamport first conceived PAXOS in 1989. Interestingly, it wasn't initially intended as a solution for distributed systems.
+
+• Lamport was trying to prove a negative result, meaning he aimed to show that a consensus algorithm with specific properties couldn't exist.
+
+• During this process, however, he stumbled upon PAXOS as a counterexample, demonstrating that consensus was indeed achievable. The Fictional Parliament (1989)
+
+• Lamport's initial description of PAXOS was unique. He presented it as a protocol inspired by a fictional parliament on the Greek island of Paxos.
+
+• This parliament supposedly functioned even though its members frequently came and went ("peripatetic propensity"). Messages could be lost, and legislators might be forgetful.
+
+• By drawing this analogy, Lamport aimed to explain how consensus can be reached even in an unreliable environment with unreliable contributors. The Paper Trail (1990-1998)
+
+• Lamport wrote a study paper on PAXOS in 1990, but it wasn't published right now. The preliminary reception becomes lukewarm.
+
+• Some reviewers found the paper challenging to grasp due to its reliance on the fictional parliament. Others questioned its practicality.
+
+• Lamport faced a delay of eight years before the paper finally appeared in a scientific journal in 1998. Initial Challenges and Recognition
+
+• After publication, PAXOS initially struggled to gain traction. The complex nature of the algorithm and its unusual presentation made it difficult to understand.
+
+• However, the underlying power of PAXOS for ensuring data consistency in distributed systems slowly gained recognition. PAXOS Made Simple (2001)
+
+• Recognizing the need for a clearer explanation, Lamport published a follow-up paper titled "Paxos Made Simple" in 2001.
+
+• This paper presented PAXOS more straightforwardly, focusing on the core principles without the fictional parliament.
+
+PAXOS' Legacy
+
+• PAXOS laid the groundwork for the development of other consensus algorithms like Raft. These algorithms aim to achieve similar goals as PAXOS but with a simpler design.
+
+• Despite its complexity, PAXOS remains a significant contribution to the field of distributed systems. It showcases a powerful approach to ensuring agreement in unreliable environments. Objectives of the PAXOS Algorithm PAXOS focuses on achieving three core objectives in a distributed system, but its design also indirectly contributes to a few other important aspects. Here's a breakdown of PAXOS' objectives: Core Objectives 1. Agreement: This is the essential goal of PAXOS. It ensures that each node in the machine eventually converges at an equal price for a particular facts item. This prevents inconsistencies and guarantees all contributors have identical updated information. 2. Liveness: PAXOS guarantees progress. As long as the network remains mostly
+
+functional and a sufficient number of nodes are operational, a decision will eventually be made. This prevents the system from getting stuck due to temporary network issues or unresponsive nodes. 3. Safety: PAXOS prioritizes choosing a valid value. It ensures that the agreed-upon value must have originated as a proposal from one of the nodes. This eliminates the possibility of the system adopting a random or invalid value, safeguarding data integrity. Secondary Objectives (Achieved Indirectly) 1. Fault Tolerance: By ensuring agreement and liveness, PAXOS inherently
+
+contributes to fault tolerance. The system can continue to operate even if some nodes fail, as long as a majority remains functional. This allows the system to be resilient to hardware or software failures. 2. Data Consistency: Since all nodes agree on a single value, PAXOS promotes data
+
+consistency across the distributed system. This is crucial for maintaining reliable and accurate information throughout the network. 3. Scalability: PAXOS can theoretically function in systems with a varying number
+
+of nodes. While managing a large number of nodes can add complexity, PAXOS itself doesn't inherently limit scalability. 4. Partial Ordering: PAXOS can be extended to establish a partial order on the
+
+operations it executes. This means that operations are agreed upon in a specific sequence, which can be beneficial for applications that require ordered execution of tasks.
+
+Note: PAXOS prioritizes safety over liveness. This means it might take slightly longer to reach a decision in certain failure scenarios, but it guarantees a valid outcome. While PAXOS offers a robust solution, its complexity can be challenging to understand and implement. Other algorithms inspired by PAXOS, like Raft, aim to achieve similar results with a more manageable design. Assumptions of PAXOS For PAXOS to function effectively, it makes certain assumptions about the underlying network and participating nodes: Network Assumptions Asynchronous Network: PAXOS operates below the belief that the network is asynchronous. In this approach messages among nodes can be delivered in any order, or maybe not at all. There's no assurance of well-timed shipping or receipt of messages. This displays the reality of distributed systems where network delays, packet loss, and reordering are common occurrences. PAXOS is designed to handle these uncertainties and attain consensus notwithstanding those community imperfections. Node Assumptions 1. Unreliable Processors: Nodes collaborating in PAXOS are assumed to be
+
+unreliable. They may also crash or come to be unresponsive due to hardware or software failures. This is a sensible assumption for any dispensed gadget in which character machines can malfunction. PAXOS is designed to tolerate a positive degree of node screw-ups without jeopardizing the general potential to reach a consensus. 2. Stable Storage: Each node in PAXOS is assumed to have access to stable storage.
+
+This type of storage retains data even when the node crashes or reboots. PAXOS leverages stable storage to maintain critical information needed for the consensus process, ensuring it can resume correctly after a failure. 3. No Byzantine Failures: PAXOS specifically assumes the absence of Byzantine failures. These are the most disruptive failures where nodes can exhibit arbitrary behavior, including sending misleading or inconsistent messages. PAXOS cannot handle Byzantine failures as they fundamentally undermine the trust required for the consensus process. (There are variations of PAXOS, like Byzantine Paxos, designed for Byzantine fault tolerance, but they come with added complexity). In essence, PAXOS operates in an environment where the network is unpredictable and nodes are fallible, but not malicious. It provides a mechanism for these imperfect components to collaboratively reach an agreement on a single value. Roles in PAXOS PAXOS involves three distinct roles played by different nodes in the network: 1. Proposer: A node that initiates the consensus process by proposing a value. This
+
+value could be anything from a new data entry to a configuration change.
+
+2\. Acceptor: A node that participates in the consensus process by responding to
+
+proposals from proposers. Acceptors play a crucial role in validating proposals and ensuring agreement. 3. Learner (Optional): A node that observes the consensus process and eventually
+
+learns the decided value. This role is not always explicitly defined in all variations of PAXOS. Learners can be any nodes in the system that need to be updated with the agreed-upon value. How Does the PAXOS Consensus Algorithm Work? PAXOS is a complex algorithm with several variations. This explanation focuses on a basic version, highlighting the three key phases that involve message exchanges between proposers and acceptors: 1. Prepare Phase 1. The proposer initiates the process by sending a "prepare" message with a unique
+
+proposal number to all acceptors. 2. This message inquires if the acceptors have previously accepted a value for the
+
+same round (identified by the proposal number). 3. The round number helps prevent conflicts arising from concurrent proposals.
+
+Imagine two proposers suggesting different values at roughly the same time. The round number ensures that only proposals from the latest round are considered. 2. Promise Phase If an acceptor has already accepted a value for the same round (perhaps from a previous proposal), it includes that value in its response. This information is crucial for the proposer, as it helps identify any potential conflicts or ongoing consensus processes. 3. Accept Phase 1. Based on the promises received, the proposer broadcasts an "accept" message to all
+
+acceptors. This message contains the proposed value and any previously accepted values learned from the promise phase. This allows all nodes to learn about the proposed value and potential conflicts. 2. If a majority of acceptors respond with a promise indicating they haven't accepted a different value for the round, the proposer considers the value accepted. This signifies that the proposed value has gained enough support to be considered the agreed-upon value. Learning the Decided Value 1. Learners can passively observe the messages exchanged during the Accept phase to learn the decided value. By monitoring the "Accept" messages, learners can identify the value being proposed by a majority and eventually converge on the agreed-upon value. 2. Alternatively, proposers can explicitly send "learn" messages to other nodes after a
+
+value is accepted. This approach actively informs learners about the chosen value, ensuring faster synchronization.
+
+Important to Remember PAXOS is a complex algorithm with several variations. This simplified explanation focuses on a basic version to provide a foundational understanding. More intricate variations incorporate additional message exchanges and mechanisms to handle edge cases and improve fault tolerance. A diagram illustrating the three phases of the PAXOS Consensus Algorithm: Prepare, Promise, and Accept. The diagram shows arrows representing messages exchanged between proposers and acceptors.
+
+This image depicts the three key phases of the PAXOS Consensus Algorithm: Prepare, Promise, and Accept. The arrows represent messages exchanged between proposers and acceptors during each phase. Problems with PAXOS Complexity 1. Steep Learning Curve: PAXOS is notoriously complex. Understanding the intricacies of the message exchanges, failure scenarios, and the overall logic behind the algorithm can be quite challenging, especially for those new to distributed systems. 2. Multiple Variations: PAXOS exists in several variations, each with its nuances.
+
+This can further add to the confusion, as someone needs to understand the specific variant being used in a particular system.
+
+3\. Debugging Challenges: Debugging troubles in a PAXOS implementation can be a
+
+frightening task. The dispensed nature of the set of rules and the asynchronous message float makes it tough to pinpoint the precise purpose of issues. Performance 1. Message Overhead: PAXOS relies on multiple phases of message exchanges
+
+between proposers, acceptors, and learners. This constant communication can lead to significant message overhead, especially in large-scale distributed systems with many nodes. 2. Latency Issues: The asynchronous nature of the community can introduce delays
+
+in message delivery. This can cause situations where the consensus process takes longer to complete, impacting basic machine performance. 3. Scalability Concerns: While PAXOS can theoretically characteristic in systems
+
+with various numbers of nodes, the message overhead can turn out to be a widespread bottleneck because the device scales. This can restrict its suitability for extraordinarily large-scale deployments. Other Considerations 1. Limited Practical Use: Due to its complexity, PAXOS hasn't visible sizable
+
+adoption in actual-international dispensed structures. Other algorithms stimulated using PAXOS, like Raft, offer an extra practical opportunity with a simpler design and better overall performance traits. 2. Error-Prone Implementation: Implementing PAXOS correctly may be errors-
+
+inclined. Even minor mistakes in the code can cause unpredictable conduct and capacity inconsistencies inside the distributed machine. While PAXOS gives a powerful theoretical basis for accomplishing consensus, its complexity and performance limitations make it much less than best for plenty of sensible programs. Alternative algorithms like Raft offer an extra on hand and green approach to disbursed consensus Addressing PAXOS Issues Focus on Simplicity 1. Algorithms like Raft prioritize a simpler design philosophy compared to PAXOS. They achieve consensus with fewer message exchanges and a well-defined role structure (leader and followers). This makes them easier to understand, implement, and debug. 2. Reduced message complexity translates to less network overhead, potentially
+
+leading to improved performance in large-scale deployments. Leader-Based Approach 1. Raft employs a leader-based approach. This eliminates the need for complex multi-
+
+phase negotiations like those in PAXOS. The leader coordinates the consensus process, sending proposals to followers and ensuring agreement. 2. This leader election mechanism simplifies the overall flow and reduces the number
+
+of messages required compared to PAXOS' decentralized approach.
+
+Addressing Performance Bottlenecks 1. By streamlining message exchanges, Raft can potentially achieve faster consensus
+
+compared to PAXOS, especially in scenarios with high network latency or large numbers of nodes. 2. The leader-based approach can also improve responsiveness, as the leader takes a
+
+more active role in driving the consensus process forward. Improved Maintainability 1. The simpler design of algorithms like Raft makes them easier to maintain and
+
+reason about. Debugging issues becomes less challenging due to the well-defined roles and communication patterns. Trade-offs and Considerations 1. While Raft gives a compelling alternative, it's crucial to renowned that there are
+
+alternate-offs. Raft introduces a single factor of failure (the chief). If the chief crashes, the consensus method can stall till a brand new chief is elected. 2. PAXOS, alternatively, is generally considered more fault-tolerant as it would not
+
+depend upon an unmarried leader. However, its complexity could make coping with failures more complicated. Choosing the Right Algorithm 1. The desire between PAXOS and alternative algorithms like Raft relies upon
+
+unique device requirements. If simplicity, overall performance, and ease of use are priorities, Raft is probably a better fit. 2. However, if fault tolerance is paramount and the system can handle the complexity
+
+of PAXOS, it could still be a viable option. While PAXOS remains a significant theoretical contribution, its complexity has led to the development of more practical alternatives. By focusing on simplicity, leader- based approaches, and reduced message overhead, algorithms like Raft offer a more efficient and manageable solution for achieving consensus in distributed systems. Conclusion PAXOS, despite its complexity, serves as a cornerstone for distributed systems. It guarantees consistent data even in unreliable environments, allowing geographically dispersed nodes to agree on a single state. While alternative algorithms like Raft offer a more practical approach for many applications, PAXOS's core ideas continue to influence the development of consensus algorithms that power the ever-evolving landscape of distributed computing. Moreover, PAXOS research remains relevant as its fault tolerance properties and theoretical foundations hold value for future advancements in distributed systems. As these systems become increasingly complex and geographically spread, PAXOS's strengths might find renewed application in specific scenarios.
+
+Permissioned Blockchain – Byzantine Generals Problem
+
+By Notepub (Official) / May 9, 2021
+
+Paxos and Raft consensus algorithm can tolerate up to N/2 – 1 number of Crash or Network fault, where N is the total number of nodes in the network. However, what if the nodes behave maliciously? This particular class of fault is called Byzantine fault, and the Byzantine fault came from the interesting Byzantine Generals Problem.
+
+Let us understand this concept with an example: The army wants to attack a certain fort, and this mission is lead by the army General, having two troupes. So, based on the scenario, the General can either make an order to attack from different sides or retreat. When the General is trustworthy, he orders the same to both the troupes.
+
+However, when the General is malicious. The General sends an attack message to one troupe and a retreat message to another troupe. If the General becomes faulty, it becomes difficult for them to find out what to do. This particular problem is called the Byzantine Generals Problem, where a particular node can behave maliciously.
+
+In Raft and Paxos algorithm, which heavily relies on that, the faulty nodes never send any vote, and the non-faulty nodes send a correct vote. This particular assumption does not hold in the case of Byzantine fault. In Byzantine fault, it may happen that the faulty node selectively sends votes to some of the nodes.
+
+This general class of faults in a distributed system under a closed environment is called a Byzantine Generals problem or Byzantine fault-tolerant problem. We will develop a fault-tolerant architecture where the system will be able to tolerate Byzantine fault.
+
+Let us consider the three Byzantine Generals Problem, where we have three Generals, and we are using the Lamport terms to denote this kind of Byzantine Generals Problem.
+
+In this architecture, we have one Commander and two different Lieutenants. The Commander sends the message to the Lieutenants. The Lieutenant can share the messages among themselves using the message passing technique and try to determine whether the Commander is faulty or the Lieutenant is faulty. Let us look into the cases from the perspective of three Generals and design a solution for this Byzantine fault-tolerant system.
+
+Table of Contents hide
+
+1 Three Byzantine Generals Problem: Lieutenant Faulty
+
+2 Three Byzantine Generals Problem: Commander Faulty
+
+3 Four Byzantine Generals Problem: Lieutenant Faulty
+
+4 Four Byzantine Generals Problem: Commander Faulty
+
+5 Byzantine Generals Model
+
+6 References
+
+7 Share this:
+
+8 Like this:
+
+Three Byzantine Generals Problem: Lieutenant Faulty
+
+This is the case when one of the Lieutenant is faulty: The Commander sends a retreat message to both the Lieutenants(1,2), and the Lieutenant (2), who is faulty, sends an attack message rather than an actual retreat message to Lieutenant (1). But, in general, by integrity condition of the Army, the Lieutenant (1) is bound to obey the Commander message. Although Lieutenant (2) is faulty, and the Commander is correct. Thus, the entire system still works correctly.
+
+Three Byzantine Generals Problem: Commander Faulty
+
+This is the case when the Commander is faulty: The Commander sends different messages to different Lieutenants. He sends a retreat message to Lieutenants(1) and an attack message to Lieutenant (2). When Lieutenants exchange the messages, then both may feel that the other one is faulty. Then, they follow the integrity condition of the Army, and both obey the Commander’s message. Thus, this contradicts the agreement condition and no solution for three generals, including one faulty commander. Even the majority principle wouldn’t work here because both the Lieutenants had received two messages {attack,retret} which may confuse both the Lieutenants.
+
+Four Byzantine Generals Problem: Lieutenant Faulty
+
+In this case, there are four Byzantine Generals, and one of the Lieutenant is faulty. They communicate with each other using the message passing technique.
+
+The Commander sends a message to all the Lieutenant, and later the Lieutenants share the received message. However, in this case, Lieutenant(2) is faulty, so he/she may send the incorrect message to others, whereas the remaining Lieutenants exchange the correct message with each other.
+
+If they go for the majority voting principle, they can analyze and decide to retreat. This is illustrated as follows:
+
+• Lieutenant (1) = {Retreat, Attack, Retreat) = Retreat
+
+• Lieutenant (3) = {Retreat, Attack, Retreat) = Retreat Lieutenant (1) receives two retreat messages from Lieutenant (3) and the Commander but an attack message from Lieutenant (2). Whereas Lieutenant (3) also receives two retreat messages from Lieutenant (2) and the Commander but an attack message from Lieutenant (2).
+
+We observe that when all the correct Lieutenants follow the majority voting principle, although Lieutenant (2) is a Byzantine node, Lieutenant (1) & Lieutenant (3) can correctly decode the message. However, the same concept is not valid if two Lieutenants become faulty.
+
+Four Byzantine Generals Problem: Commander Faulty
+
+In this case, there are four Byzantine Generals, out of which three are non-faulty Lieutenants and a faulty Commander. They communicate with each other using the message passing technique. The Commander sends the differing messages to Lieutenants, and the Lieutenants exchange the received message.
+
+The Commander sends the retreat message to two Lieutenants (1,3) and an attack message to Lieutenant (2). However, the Lieutenants exchange messages correctly. If they go for the majority voting principle, they can analyze and decide to Retreat. This is illustrated as follows:
+
+• Lieutenant (1) = {Retreat, Attack, Retreat) = Retreat
+
+• Lieutenant (2) = {Retreat, Attack, Retreat} = Retreat
+
+• Lieutenant (3) = {Attack, Retreat, Retreat) = Retreat
+
+We observe that when all the correct Lieutenants follow the majority voting principle, although Commander is a Byzantine node, Lieutenant (1), Lieutenant (2) & Lieutenant (3) can correctly decode the message. However, if the Commander sends an attack message to more than one Lieutenant and then using the majority voting principle, they can analyze and decide to Attack. When the Commander is faulty, the system will reach a consensus with the value that the Commander has proposed to the majority of the Lieutenants.
+
+In general, to ensure the correct consensus in the system, and when there is a maximum of F numbers of faulty Lieutenants, there should be 2\*F + 1 number of Lieutenants, plus a Commander in the system.
+
+Byzantine Generals Model
+
+In the Byzantine Generals Model, we assume an N number of processes out of which at most F number of the processes can be faulty while ensuring that the system has a total of 2\*F + 1 number of processes. The system should be fully connected, and receivers always know the identity of the senders. The other requirements are that the system should synchronous and having a reliable communication medium. The synchronous system means that every process should receive all the messages within some predefined timeout duration.
+
+Permissioned Blockchain – Lamport Shoskat Pease Algorithm or Agreement Protocol
+
+By Notepub (Official) / May 10, 2021
+
+The main idea behind this algorithm is: There is a commander and N lieutenants. The commander initiates the process and sends an initial message to all the lieutenants in the closed network. Later, each lieutenant forwards the value received from the commander to the other lieutenants except the sender. So at the end of the rounds, all the lieutenants must be having N-1 values, except the offline lieutenants. In the end, they will apply the majority voting principle and achieves the consensus. This is one of the first algorithms for Byzantine Generals’ Problem.
+
+Table of Contents hide
+
+1 Base Condition for Commander
+
+2 Base Condition for Lieutenant
+
+3 General Condition for Lieutenant
+
+4 References
+
+5 Share this:
+
+6 Like this:
+
+Base Condition for Commander
+
+Pulse-1 is the initial pulse where the commander sends the message to all the Lieutenants. Broadcast (N, t=0), where N is the number of processes and t is the algorithm parameter, denotes the individual rounds. The Commander decides his own value, and in this case, the possible values are {retreat, attack}. In this example, N = 3 has three different lieutenants and is trying to reach a consensus.
+
+Base Condition for Lieutenant
+
+Each lieutenant receives the message from the commander and checks whether it is a pulse-1 message or not. If it is a pulse-1 message, and the sender is the commander, accept it; otherwise, wait for a pulse-1 message. Suppose a pulse-1 message is received then broadcast this message to all other processes in the network.
+
+General Condition for Lieutenant
+
+All the lieutenants broadcast their values to the other lieutenants except the senders. At the end of the rounds, all the lieutenants must be having N-1 values, except the offline lieutenants. In the end, they will apply the majority voting principle and achieves the consensus.
+
+In this agreement Protocol, after N rounds, each process must be having the N values; this is because the system is synchronous and having a reliable communication medium. Once they have, N values can apply the majority voting principle and achieve the consensus. However, to achieve consensus, the system should satisfy the below condition.
+
+• The system must have a minimum of three lieutenants (N =3) and a commander. So, out of N number of processes (lieutenants), maximum of F number of the processes can be faulty, and F + 1 number of processes must be non-faulty such that N = 2\*F + 1.
+
+• The system should be fully connected, and the receivers always know the identity of the senders.
+
+• The system should be synchronous and having a reliable communication medium.
+
+Permissioned Blockchain – Practical Byzantine Fault Tolerance Algorithm
+
+By Notepub (Official) / May 10, 2021
+
+We have seen Byzantine Generals’ Problem in the synchronous environment and how it achieves consensus using Lamport’s algorithm. In Lamport’s algorithm, if the system has f number of faulty lieutenants, out of 2\*f + 1 number of lieutenants, or if the commander is faulty, the system achieves consensus in both cases.
+
+The real systems mostly behave asynchronously, such as nodes may not receive the messages within a certain timeout duration. Also, according to the impossibility theorem, it states that, in a pure asynchronous environment, the system will not achieve consensus in the presence of a faulty node. So the system can’t ensure the liveness property. To ensure liveness, we need to relax the asynchronous condition, called a weak asynchronous environment.
+
+We will see how the system achieves consensus or ensures the safety property in the closed and asynchronous environment and liveness property in the closed and weak asynchronous environment.
+
+Table of Contents hide
+
+1 Practical Byzantine Fault Tolerant (PBFT) Model
+
+2 A simplified view of the PBFT algorithm
+
+3 Three Phase Commit Protocol
+
+3.1 Pre-prepare Phase
+
+3.2 Prepare Phase
+
+3.3 Why do we require 3\*f + 1 replicas to ensure safety in an asynchronous system when there are f faulty nodes only?
+
+3.4 Commit Phase
+
+4 PBFT algorithm – View Change
+
+4.1 View Change Procedure
+
+5 Correctness Properties
+
+6 References
+
+7 Share this:
+
+8 Like this:
+
+Practical Byzantine Fault Tolerant (PBFT) Model
+
+The algorithm is practical as it ensures safety over an asynchronous network but not liveness; otherwise, it will violate the impossibility theorem. However, liveness can be ensured under the weaker assumption. The system can also ensure Byzantine failure, and it has low overhead. For these properties, this algorithm is widely used in permission blockchain applications such as Tendermint, INB’s Openchain, ErisDB, Hyperledger, etc.
+
+The broad idea about the system is as follows: A client submits the request to the commander. The commander and lieutenants are the special kinds of nodes designated to run the consensus algorithm. Once the system comes to the consensus, it sends a response back to the client whether the system has accepted the request submitted by the client or not.
+
+The basic assumption about the system and working environment: The system works in an asynchronous distributed system, and it can tolerate delay and out-of- order messages. It can also handle Byzantine failure where arbitrary nodes behave maliciously and privacy, tamper-proof message, and authentication.
+
+• The state machine is replicated across different nodes.
+
+• 3f + 1 replicas are there, where f is the number of faulty replicas.
+
+• The replicas move through successive configurations, known as views.
+
+• One replica is a view is primary, and others are backups.
+
+• Views are changed when a primary is detected as faulty.
+
+• A unique integer number v identifies every view.
+
+• Only the messages from the current views are accepted. A simplified view of the PBFT algorithm
+
+A client sends a request to invoke a service operation to the primary. For example, in the case of storage, the client executes a write instruction, or in the case of a blockchain environment, the client initiates a transaction. So all these kinds of requests will move to the primary.
+
+The primary sends this request to all the secondary replicas. in other words, this primary multicast the received request to the backups or the secondary replicas.
+
+The backups or the secondary replicas execute the request and send a reply to the client. It means these backups execute the request and try to come to a consensus-based on the PBFT algorithm. After executing the request, either the client request will be accepted or rejected, and the client will be informed by the individual replicas independently.
+
+The client waits for f + 1 replies from different backups with the same result, confirming that the client has received the majority of the correct voting. Further, the client accepts or rejects the reply accordingly.
+
+The PBFT setting has a maximum of 3\*f + 1 number of different replicas, and out of these replicas, it has f number of faulty replicas and 2\*f +1 numbers non-faulty replicas. But whenever a client receives a message, if it gets f+1 messages with the same result, the majority of the correct nodes actually reply to the client. The client accepts or commits to that particular message.
+
+Three Phase Commit Protocol
+
+It works in three different phases as Pre-Prepare, Prepare and Commit.
+
+Pre-prepare Phase
+
+Once the client has sent a request to the Primary, then this pre-prepare phase starts. It assigns a sequence number to the request and multicast a message to all the backups.
+
+• PRE-PREPARE is a message.
+
+• is the current view number. This ensures that the message received by the backups is from the current view.
+
+• is the message sequence number.
+
+• is the message digest.
+
+• is the private key of primary – works like a digital signature.
+
+• is the message to transmit. The primary uses the public key-based digital signature scheme, and signed the entire message using the private key, and broadcast it to the backups or
+
+secondary. In this phase, the primary assigns a unique sequence number to the request message and broadcast the request message to all the replicas.
+
+Pre-prepare messages are used as proof that the request was assigned sequence number n is the view v., And a backup accepts a pre-prepare message if
+
+• The signature is correct, and d is the digest of m.
+
+• The backup is in view v.
+
+• It has not received a different PRE\_PREPARE message with sequence n and view v with a different digest.
+
+• The sequence number is within a threshold. Prepare Phase
+
+If the backup accepts the PRE\_PREPARE message, it enters prepare phase by multicasting a message to all the replicas. A replica (both primary and backups) accepts prepare messages if
+
+• The signature is correct.
+
+• The view number is equal to the current view.
+
+• The sequence number is within a threshold.
+
+The primary assigns every individual request one sequence number. So once the primary assigns a sequence to individual messages or individual transactions from the client, all these messages are ordered by the sequence number assigned by the primary. So all the backups process the messages in the order of that sequence number. If the received message which a sequence number is higher than the current sequence number, that will process first.
+
+The pre-prepare and prepare ensure that non-faulty replicas guarantee on total order for the requests within a view and commit a message if
+
+• 2\*f prepares from different backups matches with the corresponding pre- prepare.
+
+• It must have a total of 2\*f + 1 vote (one from primary that you already have) from the non-faulty replicas. Why do we require 3\*f + 1 replicas to ensure safety in an asynchronous system when there are f faulty nodes only?
+
+If we have 2\*f + 1 replicas, we need all the votes to decide the majority, which boils down to the synchronous system. However, we may not receive all the votes in the asynchronous system due to delays, out-of-order messages, or other network issues. So if the system has only 2\*f + 1 replicas and f number of nodes can be Byzantine nodes, then f + 1 votes do not ensure a majority. It may be possible that we have received f votes from Byzantine nodes and just one vote from a non-faulty node.
+
+When we do not receive a sufficient f+ 1 vote, there is a possibility that either the node is faulty and not forwarded a vote at all, or the node is non-faulty, forwarded a vote, but the vote got delayed.
+
+Whenever we receive 2\*f + 1 vote, the majority can be decided 2\*f + 1 vote have arrived even if f is faulty, we know that f + 1 is from correct nodes, and we do not care about the remaining f votes. In this case, we can guarantee that the majority vote.
+
+Commit Phase
+
+In the end, every node multicast the commit message to all the replicas include primary. So whenever we have received 2\*f + 1 number of such commit messages and if f+ 1 is from the majority decision, it can decide that whether the transaction has been accepted or not.
+
+Multcast message to all the replicas including primary. It establish consensus throughout the views.
+
+PBFT algorithm – View Change
+
+When the primary becomes faulty, the non-faulty nodes can collectively detect the fault and start a view change operation. In the view change operation, they remove the replica, designated as the primary in the latest view, and elect another replica from the backup designated as primary now.
+
+• The view-change protocol provides liveness and allows the system to make progress when the primary fails. To achieve this, the system deviating from the pure asynchronous assumption to weak asynchronous assumption.
+
+• If the primary fails and backups do not receive any message (such as PRE\_PREPARE or COMMIT) from the primary, then view changes are
+
+triggered by timeouts which prevent replicas from waiting indefinitely for requests to execute. Backup starts a timer when it receives a request, and the timer is not already running; the timer is stopped when the request is executed and restarts when some new request comes. If the timers expire at view v, then backup starts a view change to move the system to view v + 1. On timer expiry, a backup stops accepting messages except for checkpoint, view-change, and new-view.
+
+View Change Procedure
+
+When timeout expires, multicast a message to all replicas.
+
+• is the sequence number of the last stable checkpoint known to .
+
+• is a set of 2\*f + 1 valid checkpoint messages providing the correctness of .
+
+• is a set containing a set for each request that prepared at with a sequence number higher than .
+
+• Each set contains a valid pre-prepare message and 2\*f matching.
+
+• The new view is initiated after receiving 2\*f view change messages.
+
+• The view change operation takes care of the synchronization of checkpoints across the replicas, and all the replicas are ready to start at the new view . Correctness Properties
+
+Safety: The algorithm provides safety if all non-faulty replicas are on the sequence numbers of requests that commit locally. If the client is receiving a minimum of f + 1 number of correct messages compared to the expected 2\*f + 1 messages with the latest sequence number, then that message gets committed. Thus, to ensure the safety property, only the message (request) with the latest sequence number gets committed in the system.
+
+Liveness: To provide liveness, replicas must move to a new view (primary or leader) if they cannot execute a request or if the primary became faulty.
+
+• A replica must wait for 2\*f + 1 view change messages and then starts a timer to initiate a new view to avoid starting a view change too soon.
+
+• If a replica receives a set of f + 1 valid view change messages for views greater than its current view, it sends a view change message to prevents starting the next view change too late.
+
+• The faulty replicas are unable to impede progress by forcing frequency view change.
+
+<https://www.investopedia.com/terms/b/blockchain.asp>   
+<https://www.investopedia.com/terms/b/bitcoin.asp>   
+<https://www.investopedia.com/terms/c/cryptocurrency.asp>   
+<https://www.investopedia.com/news/running-full-bitcoin-node-investors/>   
+<https://www.investopedia.com/terms/s/scm.asp>   
+<https://www.hyperledger.org/use/fabric>   
+<https://docs.oracle.com/en/cloud/paas/blockchain-cloud/usingoci/whats-oracle-blockchain-cloud-service.html>   
+<https://docs.oracle.com/en/cloud/paas/blockchain-cloud/tutorials-oci.html>   
+<https://docs.oracle.com/en/cloud/paas/blockchain-cloud/rest-api/index.html>   
+<https://notepub.io/author/notepub/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#Understanding_of_State_Machine_Concept>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#Example_of_State_Machine_Smart_Contract_-_Crowd-Funding>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#Distributed_State_Machine_Replication_Mechanism>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#Why_do_we_apply_the_state_machine_replication-based_consensus_algorithm_in_a_permissioned_model_compared_to_the_challenge-response-based_consensus_algorithm_in_the_permissionless_model>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#Why_do_we_apply_the_state_machine_replication-based_consensus_algorithm_in_a_permissioned_model_compared_to_the_challenge-response-based_consensus_algorithm_in_the_permissionless_model>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#Why_do_we_apply_the_state_machine_replication-based_consensus_algorithm_in_a_permissioned_model_compared_to_the_challenge-response-based_consensus_algorithm_in_the_permissionless_model>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#Summary>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#References>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#Share_this>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-state-machine-replication-in-permissioned-blockchain-technology/#Like_this>   
+<https://notepub.io/author/notepub/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Raft_Overview>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Raft_Consensus_Algorithm>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Electing_the_Leader_Voting_Request>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Electing_the_Leader_Follower_Nodes_Decision_Making>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Electing_the_Leader_Majority_Voting>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Multiple_Leader_Candidates_Current_Leader_Failure>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Multiple_Leader_Candidates_Simultaneous_Request_Vote>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Committing_Entry_Log>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Handling_Failure>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#References>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Share_this>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/#Like_this>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#what-is-the-paxos-consensus-algorithm>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#history-of-paxos-algorithm>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#objectives-of-the-paxos-algorithm>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#assumptions-of-paxos>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#roles-in-paxos>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#how-does-the-paxos-consensus-algorithm-work>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#problems-with-paxos>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#addressing-paxos-issues>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#conclusion>   
+<https://www.geeksforgeeks.org/paxos-consensus-algorithm/#faqs>   
+<https://www.geeksforgeeks.org/consensus-algorithms-in-blockchain/>   
+<https://notepub.io/author/notepub/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-the-paxos-consensus-algorithm-and-how-it-is-useful-to-achieve-consensus-in-the-permissioned-blockchain-model/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-raft-consensus/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/#Three_Byzantine_Generals_Problem_Lieutenant_Faulty>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/#Three_Byzantine_Generals_Problem_Commander_Faulty>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/#Four_Byzantine_Generals_Problem_Lieutenant_Faulty>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/#Four_Byzantine_Generals_Problem_Commander_Faulty>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/#Byzantine_Generals_Model>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/#References>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/#Share_this>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/#Like_this>   
+<https://notepub.io/author/notepub/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-lamport-shoskat-pease-algorithm-or-agreement-protocol/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-lamport-shoskat-pease-algorithm-or-agreement-protocol/#Base_Condition_for_Commander>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-lamport-shoskat-pease-algorithm-or-agreement-protocol/#Base_Condition_for_Lieutenant>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-lamport-shoskat-pease-algorithm-or-agreement-protocol/#General_Condition_for_Lieutenant>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-lamport-shoskat-pease-algorithm-or-agreement-protocol/#References>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-lamport-shoskat-pease-algorithm-or-agreement-protocol/#Share_this>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-lamport-shoskat-pease-algorithm-or-agreement-protocol/#Like_this>   
+<https://notepub.io/author/notepub/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/permissioned-blockchain-byzantine-generals-problem/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-lamport-shoskat-pease-algorithm-or-agreement-protocol/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Practical_Byzantine_Fault_Tolerant_PBFT_Model>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#A_simplified_view_of_the_PBFT_algorithm>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Three_Phase_Commit_Protocol>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Pre-prepare_Phase>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Prepare_Phase>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Why_do_we_require_3f_1_replicas_to_ensure_safety_in_an_asynchronous_system_when_there_are_f_faulty_nodes_only>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Why_do_we_require_3f_1_replicas_to_ensure_safety_in_an_asynchronous_system_when_there_are_f_faulty_nodes_only>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Commit_Phase>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#PBFT_algorithm_-_View_Change>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#View_Change_Procedure>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Correctness_Properties>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#References>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Share_this>   
+<https://notepub.io/notes/blockchain-technology/permissioned-blockchain/what-is-permissioned-blockchain-practical-byzantine-fault-tolerance-algorithm/#Like_this>   

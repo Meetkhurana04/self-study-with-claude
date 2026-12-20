@@ -1,0 +1,38 @@
+FOUNDATION OF BLOCKCHAIN TECHNOLOGY (transcribed from Meet's screenshot, 20 Dec 2026)
+Semester VII · Open Elective · L-T-P 3-0-0 · Credits 3
+Classwork 30 · Exam 70 · Total 100 · Duration 3 hours
+
+Course objectives:
+1. Understand how blockchain systems work
+2. To securely interact with them
+3. Design, build, and deploy smart contracts and distributed applications
+4. Integrate ideas from blockchain technology into their own projects
+
+Unit I
+Introduction: The consensus problem - Asynchronous Byzantine Agreement and its analysis, Abstract Models for BLOCKCHAIN - GARAY Model - RLA Model Prepared by: iGAP/IQAC Page 594 C Proof of Work (PoW) as random oracle - formal treatment of consistency, liveness and fairness - Proof of Stake (PoS) based Chains - Hybrid models (PoW + PoS)
+
+Unit II
+Cryptographic Basics for Cryptocurrency: a Short Overview of Hashing, Signature Schemes, Encryption Schemes
+
+Unit III
+Bitcoin - Wallet - A Merkle Tree - Hardness of Mining - Transaction Verifiability - Anonymity - Forks - Double Spending - Mathematical Analysis of Properties of Bitcoin
+
+Unit IV
+Ethereum - Ethereum Virtual Machine (EVM) - Wallets for Ethereum Smart Contracts - some attacks on smart contracts - Vulnerability, Attacks, Sidechain
+
+Unit V
+Application and future of Blockchain: Zero Knowledge proofs and protocols in Blockchain - Succinct non interactive argument for Knowledge (SNARK) - Applications: Internet of Things, Medical Record Management System, Domain Name Service and future of Blockchain, Zcash
+
+Course outcomes:
+1. Explain abstract model of blockchain and consensus problem
+2. List and describe differences between proof-of-work and proof-of-stake consensus
+3. Summarizing the benefits of cryptographic basics for cryptocurrency in case of various attacks
+4. Analyzing properties of Bitcoin and Ethereum
+5. List Ethereum Virtual Machine (EVM) and its benefits
+6. List topics like SNARK and Zcash along with various applications of blockchain technology
+
+Textbook:
+1. Arvind Narayanan, Joseph Bonneau, Edward Felten, Andrew Miller, Steven Goldfeder. Bitcoin and Cryptocurrency Technologies: A Comprehensive Introduction. Princeton University Press, 2016.
+
+Note: "Prepared by: iGAP/IQAC Page 594 C" is a PDF page-footer artifact inside Unit I, not a topic.
+Note: 5 units but paper has 4 sections (A-D) -> unit-to-section mapping unknown until a paper is seen.

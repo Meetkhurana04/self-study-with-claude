@@ -1,6 +1,6 @@
 # Cyber Security Threats: PEC-IV-IOT-701 (paper 11712), exam Fri 19 Dec, 2–5 PM: ✅ EXAM DONE
 
-> Final state: M1–M9 taught, M10 (Q7a layered spec, Q8b, Q9a/b, Q1g) not taught. Mock R1 27/50; R2 not attempted. **Paper questions: ask Meet and log here.**
+> Final state: M1–M9 taught, M10 (Q7a layered spec, Q8b, Q9a/b, Q1g) not taught. Mock R1 27/50; R2 not attempted. **Paper: Meet says "theek gaya" (20 Dec). Exact questions not shared.**
 
 ## Exam pattern (confirmed: pre-univ 27 Nov 2026, `sources/cyber-preuniv-2026.txt`)
 3 hr, 70 marks. **Q1 compulsory (7×2) + one from each Section A/B/C/D** (14 each, always 2×7, a + b).

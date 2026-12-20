@@ -1,0 +1,114 @@
+UNIT 1-Blockchain Notebook Notes.pdf (Drive 1LnN-yAV5j0FCrjffjnueYyMMeTDBdaYJ, also ~/Downloads)
+Handwritten class notebook, 17 scans = notebook pages 1–32. Transcribed by Claude from images on 20 Dec 2026 (key points, near-verbatim).
+THIS IS OUR SYLLABUS'S CLASS NOTEBOOK (has "Garay Model" + "RLA Model" headings). Page 30 says: "Rest Unit II & Unit III from Notes pdf".
+
+== p1–3 Roadmap (not exam) ==
+2 types of BC developer: core (C++/Rust/Go; BC working, mining, networking, consensus) vs software (DApps on Ethereum: Solidity + Web3.js/Ethers.js + React).
+2 major problems in BC: (1) storage is costly (2) scalability.
+Tools: Truffle, Hardhat, IPFS, Geth, OpenZeppelin, Chainlink oracle. Emerging: DeFi, NFTs, Hyperledger Fabric (private BC). For professionals: Hyperledger Fabric, R3 Corda, Quorum.
+Why study BC (story of internet): internet = communication revolution but lacks one thing: TRUST. Blockchain = trust. BC is a disruptive technology.
+
+== p3–4 Terms ==
+Block: stores transactions with their hash value and data. Transaction: any state change in a blockchain. Smart contract: self-executing contract with terms and conditions written in lines of code. Ledger: records transactions in a BC. Token: digital asset (cryptocurrency). Bitcoin: most popular cryptocurrency. Hash: encrypted value of the data in the block. SHA256: hashing algorithm. Node: each computer connected to the BC network. Solidity: language for smart contracts in Ethereum. Ethereum: BC platform. Mining: the validation process in a BC. Miner: nodes which perform mining. Wallet: digital wallet to store, send and receive cryptocurrencies and other digital assets.
+Inventors of blockchain: Stuart Haber & W. Scott Stornetta (1990 paper on digital signature / timestamping).
+What is BC: "a distributed immutable ledger which is completely transparent".
+ - Ledger: place where you write all debit and credit entries (eg bank passbook).
+ - Immutable: centralized DB ledgers are mutable; in BC you cannot change the transaction, it is permanent.
+ - Distributed: computers connected via P2P; each holds the same copy (A,B,C,D,E). New block on A -> A tells B,C,D,E -> they verify & validate -> add to their copy.
+ - Transparent: ledger available to everyone in the network; transactions stored encoded, so you see that someone paid someone but not who.
+Formal def (IBM): "Blockchain is a shared, distributed ledger that facilitates the process of recording transactions and tracking assets in a network." Assets tangible (house, vehicle) or intangible (digital currency, IPR).
+Eg: shopkeeper tampers ledger entry Rs500 -> Rs600; with BC every node gets notified, tampering detected.
+
+== p5–7 Applications ==
+1 Product tracking (fake coffee "100% from Brazil"; scan barcode/QR -> origin, transport; eg Denmark COOP.DK app).
+2 Smart contract: Amul milk truck A -> shop B; IoT sensor: if temperature > 30°C cancel delivery & do not pay A, else deliver & transfer money (flowchart).
+3 International wire transfer: sender bank -> correspondent banks -> receiver bank; problems: commission 10–25%, slow. Eg JP Morgan instant 24x7.
+4 Healthcare: medical history of patient moving city A -> B; separate DBs mean redoing everything; solution: shared BC record.
+
+== p7–9 Data structure + hashing ==
+Data structure of BC: data stored as individual blocks linked together like a linked list. Each block fields: (i) Data (ii) Previous hash (iii) Hash of current block.
+Hashing algorithm: identifies previous block (like a human fingerprint). SHA-256: input (doc/audio/video) -> fixed output 64 hex chars x 4 bits = 256 bits. Input "h" vs "hv" -> completely different hashes.
+Characteristics/requirements of hash algorithm: (1) One-way: hash -> data not possible (2) Deterministic: same input always same output (3) Fast computation (4) Withstand collisions: very hard for 2 different inputs to give same hash (5) Avalanche effect: minor change in input -> hash changes completely.
+Blockchain formation: Block 01 (genesis, prev hash 0000000) hash 0000D8C42 -> Block 02 prev hash 0000D8C42 ... chain via prev-hash.
+Why BC is immutable: Govt records house purchase; register/central DB can be changed/hacked. In BC, hacker changes node C's data -> hash of C changes -> all following blocks D,E,F break (hash dependency / avalanche effect) -> network detects.
+
+== p9–10 P2P ==
+Centralized network: server + clients (eg YouTube); hacked server -> corrupted data to all clients. P2P: no server/client, every peer equal, anyone shares/requests data directly.
+
+== p10–11 Mining + Byzantine Generals ==
+Mining: transaction -> pool of miners -> solve mathematical problem -> first miner to solve creates block -> other miners verify & validate -> block added -> reward in cryptocurrency.
+Byzantine Generals Problem: 4 generals (G1–G4) around Byzantine kingdom want to attack at the same time, at different places, communicate by messages "attack/not attack". G4 is a traitor sending wrong info. Others proceed with MAJORITY of votes (G1,G2,G3 agree -> attack). Applies to distributed networks: nodes at different locations verify info by majority vote, same in blockchain. Note: if 50% correct and 50% hackers the network fails; probability very low.
+
+== p12–14 Solidity (U4 Ethereum material) ==
+Solidity: object-oriented, high-level, statically typed (declare data type at compile time), case-sensitive language for smart contracts on Ethereum; uses: voting, crowdfunding, blind auctions, multi-signature wallets; contract cannot be altered once deployed.
+Remix = Ethereum online IDE. demo.sol: // SPDX-License-Identifier: GPL-3.0 ; pragma solidity >=0.7.0 <0.9.0; contract demo { string public str = "Hello World"; }
+Compilation: source.sol -> solidity compiler -> ABI (Application Binary Interface = bridge between smart contract and outside world / frontend) + Bytecode (deployed on Ethereum blockchain; .sol itself is not deployed).
+ABI/bytecode points: bytecode public in readable form; contract doesn't have to be public; bytecode immutable; ABI = bridge apps <-> contract; ABI and bytecode cannot be generated without source code.
+SPDX: machine-readable license identifier comment at start of every source file (trust + avoid copyright issues). Pragma: tells compiler version range.
+State variables: declared inside contract; permanently stored in contract storage; cost gas (expensive); reading free, writing costly; default value changed via constructor / initialization at declaration / setter function. Local variables: declared inside a function.
+
+== p15–16 Consensus protocol ==
+2 services: (1) prevent attacks (2) competing chain problem.
+Types: PoW, PoS, others.
+Def: "Consensus protocol is a process in blockchain used to achieve agreement on a single data value among distributed network. These protocols are designed to achieve reliability in a network involving multiple users/nodes and establish trust."
+Objectives: coming to an agreement, collaboration, cooperation, equal rights to every node, mandatory participation of each node.
+Whenever a new block is added, consensus protocol checks whether block is correct or malicious; user must present a "proof" (energy consumption etc) to add a block; if checklist correct, block added and A rewarded with Bitcoin. Verification is NOT time taking; only creation of block is.
+Competing chain problem: A,B,C and E,F add different blocks at the same time -> conflict. Solution: network keeps the LONGEST chain; shorter chain discarded; its transactions go back to mempool; discarded blocks = ORPHAN blocks.
+Points to remember: (1) BC consensus better than BFT as it needs only 51% majority while BFT needs ~66% (2) orphan-block transactions dropped, miner gets no reward (3) so wait for 6 confirmations before assuming payment successful.
+
+== p17–23 Bitcoin ==
+History: 2008 US crisis (~9M jobs lost, 1.8M small businesses closed, Lehman Brothers collapsed; movie The Big Short); reason: greed, sub-prime loans. Bitcoin born, invented by Satoshi Nakamoto.
+Bitcoin: decentralized digital currency without central bank or single administrator, sent user to user on the peer-to-peer bitcoin network without intermediaries; uses BC technology. Trust: fiat backed by government; bitcoin trust depends on consensus algorithms using mathematical problems.
+Bitcoin ecosystem: miner, node, large miner, mining pool. Blockchain (technology) vs coin/protocol (Bitcoin, Waves, Ethereum).
+Monetary policy: (1) Halving: miner reward halves every ~4 years (210,000 blocks). Table: launch 03/01/2009 block 0 reward 50 BTC; 28/11/2012 210,000 -> 25; 09/07/2016 420,000 -> 12.5; 11/05/2020 630,000 -> 6.25; 2024 840,000 -> 3.125; 2028 -> 1.5625; max supply ~2140 -> 0. Total 21 million. (2) Block frequency: ~10 min per block.
+Mining math problem = the NONCE: block fields Block No, Nonce, Data, Prev hash, Hash; miner can alter only the nonce; changing nonce changes hash.
+Nonce: number miners are solving for. Target: number that block hash must be below to be added; target adjusts every 2016 blocks (~2 weeks) so blocks are mined once every 10 min on average.
+Miner keeps changing nonce (73, 45, 65, 512...) until hash < target -> solved -> reward. Fixing more leading zeros = smaller target = harder.
+Probability example: target with 19 leading zeros. Total 64-hex hashes = 16^64 ≈ 10^77. Valid hashes = 16^(64-19) ≈ 10^54. P(random hash valid) = 10^54/10^77 ≈ 10^-23 -> why mining needs huge effort.
+Who adjusts difficulty: moving average targeting avg number of blocks per hour; if too fast, difficulty increases (Satoshi Nakamoto). Target history: 3/01/2009–18/12/2009 target never changed (few miners).
+Hardware: CPU <10 MH/s, GPU <1 GH/s, ASIC >110 TH/s.
+Mining pool: small miners join to compete with big companies. Benefits: no costly equipment, no setup worry, rewards distributed by hashrate (mining power), no wastage of power.
+Nonce range: 32-bit, 0 to 2^32-1 ≈ 4x10^9. Total hashes 10^77 >>>> 4x10^9 nonces -> not enough nonces. Modern miner 10^8 hashes/s -> 4x10^9 nonces in 40 s. When nonces exhausted -> TIMESTAMP changes (also input to SHA256) -> new hash space.
+
+== p23 Merkle tree ==
+"Mathematical data structure composed of hashes of different blocks of data which serves as a summary of all the transactions in a block." Diagram: T1..T4 -> H1..H4 -> H12 = Hash(H1+H2), H34 = Hash(H3+H4) -> H1234 = Hash(H12+H34) (root). Built bottom-up. Merkle root stored in block header. Allows efficient & secure verification of content in a large body of data; verifies consistency and content.
+Benefits: maintains integrity & validity of data; saves memory; proofs require little info transmitted across network.
+
+== p24 Architecture + types ==
+Block = header + list of transactions. Header: (1) previous block hash (2) Merkle root hash (3) version no (4) timestamp (5) nonce (6) difficulty.
+Types: public, private, consortium, hybrid. Public: no restriction on participant/validator. Private: participants invited; transactions visible only to members; centralized & better controlled. (consortium left blank)
+
+== p26–28 Models for Blockchain (UNIT I) ==
+"A model represents how the functional components of a system are interconnected in one's perception or for a purpose." Architectural model = software design at highest abstraction level; identifying design aspects to achieve embedded characteristics using BC components.
+Embedded characteristics: decentralization, cryptography, immutability, transparency, provenance, anonymity.
+Components: nodes, transaction, block, chain, miners, consensus.
+Design aspects: (1) BC platform itself (2) distributed ledger maintenance (consensus) (3) access control, cryptographic requirements of the block (4) role of nodes and their discovery (5) transactions that make up a block (6) underlying network.
+LAYERED ARCHITECTURE MODEL (diagram, top to bottom): Application layer (business logic, contracts) / Blockchain tools & libraries (Ethereum, Ripple, Hyperledger) / Security layer (identity mgmt, access control) / Distributed ledger (ledger transaction, consensus mechanism, incentive mechanism) / Data management layer (timestamp, block data, hash, Merkle tree, cryptography) / Infrastructure layer (network, nodes, H/W); "Programming tools" on the side spanning the middle layers.
+1 Application layer: requirement spec, SLA, UI, functional & non-functional requirements added as rules to layers below.
+2 Tools & libraries: APIs, libraries, interface to set rules and configure network; development tools for writing, documenting, testing, deploying, monitoring DApps. Eg Bitcoin = crypto framework; Ethereum & Ripple = crypto + smart contracts; Hyperledger = open source tool.
+3 Security layer: essential for permissioned BC (private & hybrid); identity management (digital identities of nodes and roles); access control (list of functions/data each identity may use -> role-based).
+4 Distributed ledger: 3 sub-components: ledger (append-only storage of validated blocks), consensus mechanism (PoW, PoS, PBFT), incentive mechanism (specific to cryptocurrency networks).
+5 Data management layer: heart of BC network; transaction = smallest building block of records.
+6 Programming tools: C/C++, Python, Java, Ruby for nodes; HTML, CSS, Node.js for UI.
+7 Infrastructure layer: physical and virtual resources, nodes, communication network, protocols.
+CONCISE ABSTRACT MODEL: 7 layers -> 4: Application layer / Execution engine / Data model / Consensus.
+Summary table (functional focus | BC layer | workload): contracts of the business | application layer | any business solution · language compilers, VM, dockers | execution engine (runtime environment) | execution engine · blocks, transactions, indexing | data model | analytics, I/O heavy · PoW, PoS, PBFT | consensus | commits.
+
+== p29 Garay Model ==
+"Dr. Juan Garay, creator of 'the bitcoin spine convention: examination and applications' [= 'The Bitcoin Backbone Protocol: Analysis and Applications', Garay–Kiayias–Leonardos 2015], suggested that the BC executes a conveyed [distributed] record which tracks the exchanges between the bitcoin clients. New exchanges are added to the record when one of the diggers [miners] creates a proof of work, producing another block, which is then added to the BC."
+"Garay focuses on cryptographic conventions [protocols] and plans which is a key part of new functionalities and security methods of BC."
+Formula: G(s_{i-1}, x_{i-1}, ctr) -> H(.) < T -> G(s_i, x_i, ctr)   where G and H = cryptographic hash functions, x_i = added exchanges [transactions], ctr = counter (nonce), T = target.
+RLA Model: heading only, page left BLANK.
+
+== p30–31 Blockchain security + cryptography (UNIT II) ==
+"Rest Unit II & Unit III from Notes pdf."
+BC security: data structure with inherent security qualities, based on cryptography, decentralization and consensus, which ensure trust in transactions. Public BC lets anyone join, participants unknown; private BC uses identity to confirm membership & access privileges, only known organizations.
+Cryptography: "process of hiding or coding information so that only the person a message was intended for can read it." Sender -> plaintext -> encryption (algorithm + key) -> ciphertext -> decryption (algorithm + key) -> original message.
+Types: symmetric, asymmetric, hash.
+1 Symmetric: one key to encrypt and decrypt; also called secret key / private key cryptography (Alice -> E(K) -> ciphertext -> D(K) -> Bob).
+2 Asymmetric: a pair of keys; public key known to everyone, private key known only to that person (encrypt K1, decrypt K2).
+3 Hash function: no key; variable-length message -> hash function -> fixed-length hash value.
+
+== p31–32 Intel SGX ==
+Intel SGX (Software Guard Extensions): set of instruction codes implementing a trusted execution environment built into some Intel CPUs; for secure remote computation, secure web browsing, DRM; protects data in use via application isolation.
+SGX in BC: (i) secure execution environment (ii) smart contract security (iii) data oracles in DeFi (iv) privacy-preserving transactions (v) network security, reducing MITM risk.

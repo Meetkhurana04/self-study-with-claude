@@ -1,0 +1,259 @@
+# UNIT 4 BC in Financial Services.pdf | Drive id: 1tQLbt-sOVdVS_X9vvgjrbnkmxpuOHHW8 | extracted via Drive read_file_content (typed PDF, full text)
+
+UNIT IV
+
+BLOCKCHAIN IN FINANCIAL SERVICES
+
+Blockchain technology provides various opportunities for the traditional financial services including among which:
+
+- Increasing the efficiency of the financial transactions through reducing its cost and making it fast, secure and traceable across the financial system.
+
+- Ensuring transparency, and trustworthiness which are two elements at the heart of the financial transaction.
+
+- Facilitating cross-border settlements and improving back-office infrastructure.
+
+- Smoothing true peer-to-peer cash and transfer of assets.
+
+- Increasing financial inclusion by affording easy, and digitalized financial transactions at a relatively low cost to billions of unbanked persons around the globe especially in developing countries.
+
+Banks could benefit from using blockchain in many and diversified banking activities. Using blockchain in the banking sector, could enhance trust, efficiency, transparency, avail information, increase the availability of the banking services and reduce time and cost associated with providing such services. "Know Your Customer" (KYC) procedures are among those areas. This process consumes considerable time and money; yet, banks still struggle to detect some ill-legal financial activities like money laundering, tax evasion, and terrorism finance.
+
+Cross-Border Payment
+
+Blockchain technology is a potential solution to the inefficiencies of traditional cross-border payment systems:
+
+• Speed: Blockchain-based payments can be completed in seconds, rather than days.
+
+• Cost: Blockchain can reduce transaction costs by up to 80% compared to traditional methods.
+
+• Security: Blockchain technology is secure and provides end-to-end traceability of payment-related data.
+
+• Transparency: Blockchain features like automated recordkeeping and smart contracts enhance transparency and efficiency.
+
+• Accessibility: Anyone with an internet connection can access blockchain technology.
+
+Blockchain is a distributed ledger technology (DLT), which means that participants share copies of the ledger. New transactions are added in blocks that are cryptographically secured and linked to previous blocks.
+
+Some challenges to blockchain adoption include:
+
+• Price volatility: Many cryptocurrencies suffer from price volatility.
+
+• Regulation: Regulation for blockchain is still in its infancy.
+
+• Knowledge: Legacy banking and payment systems are well-understood, while concepts of blockchains, keys, and wallets are still unfamiliar.
+
+PayPal is an online platform that supports the transfer of Bitcoin, Bitcoin Cash, Ethereum, and Litecoin. Blockchain for cross-border payments: an overview
+
+Traditional payment and banking rails no longer suit our globally connected, digitally- natured world.
+
+To send a payment or settle funds across borders, money must pass through multiple dislocated banking systems and intermediaries, adding cost and time with every hop. Meanwhile, millions of people around the world are locked out from centralised financial systems.
+
+Blockchains and cryptocurrencies have emerged as a viable alternative to traditional cross-border payment and settlement methods. Blockchains operate 24/7, the cost of transacting is negligible, settlement is full and final, access is available to anyone with an internet connection, and the technology has been proven to work securely.
+
+But for businesses, blockchain adoption also comes with risk. Many cryptocurrencies suffer from price volatility, while regulation is still in its infancy. Knowledge can also be an issue. Legacy banking and payment systems are well-understood, while concepts of blockchains, keys and wallets are still unfamiliar.
+
+As with other cross-border payment methods, fintech businesses are helping businesses explore the opportunities. Fintechs can offer expertise and focus, making blockchain adoption easier and less risky.
+
+Difference between Ripple and Stellar
+
+Last Updated : 17 Oct, 2024
+
+• •
+
+Ripple and Stellar are both blockchain platforms that aim to improve cross-border payments, but they have different focuses. Ripple is designed for banks and financial institutions, helping them transfer money quickly and efficiently using its digital currency, XRP. On the other hand, Stellar targets individuals and communities, aiming to make financial services accessible to everyone, especially those without traditional banking options. While they share similar technology, their goals and audiences set them apart in the world of digital finance.
+
+Table of Content
+
+• What is Ripple?
+
+• What is Stellar?
+
+• Difference between Ripple and Stellar
+
+• Conclusion
+
+• FAQs related to Difference between Ripple and Stellar What is Ripple? Ripple is a digital payment protocol and cryptocurrency designed to facilitate fast and cost-effective international money transfers. Founded in 2012, Ripple aims to provide a solution for cross-border payments by enabling real-time transactions between different currencies. 1. RippleNet: A network of banks and financial institutions that use Ripple's
+
+technology to process payments efficiently and securely. 2. XRP: The native digital currency of the Ripple network, used as a bridge currency to facilitate exchanges between different fiat currencies, reducing transaction costs and time. 3. Ripple Protocol Consensus Algorithm (RPCA): This consensus mechanism allows transactions to be confirmed quickly and securely without the need for mining, making it more energy-efficient compared to traditional blockchain networks. 4. Use Cases: Ripple is primarily focused on improving the operations of banks and financial institutions, enhancing liquidity, and streamlining cross-border payment processes. What is Stellar? Stellar is a decentralized blockchain platform designed to facilitate low-cost international money transfers and enhance financial inclusion. Founded in 2014 by Jed McCaleb, one of the co-founders of Ripple, Stellar aims to connect banks, payment systems, and individuals to streamline cross-border transactions.
+
+1. Stellar Network: A global payment network that allows users to send and receive
+
+money in various currencies, making transactions faster and more affordable. 2. Lumens (XLM): The native cryptocurrency of the Stellar network, used to facilitate
+
+transactions and serve as a bridge currency between different fiat currencies. 3. Stellar Consensus Protocol (SCP): A unique consensus mechanism that enables fast and secure transaction processing without relying on mining, allowing for quick confirmations and reduced energy consumption. 4. Focus on Financial Inclusion: Stellar is dedicated to providing access to financial services for underserved populations, particularly in developing regions, by enabling low-cost remittances and microtransactions. Difference between Ripple and Stellar
+
+Feature Ripple Stellar
+
+Founded 2012 2014
+
+Founder Chris Larsen and Jed McCaleb Jed McCaleb
+
+Native Currency XRP Lumens (XLM)
+
+Consensus Mechanism
+
+Ripple Protocol Algorithm (RPCA) Consensus
+
+Stellar Consensus Protocol (SCP)
+
+Transaction Speed 3-5 seconds 3-5 seconds
+
+Transaction Costs Very low (fractions of a cent) Very low (fractions of a cent)
+
+Cross-border payments for Use Cases
+
+banks, liquidity sourcing
+
+Remittances, microtransactions, financial inclusion
+
+Network Structure
+
+Centralized with decentralized features some
+
+Decentralized and open-source
+
+Strong partnerships with Partnerships
+
+financial institutions
+
+Collaborations with NGOs and development organizations
+
+Feature Ripple Stellar
+
+Regulatory Challenges
+
+Ongoing legal issues with the SEC
+
+Generally viewed as compliant but still monitored
+
+Conclusion In conclusion, Ripple and Stellar are both innovative blockchain platforms aimed at improving money transfers, but they serve different purposes. Ripple focuses on enhancing cross-border payments for banks and financial institutions using its digital currency, XRP. In contrast, Stellar is dedicated to promoting financial inclusion, enabling low-cost transactions for individuals and underserved communities with its currency, Lumens (XLM). While both platforms share similar technology and goals of facilitating faster and cheaper transactions, their target audiences and specific applications set them apart in the digital finance landscape.
+
+PROJECT UBIN
+
+Project Ubin was a multi-phase, multi-year project that explored the use of blockchain and Distributed Ledger Technology (DLT) in the financial industry. The project's goals were to:
+
+• Better understand the potential benefits of DLT and blockchain
+
+• Develop more efficient and user-friendly alternatives to current systems
+
+• Inform the industry and MAS on the learnings of DLT and blockchain
+
+• Set the foundation for future digital money and digital asset initiatives
+
+The project was a collaboration between the Monetary Authority of Singapore (MAS) and the industry. MAS is Singapore's central bank and financial regulatory authority.
+
+Here are some highlights from Project Ubin:
+
+Phases
+
+The project had five phases, each aimed at solving challenges faced by the financial industry and blockchain ecosystem.
+
+Technology
+
+The project used Quorum's Raft consensus mechanism, Zero Knowledge Security Layer (ZSL), and other technologies.
+
+Outcomes
+
+The project informed the industry and MAS on the learnings of DLT and blockchain. It also set the foundation for future initiatives, such as Ubin+, which explores cross- border connectivity with other central banks.
+
+Prototype
+
+The project developed prototypes that allowed the transfer of tokenized assets on a trade-by-trade basis.
+
+Project Ubin is a collaborative project with the industry to explore the use of Blockchain and Distributed Ledger Technology (DLT) for clearing and settlement of payments and securities.
+
+DATA AND PRIVACY CONSENTS
+
+Blockchain technology can help financial services companies comply with data privacy regulations and improve consent management:
+
+User control
+
+Blockchain's decentralized and immutable ledger allows users to control their data and only share it after giving consent.
+
+Transparency
+
+Blockchain's transparent nature can help increase customer trust and confidence in the system.
+
+Data sharing tracking
+
+Blockchain-based frameworks can track data sharing between banks and third- party providers, allowing regulatory bodies to communicate with customers about any violations.
+
+Privacy and security
+
+Permissioned blockchains can provide a high level of privacy and security, as users need verified credentials and access to alter or access transaction information.
+
+Multi-party verification
+
+Blockchain's multi-party verification makes cyberattacks nearly impossible.
+
+However, the transparency of blockchain can also raise concerns about unintended data exposure. It's important to balance transparency and privacy to prevent blockchain from being used for unauthorized data access or surveillance.
+
+It offers transparent loan underwriting and pricing and ensures full traceability of lending-related data. For mortgage lending specifically, blockchain helps eliminate manual efforts across the document-intensive mortgage close procedures and achieve a 50% shorter total transaction time throughout the mortgage cycle.
+
+Automating on blockchain
+
+we.trade developed a blockchain trading solution based on the IBM Blockchain Platform running on IBM Cloud®, using the Hyperledger Fabric framework from the Linux Foundation, to reduce the friction involved in cross-border trade and provide businesses with a simple way of conducting international transactions.
+
+Companies are brought onto the blockchain platform by their banks, which eliminates potential concerns about the ability to trust counterparties. Previously, the numerous legal, financial and cultural risks associated with trading with a foreign partner may have discouraged companies from trading internationally. However, all users of the we.trade platform have already gone through international Know Your Customer processes to ensure they comply with applicable anti-money laundering regulations, mitigating these risks considerably.
+
+Blockchain serves as a secure, shared database that cannot be controlled by any single entity and has no single point of failure. Every entry on a blockchain is given a timestamp and a unique cryptographic signature. The blockchain platform developed by we.trade and IBM has two main features that help empower enterprises of all sizes to take part in international trade: distributed ledger technology (DLT) and smart contracts.
+
+The DLT ensures that all relevant parties have access to the same information regarding trade deals at the same time, and that no single party has control over this data. If Company A makes a change to the terms of its trading agreement with Company B, then this will alter the cryptographic hash in the blockchain, and all other parties, including Company B, banks and any other intermediaries, will be alerted to the change immediately.
+
+Blockchain technology is a promising way to improve supply chain finance (SCF) by making transactions more efficient, transparent, and authentic:
+
+Transparency: Blockchain creates a single digital ledger that all stakeholders can access and update in real time. This eliminates the lack of transparency that can cause delays in traditional SCF systems.
+
+Efficiency: Blockchain can shorten transaction processes and improve capital operation efficiency.
+
+Tamper-proof data: Blockchain provides real trade data that cannot be tampered with.
+
+Cost reduction: Blockchain can help businesses drive down costs.
+
+Faster production: Blockchain can help businesses speed up production.
+
+Ethical operations: Blockchain can help ensure producers maintain ethical operations.
+
+Blockchain is a distributed database that's shared across a computer network's nodes. It's best known for its role in cryptocurrency systems, but it can also be used to record the origin, movement, and transfer of anything of value.
+
+SUPLLY CHAIN FINANCE
+
+Supply chain finance (SCF) refers to the techniques and practices used by banks and other financial institutions to manage the capital invested into the supply chain and reduce risk for the parties involved.
+
+Supply chain finance (SCF) is a financing method that allows buyers to extend payment terms to suppliers while still providing the option for suppliers to receive early payment. SCF is also known as supplier finance or reverse factoring.
+
+Here's how SCF works:
+
+Buyer and supplier agree
+
+The buyer and supplier agree on payment terms.
+
+Supplier invoices buyer
+
+The supplier invoices the buyer and forwards it to a financial institution.
+
+Financial institution pays supplier
+
+The financial institution pays the supplier a portion of the invoice amount, usually around 80%.
+
+Buyer pays invoice
+
+When the invoice is due, the buyer pays the remaining balance to the financial institution. The financial institution then sends the remaining balance to the supplier, minus any fees.
+
+SCF can benefit both buyers and suppliers:
+
+Buyers: Buyers can improve their working capital position and cash flow.
+
+Suppliers: Suppliers can receive early payment on their invoices, which can help them generate additional cash flow and minimize risk. Suppliers can also access financing at a lower cost than other methods because the funding cost is based on the buyer's credit rating.
+
+SCF is a buyer-led financing method, and it's often used to optimize working capital for large corporations and their suppliers.
+
+https://www.bvnk.com/blog/cross-border-payments-companies
+https://www.geeksforgeeks.org/ripple-vs-stellar/#what-is-ripple
+https://www.geeksforgeeks.org/ripple-vs-stellar/#what-is-stellar
+https://www.geeksforgeeks.org/ripple-vs-stellar/#ripple-vs-stellar
+https://www.geeksforgeeks.org/ripple-vs-stellar/#conclusion
+https://www.geeksforgeeks.org/ripple-vs-stellar/#faqs
+https://www.geeksforgeeks.org/what-is-ripple-blockchain/
+https://www.geeksforgeeks.org/what-is-stellar-blockchain/
+https://www.geeksforgeeks.org/blockchain-technology-introduction/

@@ -1,0 +1,282 @@
+Previous-year Blockchain question papers (other universities), text extracted verbatim from Google Drive PDFs.
+Extraction notes:
+- Paper 6 (IT_R18_4_2.pdf) also holds Data Science and Adhoc & Sensor Networks model papers: those were skipped, only the 3 Blockchain Technology model papers are kept.
+- Paper 4 (Aug-2022.pdf, VTU) came out of the PDF with its text out of order. It is kept as extracted, with a best-effort reconstruction after it.
+- Paper 7 is the same AKTU KCS-714 2021-22 paper as Paper 2 (retyped copy).
+- Paper 5: ResearchGate cover-page links removed.
+
+===== 1. 91862-MCA-PGCA-1967-sem-4.pdf (Drive id 1Er30jT6l95YgWvz08N0CayG0HlX9Qpru) =====
+Roll No. Total No. of Pages : 2 Total No. of Questions : 09
+
+MCA (Sem.–4) IOT & BLOCKCHAIN TECHNOLOGY Subject Code : PGCA1967 Paper ID : 91862 Date of Examination : 18-05-23 Time : 3 Hrs. Max. Marks : 70
+
+INSTRUCTIONS TO CANDIDATES :
+1. SECTION-A is COMPULSORY consisting of TEN questions carrying TWO marks each. 2. SECTION - B & C have FOUR questions each. 3. Attempt any FIVE questions from SECTION B & C carrying TEN marks each. 4. Select atleast TWO questions from SECTION - B & C.
+
+SECTION-A
+l) Write short notes on :
+a) What is IoT?
+b) Name the communication protocols used in IoT architecture.
+c) What is the purpose of a functional block?
+d) Mention few domain specific applications of IoT.
+e) What is a sensor and an actuator in IoT system?
+f) Outline the characteristics of a smart contract.
+g) How transaction in bitcoin network takes place?
+h) Differentiate block propagation and block delay.
+i) What is block mining?
+j) How is blockchain used in KYC based applications?
+
+SECTION-B
+2) Describe the communication models and communication APIs in IoT framework.
+3) Briefly explain the different IoT levels and deployment templates.
+4) Discuss the protocols: MQTT, CoAP and ZigBee used in IoT communication model.
+5) Elaborate any two application domains where use of IoT can be beneficial and how?
+
+SECTION-C
+6) What is a bitcoin script? Discuss Bitcoin P2P network components.
+7) Describe various security attacks in blockchain highlighting 50% majority attack.
+8) Explain in detail how can Distributed Consensus works on a blockchain network?
+9) Write short notes on the following:
+a) Payments and double spending problem
+b) Public vs. Private blockchain.
+
+===== 2. Blockchain Architecture Design KCS-714.pdf (Drive id 1a6cV9Bo3IbsNiz78QPsR_m9vpIiJk8YT) =====
+B. TECH (SEM VII) THEORY EXAMINATION 2021-22 BLOCKCHAIN ARCHITECTURE DESIGN Time: 3 Hours Total Marks: 70 Note: 1. Attempt all Sections. If require any missing data; then choose suitably.
+Subject Code: KCS714 (AKTU, QP22O1P_132, 05-Jan-2022)
+
+SECTION A 1. Attempt all questions in brief. 2 x 7 =14
+a. What is the principle on which Blockchain technology is based on?
+b. Why is Blockchain a trusted approach?
+c. Name the two types of records that are present in the Blockchain database?
+d. Differentiate between the term Hyper ledger and Blockchain.
+e. What are Encryption in Blockchaining and its role in Blockchain?
+f. What are the different types of tokens used in Blockchains?
+g. What are the application Block identifiers in Blockchaining?
+
+SECTION B 2. Attempt any three of the following: 7 x 3 = 21
+a. What type of records can be kept in a Blockchain? Is there any restriction on same?
+b. Explain the major elements of the Blockchain ecosystem in detail?
+c. Mention the difference State difference between proof-of-work & proof-of-stake in Blockchaining.
+d. What are the key principles in Blockchain that are helpful in eliminating the security threats that needs to be followed?
+e. What is the application of Merkle trees? Write use of Merkle trees in Blockchains?
+
+SECTION C
+3. Attempt any one part of the following: 7 x 1 = 7
+(a) What are function modifiers in Solidity? How is Blockchain distributed ledger different from a traditional ledger?
+(b) What is the concept of Double Spending? What is a DAPPS in Blockchain?
+4. Attempt any one part of the following: 7 x 1 = 7
+(a) Write and explain the Blockchain Architecture in depth. What are the primary benefits of immutability in Blockchaining?
+(b) Explain the steps that are in the Blockchain project implementation. Mention the significance of blind signature and how it is useful?
+5. Attempt any one part of the following: 7 x 1=7
+(a) What are the key principles in Blockchain that are helpful in eliminating the security threats that needs to be followed
+(b) Mention and list the parts of EVM memory in Blockchaining.
+6. Attempt any one part of the following: 7 x 1=7
+(a) Name organizations that can use Blockchain technology. What is the difference between Blockchain and database?
+(b) What is the concept of executive accounting? Does Blockchain support the same?
+7. Attempt any one part of the following: 7 x 1 =7
+(a) Which cryptographic algorithm is used in Blockchain? Explain in detail.
+(b) Mention various limitations of Blockchaining in detail with proper representation.
+
+===== 3. cs-802-a-block-chain-technologies-may-2022.pdf (Drive id 1FHYexbA7zn6KBEPU4aKzTW1EhQp4mH2c) =====
+Total No. of Questions: 8 | Total No. of Printed Pages 3
+CS-802 (A) (GS) B.Tech., VIII Semester Examination, May 2022 Grading System (GS) (RGPV)
+Block Chain Technologies Time: Three Hours Maximum Marks: 70
+Note: i) Attempt any five questions. ii) All questions carry equal marks. iii) In case of any doubt or dispute the English version question should be treated as final.
+(Hindi translations omitted.)
+
+1. a) Define the three major characteristics of money that Bitcoin possesses.
+   b) Differentiate between public versus private block chain.
+2. a) Describe four components of block chain technology.
+   b) What is a Hash function? Write down the properties of a Hash function.
+3. a) Discuss the working of a digital signature.
+   b) Discuss whether a public block chain requires its own native cryptocurrency to provide incentives to its validator network.
+4. a) Describe the process of PoW.
+   b) Discuss why an organization might decide to implement a block chain solution?
+5. a) Identify potential issues that companies face with smart contracts in the supply chain.
+   b) What are the design issues for permissioned block chain?
+6. a) Explain Lamport-Shostak-Pease BFT algorithm.
+   b) Give a brief note on distributed consensus in closed environment.
+7. a) How block chain is revolutionizing the traditional business network? Explain with example.
+   b) Why Know Your Customer (KYC) is important in financial area?
+8. Write short notes on the following.
+   i) Hyperledger fabric
+   ii) Ripple and Corda
+   iii) Cross border payments
+
+===== 4. Aug-2022.pdf (Drive id 1UUeod3Oqbbi1XOacJ5fGiRkjIEmPz_se) =====
+--- Raw extraction (out of order, as returned) ---
+Vtu Question Paper
+n, appeal to evaluator and /or equations written eg, 42+8=50, will be treated as malpracti On completing your answers, compulsorily draw diagonal cross lines on the remaining blank pages. Important Note
+List out the limitations and applications of the block chain technology. Write a note on: i) E-Governance
+Module-5
+a. What are the Myths vs reality of block chain technology.
+8 b. 7 a b. i) ii) 6 a
+Write a short note on:
+USN
+Second Semester M.Tech. Degree Examination, July/August 2022 Block Chain Technology
+Time: 3 hrs.
+Note: Answer any FIVE full questions, choosing ONE full question from each module
+Module-1
+Explain the growth of block chain with network view block diagram.
+1 a. b.
+With a neat diagram, explain the generic elements of block chain.
+2 a. 3 b. a. OR
+Define block chain. Explain the different types of block chain. Explain the following: i) CAP Theorem
+Module-2
+Explain Byzantine models of fault tolerance. b. Explain various transactions for bitcoin.
+4 a. b. 5 a. b.
+Explain the following: i) Markley Tree
+Explain bitcoin scripting languages and their uses Write a note on the following: i) GRAY Model
+(10 Marks) x many
+ii) Hyperledges fabric. (10 Marks) OR (10 Marks)
+ii) Contract enforcement mechanism. (10 Marks) (10 Marks)
+ii) Smart contracts (10 Marks) OR
+CBCS SCHEME (vturesource.com)
+
+--- Best-effort reconstruction (VTU M.Tech Sem 2, CBCS, Jul/Aug 2022, 5 modules, each question 20 marks = 2 x 10) ---
+Question numbers/module boundaries for Modules 3-4 are uncertain because the PDF text order is scrambled.
+- Explain the growth of block chain with network view block diagram.
+- With a neat diagram, explain the generic elements of block chain.
+- Define block chain. Explain the different types of block chain.
+- Explain the following: i) CAP Theorem ii) (one of: Hyperledger fabric / Smart contracts / Contract enforcement mechanism)
+- Explain Byzantine models of fault tolerance.
+- Explain various transactions for bitcoin.
+- Explain the following: i) Markley [Merkle] Tree ii) ...
+- Explain bitcoin scripting languages and their uses
+- Write a note on the following: i) GRAY [Garay] Model ii) ...
+- Write a short note on: i) ... ii) Smart contracts / Contract enforcement mechanism / Hyperledger fabric
+- (Module-5) What are the Myths vs reality of block chain technology.
+- (Module-5) List out the limitations and applications of the block chain technology.
+- (Module-5) Write a note on: i) E-Governance ii) ...
+
+===== 5. samplequestionpaperforBlockchainforEngineersBlockchainExamBlockchainCouncil.pdf (Drive id 1B0DliluaQzs-8tkIDinohN-jHQVV-JdM) =====
+Sample Question Paper for Blockchain Exam - Blockchain Council Prep Exam Question Paper (ResearchGate, Ravindhar Vadapalli, K L University, Dec 2020)
+TOTAL MARKS: 60 MARKS TIME: 2 HRS
+
+Section-A
+Write Short Notes / Short Answer Questions (5 Points)
+Answer Any Five Questions (5Q X 5Marks =25 Marks)
+Write with Examples and Charts wherever Applicable
+1. Shared ledger 2. Permissions 3. Consensus 4. Smart contracts 5. Information frictions 6. Interaction frictions
+
+Section-B
+Answer Any 5 Questions (5 Q x7Marks =35 Marks) (15 TO 20 Points)
+All Questions Must Be Answered with Suitable Examples
+7. Explain Tracing Blockchain's Origin?
+8. Discuss The shortcomings of current transaction systems?
+9. Explain The emergence of bitcoin ?
+10. Explain The birth of blockchain along with the history of blockchains?
+11. How Blockchain is Revolutionizing the Traditional Business Network ? Explain with example?
+12. Write a shot note on Exploring a blockchain application?
+
+===== 6. IT_R18_4_2.pdf (Drive id 1m6lvbrBUeqQxFAimoc8F-cebk7XqP6oY) =====
+(Only the Blockchain Technology papers kept. Skipped: Tools and Techniques of Data Science R18A1209 Model Papers 1-2, Adhoc and Sensor Networks R18A1210 Model Papers 1-3.)
+
+--- Model Paper-1 ---
+R18 Code No. R18A0534 MALLA REDDY COLLEGE OF ENGINEERING & TECHNOLOGY (Autonomous Institution –UGC, Govt. of India)
+IV B.Tech – II Semester Model Paper -1 Blockchain Technology (Information Technology)
+Time: 3 Hours Max. Marks: 70
+Note: This question paper consists of 5 sections. Answer Five Questions, Choosing One Question from each Section and each Question carriers 14 marks.
+SECTION-I
+1. What is Blockchain? Explain in detail about centralized, decentralized and distributed systems with a neat diagram? [14M]
+OR
+2. Explain about CAP theorem and illustrate the methods of decentralization in detail. [14M]
+SECTION-II
+3. A. Explain about Asymmetric Cryptography in Blockchain ? [7M]
+   B. What is the need of Consensus Algorithms in Blockchain and explain Proof-of-Work (PoW) and Proof-of-Burn(PoB) algorithms in detail? [7M]
+OR
+4. Write notes on A. Cryptographic Primitives. [7M] B. Bitcoin Improvement Proposals (BIPs). [7M]
+SECTION-III
+5. Explain in detail about the structure of a block in Bitoin Blockchain and Bitcoin installation. [14M]
+OR
+6. Discuss about bitcoin investment and buying and selling bitcoins. [14M]
+SECTION-IV
+7. Writes notes on A. Precompiled Contracts. [7M] B. Accounts and its Types in Ethereum. [7M]
+OR
+8. Explain Ethereum Block header in detail and different type's wallets in Ethereum? [14M]
+SECTION-V
+9. Explain how Ricardian Contracts are different from Smart Contracts. Also discuss about DAO in detail ? [14M]
+OR
+10. What are the projects under the Hyperledger? Explain in detail about Hyperledger Fabric and Hyperledger Sawtooth? [14M]
+
+--- Model Paper-2 ---
+Code No. R18A0534 MALLA REDDY COLLEGE OF ENGINEERING & TECHNOLOGY
+IV B.Tech – II Semester Model Paper -2 Blockchain Technology (Information Technology)
+Time: 3 Hours Max. Marks: 70 (same instructions as Model Paper-1)
+SECTION-I
+1. Briefly explain decentralization frame work with example? [14M]
+OR
+2. List the comparison between centralized and decentralized systems (networks/applications) and write notes on routes to decentralization? [14M]
+SECTION-II
+3. A. List out the different services of cryptography with neat diagram in Block chain? [7M]
+   B. Illustrate the Asymmetric Cryptography in Block chain. In detail? [7M]
+OR
+4. What is Bit coin Improvement Proposals (BIPs) ? Describe in detail about various consensus algorithm ? [14M]
+SECTION-III
+5. What is bit coin? Explain working mechanism of bit coin with transaction and structure? [14M]
+OR
+6. What is wallet in bit coin? Explain in detail about the different types of wallet with example? [14M]
+SECTION-IV
+7. What is Ethereum blockchain? Illustrate the Elements of Ethereum blockchain? [14M]
+OR
+8. A. briefly explains block and its various components with neat diagram? [7M] B. Analyze the Ether with Ethereum Network? [7M]
+SECTION-V
+9. Define Hyperledger and draw the reference architecture services of hyperledger and explain each component? [14M]
+OR
+10. With neat sketch design corda architecture and explain each application with example. Sawtooth? [14M]
+
+--- Model Paper-3 ---
+Code No. R18A0534 MALLA REDDY COLLEGE OF ENGINEERING & TECHNOLOGY
+IV B.Tech – II Semester Model Paper -3 Blockchain Technology (Information Technology)
+Time: 3 Hours Max. Marks: 70 (same instructions as Model Paper-1)
+SECTION-I
+1 Describe about CAP theorem and block chain. Also discuss about benefits and limitations of block chain. [14M]
+OR
+2 Explain in detail about centralized, decentralized and distributed system [14M]
+SECTION-II
+3 Interpret cryptographic primitives, asymmetric cryptography, public and private keys in the context of block chain. [14M]
+OR
+4 Explain Bitcoin improvement proposals (BIPs) and Consensus Algorithms in blockchain [14M]
+SECTION-III
+5 What is Bitcoin improvement proposals (BIPs), Bitcoin investment and buying and selling bitcoins, Bitcoin installation and Bitcoin Programming. [14M]
+OR
+6 What is Transactions? Explain wallets and its types. [14M]
+SECTION-IV
+7 What is Ethereum? Explain about Elements of the Ethereum block chain. [14M]
+OR
+8 Write notes on A. Scalability and security issues [7M] B. Accounts and its types. [7M]
+SECTION-V
+9 Give notes on Hyperledger, Sawtooth and its core features. [14M]
+OR
+10 Interpret about Smart Contract, Hyperledger, History of Smart Contract, Ricardian contracts. [14M]
+
+===== 7. BLOCKCHAIN-ARCHITECTURE-DESIGN-Question-Paper-21-22.pdf (Drive id 1hAcp9L-FqIu_ypZCrSnoqCQ6aCMb4I48) =====
+(Same questions as Paper 2, AKTU KCS-714 2021-22, retyped. Section B marks printed as 10 each here, header says 3*7=21.)
+BTECH (SEM-7) BLOCKCHAIN ARCHITECTURE DESIGN 2021-22
+TIME:3 HOUR Total Marks: 70
+Instruction: Attempt the questions as per the given instructions. Assume missing data suitably.
+SECTION - A  Attempt All Parts in Brief 2*7 = 14
+(a) What is the principle on which blockchain technology is based on ? 2
+(b) Why is blockchain a trusted approach ? 2
+(c) Name the two types of records that are present in the blockchain database ? 2
+(d) Differentiate between the term hyper ledger and blockchain ? 2
+(e) What are encryption in blockchaining and its role in blockchain ? 2
+(f) What are the different types of tokens used in blockchains ? 2
+(g) What are the application block identifiers in blockchaining ? 2
+SECTION - B  Attempt Any Three of the following 3*7 = 21
+(a) What type of records can be kept in a blockchain ? Is there any restriction on same ? 10
+(b) Explain the major elements of the blockchain ecosystem in detail ? 10
+(c) Mention the difference state difference between proof-of work and proof-of-stake in blockchaining. 10
+(d) What are the key principles in blockchain that are helpful in eliminating the security threats that needs to be followed? 10
+(e) What is the application of merkle trees ?Write use of merkle trees in blockchains ? 10
+SECTION - C  Attempt Any One of the following 7*5 = 35
+Q3 (a) What are function modifiers in solidity? How is blockchain distributed ledger different from a traditional ledger ? 7
+   (b) What is the concept of double spending ? What is a DAPPS in blockchain ? 7
+Q4 (a) Write and explain the blockchain architecture in depth. What are the primary benefits of immutability in blockchaining ? 7
+   (b) Explain the steps that are in the blockchain project implementation. Mention the significance of blind signature and how it is useful ? 7
+Q5 (a) What are the key principles in blockchain that are helpful in eliminating the security threats that needs to be followed. 7
+   (b) Mention and list the parts of EVM memory in blockchaining. 7
+Q6 (a) Name organizations that can use blockchain technology. What is the difference between blockchain and database ? 7
+   (b) What is the concept of executive accounting ? Does blockchain support the same ? 7
+Q7 (a) Which cryptographic algorithm is used in blockchain ? Explain in detail. 7
+   (b) Mention various limitations of blockchaining in detail with proper representation. 7

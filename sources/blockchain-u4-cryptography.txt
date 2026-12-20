@@ -1,0 +1,4 @@
+# UNIT 4 cryptography.pdf | Drive id: 1FZ84Wz32V8481_ALQHmewGRGib9DOtaa | 61 MB
+# EXTRACTION FAILED: Drive read_file_content returned EMPTY text (scanned/image-only PDF, no OCR layer).
+# download_file_content refused (over the connector's 10 MB download limit). No local OCR tools installed (no tesseract/pdftotext).
+# No content below. To get it: download manually from https://drive.google.com/file/d/1FZ84Wz32V8481_ALQHmewGRGib9DOtaa/view and OCR locally.

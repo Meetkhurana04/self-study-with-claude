@@ -1,0 +1,650 @@
+# UNIT 2 handcash pow.pdf | Drive id: 1US1sYY4VXoUw3XuEpSaF0ALIUwDIC8xI
+# NOTE: scanned printouts (ChatGPT chats + GeeksforGeeks articles) with an OCR text layer; OCR is noisy in places (cookie banners, garbled 2-column bits). Text below is verbatim from Drive read_file_content; one paragraph per line.
+
+handcash pow ChatGPT . \~-\~- . b·t s·tcoin wallet and As of my last knowledge update in Septemb.er 2021, •HandCash· 1s a mo I e \~ fri ndty - - kn for itS user- e payment app designed for easy and quick 81tcoin transactions. It 1s own \_ . . interface and is particularly popular among users who want to send and receive Brtcom in a simple and intuitive way.
+
+However I'm not aware of any specific information related to ·HandCash POW: It's possible that ' rith th ·PO\\"" there have been developments or changes related to HandCash or a new proJect ¥, e ' acronym since my last update. To get the most accurate and up-to-date information. I recommend checking the latest news and official sources related to HandCash or any other gou might be refe,ring to.
+
+handcash pow blockch\~ai\~n\~ - ------------------ - -- - -- 7 ChatGPT As of my last knowledge update in September 2021, I don't have specific information about a . "HandCash POW blockchain." However, 1 can provide some general information about HandCasn and the concept of Proof of Work (POW) blockchains.
+
+HandCash is a Bitcoin wallet and payment app that focuses on providing a user-friendly experience for Bitcoin transactions. It primarily operates on the Bitcoin (BTQ network, which is a Proof of Work blockchain. Proof of Work is a consensus mechanism used i'1 various cryptocurrencies, including Bitcoin, to validate and secure transactions on the blockchain. Miners solve complex mathematical puzzles to add new blocks to the blockchain and are rewarded wr..h newly created cryptocurrency coins On the case of Bitcoin, they are rewarded with BTQ. If there have been developments or new projects related to HandCash or if there's a btockcha:.." with the "POW" acronym associated with HandCash since my last update, 1 recommend checkioig the official HandCash website, social media channels, or reliable cryptocurrency ne-.vs sources for the latest information and updates on this topic. Cryptocurrency projects and technologies can n•pidly, so it's important to access the most current and acrurate inforrnaUon.
+
+handcash pow blockchain in detail ChatGPT I apologize for the previous confusion. As of my last knowledge update in September 2021. I'm not aware of any specific blockchain project called uHandCash POW: However, HandCash is indeed a Bitcoin wallet and payment app designed to simplify Bitcoin transactions. It's possible that there have been new developments or proJects related to HandCash or a blockchain with the "POW'' acronym associated with it since my last update. To get detailed information about "HandCash POW" or any related project, I recommend visiting the official HandCash website, exploring cryptocurrency news sources, or checking social media chaMets and forums where cryptocurrency enthusiasts and developers discuss new projects and updates..
+
+. · tantly evolving and new Keep in mind that the cryptocurrency and blockcham space is cons . . , "t' essential . d -to-date information, 1 s projects can emerge at any time. For the most accurate an up . to consult the official sources and communities related to the project in queSt10n. II 120w attacks and monoply problem £ hatGPT \_\_\_\_\_ \_ . . Proof of Work (PoW) is a consensus mechanism used in many blockchain networks, mdu\_din? . Bitcoin and Ethereum. While PoW has several advantages, such as security and decentralization, it also faces certain challenges, including the potential for attacks and the "monopoly problem: 1. PoW Attacks:
+
+• 51% Attack: A 51% attack occurs when a single entity or group controls more than 50% of the network's mining power. With this majority control, they can manipulate the blockchain by double-spending coins, blocking transactions, or even rewriting transaction history. Such an attack is expensive to execute on large networks like Bitcoin but is a concern for smaller networks. • Selfish Mining: In a selfish mining attack, a miner or group of miners manipulate the network to gain a disproportionate share of mining rewards. By withholding discovered blocks or publishing them strategically, they can gain an advantage over other miners. • Eclipse Attack: In an eclipse attack, an attacker isolates a specific node or a group of nodes on the network, preventing them from receiving accurate information about the state of the blockchain. This can lead to double-spending or other forms of manipulation. 2. Monopoly Problem:
+
+• The monopoly problem, often referred to as the "centralization problem,u occurs when a small number of mining entities or pools control a significant portion of the network's hash power. This can lead to several issues: • Reduced Decentralization: If a few entities control most of the mining power, the network becomes less decentralized, making it susceptible to censorship and control.
+
+• Risk of Collusion: Large mining entities might collude to manipulate the network's rules or transactions in their favor, which goes against the principles of decentralization and trustlessness. • Security Risks: A high degree of centralization can make the network vulnerable to external attacks or regulatory pressure, as a small number of entities can be more easily targeted or coerced.
+
+To address these issues, some blockchain networks are exploring alternative consensus mechanisms, such as Proof of Stake (PoS), Delegated Proof of Stake (DPoS), and others. These mechanisms aim to achieve network security and consensus while reducing the environmental impact and the risk of centralization that PoW can bring.
+
+It's important to note that the effectiveness of PoW attacks and the extent of the monopoly problem depend on various factors, including the size and security of the network, the distribution of mining power, and the economic incentives involved. Network participants and developers continuously work on strategies to mitigate these challenges in PoW-based systems.
+
+II proof of burn ChatGPT Proof of Burn (PoB) is a relatively novel and alternative consensus mechanism used in some cryptocurrency and blockchain projects. Unlike Proof of Work (PoW) and Proof of Stake (PoS), which involve miners or validators expending computational power or locking up cryptocurrency assets to secure a network, PoB involves burning, or destroying, a certain amount of cryptocurrency tokens to gain the right to participate in block validation or other network activities. Here's how it works:
+
+1\. Token Burning: In a PoB system, participants intentionally send a certain number of cryptocurrency tokens to an unspendable address, effectively removing those tokens from circulation. These tokens are considered "burned" and are no longer accessible or usable. 2. Participation: By burning these tokens, participants earn the right to participate in
+
+activities on the network, such as validating transactions or creating blocks. The more tokens a participant burns, the greater their influence or chances of being selected to perform these tasks. 3. Security: PoB is designed to provide security to the network by demonstrating that
+
+participants are willing to sacrifice something of value (tokens) to participate in the network. This reduces the risk of Sybil attacks, where an attacker creates multiple fake identities to gain control over the network. 4. Token Economics: PoB can be used as a way to distribute tokens fairly or as a means to
+
+control the supply of tokens in a deflationary manner, which can have economic implications. 5. Environmental Impact: PoB is often seen as an environmentally friendly alternative to
+
+PoW because it doesn't require the massive computational power and energy consumption associated with mining.
+
+One of the notable projects that have implemented PoB is Counterparty, which built PoB functionality on top of the Bitcoin blockchain. In the Counterparty system, users would bum Bitcoin (BTC) to create Counterparty tokens (XCP}, which could then be used for various purposes within the Counterparty ecosystem.
+
+It's important to note that PoB is not as widely adopted as PoW or PoS and may have limitations and trade-offs. Additionally, its success depends on the specific design and goals of the blockchain project in which it is implemented. PoB is just one of many consensus mechanisms. usage may evolve over time as blockchain technology continues to develop.
+
+hybrid pow and pos ChatGPT A hybrid consensus mechanism that combines Proof of Work (PoW) and Proof of Stake (PoS) is often referred to as a "Hybrid PoW/PoS" consensus mechanism. This approach aims to leverage the strengths of both PoW and PoS while mitigating their individual weaknesses. Here's how a Hybrid PoW/PoS system typically works:
+
+1\. Proof of Work (PoW):
+
+• In the PoW component, miners compete to solve complex cryptographic puzzles to validate transactions and create new blocks.
+
+• PoW is known for its security and resistance to Sybil attacks, as participants must invest significant computational resources (and energy) to mine blocks.
+
+• However, PoW can be energy-intensive and may lead to centralization in the hands of miners with the most powerful hardware. 2. Proof of Stake (PoS):
+
+• In the PoS component, validators are selected to create blocks and validate transactions based on the number of cryptocurrency tokens they hold and are willing to "stake" or lock up as collateral.
+
+• PoS is energy-efficient and promotes a more decentralized network as validators are chosen based on their economic stake.
+
+• However, PoS has been criticized for being potentially less secure than PoW because validators have something to lose (their staked tokens).
+
+In a Hybrid PoW/PoS consensus mechanism, these two components work together to secure the network. Here's a simplified overview of how they interact:
+
+• Initially, the network may rely on PoW to establish security and decentralization, as is the case with Bitcoin.
+
+• Over time, the PoS component comes into play, allowing token holders to participate in block validation or governance decisions.
+
+• PoS validators can be chosen randomly, based on the number of tokens staked, or through other mechanisms, depending on the specific design of the hybrid system.
+
+• PoS validators often have the authority to vote on network upgrades, validate transactions, and earn rewards, all while having their staked tokens at risk as collateral.
+
+The goal of a Hybrid PoW/PoS mechanism is to combine the security and decentralization benefits of PoW with the energy efficiency and economic incentives of PoS. It's important to note that the exact implementation can vary significantly from one blockchain project to another, as different projects have different goals, token economics, and security considerations. Some well- known cryptocurrencies that use hybrid PoW/PoS include Decred and Horizen (formerly ZenCash).
+
+)/0\\J/liJJ I, 011:,11 as
+
+DSA Clnssroom Courso l tollfllnn Now nnt11 5llllLllllOS Alf\\0I llhtM IJSA lo Dovolop11H'nt ontn scloncc T
+
+Proof of Elapsed Time( Po ET) in Blockchain
+
+N nnvk.lG02 Discuss Courses
+
+Proof of Elapsed Time (Po\[T) Is o network consensus olgorllhm resource ulillzotion and energy consurnpllon. IL Implements □ Lhol prevents high
+
+f .:iir loltery system lo keep
+
+the process more efficient. What is Proof of Elapsed Time( PoET)7 Proof 2016 numerous over Blockchain (PoW) the of by consensus Elapsed network Intel other technology Corporation consensus Time and model since (PoET) is o as and distributed mechanisms Bltcoln's the concept is mechanism one Inception of ledger is the have one fairest for such used been and a blockchain mechanism blockchain the to experimented record Introduction any network's consensus which transactions with of was the legitimacy. and algorithms invented Proof introduced, that of happen
+
+After Work
+
+in that
+
+early the
+
+enables permissioned blockchain networks to determine who creates the next block. sponsored consensus Intel in collaboration the mechanism. Hyperledger with Hyperledger other Sawtooth organizations Sawtooth project, such is this a distributed as open-source the Linux ledger Project project that and uses is IBM
+
+both the PoET
+
+scalable
+
+and adaptable for many uses at the enterprise like supply chain and logistics. This mechanism is based on Byzantine Fault Tolerance and aims to reduce the energy consumption associated with proof of work's mining process.
+
+• This algorithm assigns an amount of time to each node in the network randomly.
+
+• The node must sleep or do another task for that rand\_om wait time.
+
+• The node that gets the shortest waiting time wakes up and adds its block to the network.
+
+• The newly updated information floods among the network participants.
+
+3 Factors Need to Be in Favor for PoEt to Work 1. Ensure that the node gets tho random walling time Instead. 2. Check if the nodes are not choosing lhc shortest wnit time on purpose.
+
+Wn U'M yo;.J mok acknowlodr,o n• lo cmmirn Ilia\! y011 yuu trnvo llnvn lho r,mrl l11JSI unit luow,lnrJ und1i101oot1 llxro,lnnoo ow Cooklo on our Polley wnt1Rllt1 & Prlvncy riy 11 ,11111 Polley
+
+", situ
+
+,•1/www 1•1·1·k•ftll'l•1·1·k• nr11/11rnnr-nr 1·l1111N1•,I ll1111• 111w1-l11 hliwk1'1111l11/
+
+Got It I
+
+,r.Ol I, Oll·l I """' of JJop,rJ ·nmc( f\\,trn In H1od.:h,1in • (kcl,i,fnrOcd•
+
+sex C•rtlt•c.•t• All\<•'• DIQIIDI Proof of Elopsed Time (PoETI Con,onsus Moch.inlsm R,,ndom Number Conoratlon Instruction • RAND
+
+sex Cortlflc.tt• Bob-. o,g,uil
+
+c.u.,y--·• SGX co,utJcato D•Qildl The Work chances PoET with of mechanism a winning randomized across replaces timer the largest system. the need possible The for PoET mining number consensus intensive of network mechanism rights participants required distributes in Proof and of the every
+
+node is likely to be selected by a fair lottery system.
+
+• Every node in the blockchain network will generate a random wait time and then
+
+• sleeps expire becomes Now the after for first the that completing block one specified to leader wake its duration.
+
+which up, specified that produces is, waiting the first the time node new wins in block the the and network block signs round to the have and new its it block timer now
+
+with
+
+\- its private key address before adding A-A-- .a..L \!- --------• :\_.c.\_ \_\_\_ .... : \_\_ :\_ it to the blockchain network.
+
+L---.J--\~-.J .&..- J...1-\_ ... L-1- \_\_\_\_\_\_ .,.\_ \_. \_\_ , \_ ---' \~L-
+
+We (J&:, yo-., uJUrnlS aclH'owledge 10 e-, isu, tnat e you you have have 1ha "8aO oest c'lO brows,ng understood expene'lCe our Cooll.Le...E.o11cy on our weasI1e & Pmac'l.Poh.cy
+
+By us ng ov srte
+
+hCe l c omkvoo{...Qf\~,ti\!JlC::Mrt-ir-hlnckchain/
+
+SGX Cert1fic•t• lohn'1
+
+0,9,1.\>I
+
+How Does PoET Work?
+
+.,i/lOl.1, OS •11 Proof of l-Jaf'$Cd Time( Pt'IF.T) ,n Blodcluun • GccuforGcckJ
+
+In th1s consensus mechanism the problem is " how to determine the leader of a round of consensus" and whoever solves the computationally intensive cryptographic puzzle of each block round is selected as the leader for the round. For the node to participate in consensus, it downloads the trusted code which requires code attestation by Intel Software Guard Extension (SGX). SGX functions as a Trusted Execution Environment (TEE). which allows selecting, trusted code to run independently of the application that it runs in.
+
+The PoET consensus mechanism is divided into 2 phases:
+
+1\. Selection Process: This process involves the following activities:
+
+• Every node in the network will share its certificate by Intel Software Guard Extension (SGX) which ensures the validity of the node to generate a new block in the network. After this, the node is eligible to get a timer object.
+
+• The numbers are assigned to each node as a timer object by Intel's RAND i.e. random number generator. RAND generates difficult-to-detect random numbers.
+
+• The time object given to each participating node activates.
+
+2\. Generation Process: This process involves the following activities:
+
+• After the timer object expires and the node wakes up then the node is eligible to forge a new block to the network.
+
+• The active node generates the hash of its block of transactions and submits it for acceptance.
+
+• The update gets flooded to the network.
+
+Therefore this ends the iteration of mining a new block in a permissioned blockchain network using the PoET consensus algorithm.
+
+.l02J. 08 31 Proor or El•p•cd lime( Po ET) in Bl\<\>\<:kchaon - GecksforGccks
+
+$ Woke Up First . Q ProposedaNew Block to Add \~ \~D::r Network Bernadette
+
+VALID\! \[m"vAuoi)
+
+Proof of Elapsed Time( PoET) vs Proof of Work (PoW) Unlike the proof of work (PoW) algorithm, Proof of Elapsed Time( PoET) requires less power consumption, also it allows a node to sleep and switch to other tasks for the specified time, thereby increasing the network's efficiency in terms of power and time. The PoW mechanism provides a competitive work environment, whereas the PoET mechanism provides a random selection environment.
+
+The below table summarizes the difference between PoET and PoW:
+
+Parameters
+
+Blockchain type
+
+Transaction rate
+
+Token needed
+
+Energy efficiency
+
+Network
+
+efficiency
+
+Power
+
+PoET PoW
+
+Permissioned Permission less
+
+Medium Low
+
+No Yes
+
+More energy efficient. Less energy efficient.
+
+Less power consumption. More power consumption.
+
+we use you cookies ack'low lo edge en\~Jre that you you have rave the react oast ard brows·ng understood experience our Cookie or our Policy website & Pnvacy 13y us,:19 PoilGY
+
+our .:,111:1 4 9
+
+, UK II Parameters PoET PoW
+
+nvlronmont ll p1 ovlclo•, 11 , nmlom ,.nlocllo11
+
+onvho1\~11wnl,
+
+enefits of PoET
+
+ll provlda'1 11 compollllvo work t'twh onmonl.
+
+Less power consumption: Pof I door,n'L roqulro much nodes cnn "go to sleep11 nnd \~;witch lo olhcr Lni:.kt. r 01 the network time nnd energy cfflclcnl. uloclrlclly c:on\~umpl1011, nncl lho lho \!;paclflacl lime lha1 rby rn11klnt1 • Less Sclecllon mechanisms. quickly rosourco thus Problem" allowing It lntonslvo: Is easily without foster scttlnble Po\[ being processing I olso ns resource provider, It nllows or Lrnnsoctlon\!.. •lnlent.lvo o lhc q1 enl network .-.olullon or roqulrlno to rc.ich to lha complex consensus "Rnndom mo1 Landor o • • High trans.ictlon rnto: PoEl con go Equ.il opportunity: PoE1 ollows r or with time object and actlvollon. up lo n million Lt unr.i'lctionr; p01 c::oconcl. lhe soma opporllmlty for Lhc network pi'lrllclp.inls • Permissioncd: validators ensures Since network It is o permissloned security agalnsl blockcholn cybor ollncks. network, tho process ot solctllnq Limitations of PoET
+
+• Specialized specialized as a result. hardware it hardware cannot be for required: used lncorporotlng by mosl Even people. lhough tho Proof It's of cheop Elripscd there Time is o consensus rcqL1irorr1cnl nlgorithm tor • Compatibility raise compatibility issues: issues PoET with highly lhe other depends tools. on tools by Inlet technology whlc.h might Conclusion PoET is highly efficient and works with SGX which is on on"\\crglng developments consensus Tolerance consensus model. surrounding PoET mechanisms rcpresenls SGX will for another have distributed a mojor brcoklhrol1qh lodger impoct sysl0mc; on ol providlnc, Po\[ I tcchnalaqy ,"Ind t\\ttlt1C as n su-.l-1in\~blc By:-,1nt11,c r:nult Last Updated : 08 Apr, 2023
+
+Similar Reads
+
+\_\_\_\_ \~ Dlfforenc\~ \\ (PoW) blockcholn one.I between Proof of Stoke Proof (ros) of Wo1 In k Vvr O Cl()KIC\!\~ lo ,in L ro you h\!WO l'10 Oil I lllOW 11\\i) ll\~flllll 1\\1 l yc.,u k11:m1\<tr1q 1111 ,1 you 1 v, 1 f1ll l\\MI L,11h ,otc111il ,1111 Coot-10 01, lllll Wt'l' tit llv II l.lq ,Ill\\ l'olicv ,'I. f'11\\'lll'V l\\111,·y 1\\1 h11n11·//www 1•ri-\~ • I0 11•1T\~ 11 1,,1,/111,,.,l .1 1l ,d1111•nl 111111· n wl• 11
+
+/2023, 08:30 Bloctcbaul. Proof oC Wad (PoW) • Gec-bforGeeks
+
+DSA Classroom Course Trending Now Data Structures Algorithms DSA to Development Data Science T
+
+Blockchain - Proof of Work (PoW)
+
+p Parikshit Hooda - Read Discuss Courses Proof of Work consensus is the mechanism of choice for the majority of cryptocurrencies currently in circulation. The algorithm is used to verify the transaction and create a new block in the blockchain. The idea for Proof of Work(PoW) was first pubLished in 1993 by Cynthia Dwork and Mani Naor and was later appLied by Satoshi Nakamoto in the Bitroin paper in 2008. The term "proof of work" was first used by Markus Jakobsson and Ari Juels in a publication in 1999.
+
+Cryptocurrencies like Litecoin. and Bitcoin are currently using PoW. Ethereum was using PoW mechanism, but now shifted to Proof of Stake(PoS).
+
+Principle: A solution that is difficult to find but is easy to verify.
+
+Purpose of PoW
+
+The purpose of a consensus mechanism is to bring all the nodes in agreement. that is, trust one another, in an environment where the nodes don't trust each other.
+
+We use cook es 10 ensve you have tne best brow.;™) cxpert::\>rice O\!'I our,;,; yo"J acKoovtle\<lge \!hat you ha..e re.;::l arc\! U-'ldefStoo\<l OU' C.00\~\~ :r- \~- 81 11$ ,u o..: :; \~ & pmai;y Po1\!;'/
+
+//www 9u\~\<f'n,...,.eh nrPlhlncl\<ch.-.in-nmnf-d-wnn-nnw/
+
+Got It\!
+
+0
+
+023, 08.30 Olockchnin Proof of Work (PoW) • GccksforGccks • The block will get added to the chain which has the longest block height(see blo\~\~h\~filiolk\_s to understand how multiple chains can exist at a point in time). • Miners(special computers on the network) perform computation work in solving a complex mathematical problem to add the block to the network, hence named, Proof- of-Work.
+
+• With time, the mathematical problem becomes more complex.
+
+Features of PoW
+
+There are mainly two features that have contributed to the wide popularity of this consensus protocol and they are:
+
+• It is hard to find a solution to a mathematical problem. • It is easy to verify the correctness of that solution.
+
+How Does PoW Work? The PoW consensus algorithm involves verifying a transaction through the mining process. This section focuses on discussing the mining process and resource consumption during the mining process.
+
+Mining:
+
+The Proof of Work consensus algorithm involves solving a computationally challenging puzzle in order to create new blocks in the Bitcoin blockchain. The process is known as 'mining', and the nodes in the network that engages in mining are known as 'miners'. • The incentive for mining transactions lies in economic payoffs, where competlng miners are rewarded with 6.25 bitcoins and a small transaction fee. • This reward will get reduced by half its current value with time.
+
+Energy and Time consumption in Mining:
+
+The process of verifying the transactions in the block to be added, organizing these transactions in chronological order in the block, and announcing the newly mined block to the entire network does not take much energy and time.
+
+• The energy-consuming part is solving the 'hard mathemc:itlcal problem' to link the new block to the last block In the valid blockchaln. • When a miner finally finds the right solution, the node broadcasts it to the whole network at the same time, recelvlnq a crvptocurrencv prize (the reward) provided by Wt .., " \~,u, .. \~J 10 t1n. ur, you ll\<1v11 lh\<l ti isl t1row•,\\11q axpc,r11➔11ce or• our wt1l, ,\\lfl □y 11\~\\n(J ou, 11111 you nc.knr,wll'ldue II ,al yuu l111vn roorl ,1nn und1:%la0\<1 our Cookie Policy \~ Pnv11ay Polley 11·//www PPf"kRrnn,rrlc11 nrp/hlockchnln-nronf-nf.work-oow/
+
+2/R
+
+Mining reward:
+
+• Currentlv. mining a block in the bitcoin n0t\\\\-ork gi\\ \~s the \\\\inninc, miner G.?') bill.:oin\~. • The amount of bitcoins \\\\·on hal\\ cs C\\ er)' four vc.11 $ . So. the nc,t dcdut tIon In the amount of bitcoin is due at around 2024(v\\ith tho current r"tc .:ind growth) • \\Vith more rniners comes the incvitabilit) of the thnc it t,1kcs to n'1ino the new bloc.k getting shorter.
+
+• This means that the new bloc"s are found tnstcr. In order to conslslontly t1nd l block e,ery 10 minutes. (That is the amount of time that the b1tcoin developers think is necessar) for a steady and diminishing flow of new coins until the mn'\<11nurn number of 21 million is reached (expected some time with the current r.itc in .iround 2140)), the Bitcoin network. regularly changes the difficulty level of mining u new block.
+
+Bitcoin's Po W Systen,
+
+Bitcoin uses the Hashcash Proof of Work system as the mining busis. The 'hnrd mathematical problem' can be written in an abstract way like below :
+
+Given data A, find a number x such as that the hash of\~ appended to A results is a number less than B.
+
+• The miners bundle up a group of transactions into a block and try to 1T1ine. To mine it, a hard mathematical problem has to be solved.
+
+• This problem is called the proof of work problem which has to be solved to show that the miner has done some work in finding out the solution to the problem and hence the mined block must be valid.
+
+• The answer to the problem needs to be a lower number than the h;:ish of the bled. for it to be accepted, known as the 'target hash'.
+
+A target hash is a number that the header of a hashed bloc/., must be equ.1l to or less than for a new block, along with the rcw;ird, to be awarded to .1 miner.
+
+The lower a target is, the more d1fficvlt it is to genernte ,1 bloc/....
+
+A miner continues testing different unique values (1-.nown as ;:i nonce(s)) until a suitable one is produced.
+
+u, COOK 05 10 l n ;.,ro you hn," 'hO be· I br\\lw' ltj l \~1'011 '111'0 011 uur l\\tlll , Ely ll ,tnq '-'.Jr , ,,, \~u ackriowk"Jq0 th ll yr u h '-11 •1 ' d nnd uM,11s to\~ld ou1 Coohil.l Polley & P1w,1cy Poh-:y
+
+, ON'l\<fON\<'\<'h nrrihlodch,1111-on1,,f.or.\\\\ ,,rl.ouw/
+
+llloc\~d111in Proo( of Wo1k (l'o\\V) Occk\<fmGcc\~\~ Note: The target hash adjusts once every 2016 block or approximately once every 2 weeks. All the miners immediately stop working on the said block and start mining the
+
+next block.
+
+Common cryptographic protocols used in PoW: The most widely used proof-of-work consensus is based on SHA-256 and was introduced as a part of Bitcoin. Others include Scrypt. SHA-3, scrypt-jane, scrypt-n, etc.
+
+Challenges With PoW
+
+The Proof-of-Work consensus mechanism has some issues which are as follows:
+
+• The 51 % risk: If a controlling entity owns 51 % or more than 51 % of nodes in the network, the entity can corrupt the blockchain by gaining the majority of the network.
+
+• Time-consuming: Miners have to check over many nonce values to find the right solution to the puzzle that must be solved to mine the block, which is a time- consuming process.
+
+• Resource consumption: Miners consume high amounts of computing power in order to find the solution to the hard mathematical puzzle. It leads to a waste of precious resources(money, energy, space, hardware). It is expected that 0.3% of the world's electricity will be spent to verify transactions by the end of 2028.
+
+• Not instantaneous transaction: Transaction confirmation takes about 10-60 minutes. So, it is not an instantaneous. transaction; because it takes some time to mine the transaction and add it to the blockchain thus committing the transaction. ast Updated : 27 Mar, 2023
+
+Similar Reads
+
+Difference between Proof of Work (PoW) and Proof of Stake (PoS) in blockchain
+
+Types of Attacks on PoW (Proof of Work) based systems
+
+Proof of Stake (PoS) In Blockchaln
+
+Proof of Importance (Pol) In Blockchain
+
+How Does lhe Blockchaln Work?
+
+29
+
+\~1 Proof of Weight (PoW) Consensus \~ Mechanism in Blockchaln
+
+l Algorithm Blockchaln lmplementlng In Mining Python the Proof-of-Work for \~ l Algorithm Proof of Burn In Blockchain Consensus
+
+\[\_J
+
+\- Proof of Elapsed Time( PoET) In Blockchain How Block Hashes Work In Blockchain?
+
+µse cook1flq 10 on1Jurr1 you I1,1vo lho hnst IJrowtln\[l oxpRrlonr.0 on our wt-1l1· Ill 8y LI ,Inn Olli slh➔
+
+you acknowlodao llltll you hav,i fllfKI nnr1 unctri, ,toad ou, Cookie Polley & Pnvncy Policy
+
+w Peck, rnroerks nro/hlnrkr hnrn-nr(l(or. nf. work-nmv/
+
+2023, 08:Jl l1rn11r of IJurn as
+
+C'onNcn•u4 Alunrllh111 In lllntl 4h11ln n,c\~•fnrCk rk•
+
+Proof of Burn Consensus Algorithm in Blockchain
+
+E error\_502 - Read Blockchain Discuss Courses is the backbone technology of digital cryptocurrency Bitcoin that allows digital information to be decentralized and distributed. It provides immutability, privacy, security, and transparency. In Blockchain no central authority is present to validate and verify the transactions, yet every transaction in the Blockchain is completely secured and verified. The transactions are considered to be secured and verified because of the consensus protocol which is a core part of any Blockchain network.
+
+Consensus Algorithm: A consensus algQiltbm is an algorithm or we can say a procedure through which all the peers of the Blockchain network reach a common agreement about the achieve present reliability state in of the the Blockchain distributed network ledger. and In this establish way, consensus trust between algorithms unknown help peers to
+
+in a distributed computing environment. It makes sure that every new block that is added to the Blockchain is the one and only version of the truth that is agreed upon by all the nodes in the Blockchain. Proof of Work (PoW): Bitcoin uses a PoW consensus algorithm. This algorithm is used to select a miner for the next block generation. The idea behind this algorithm is to solve a complex mathematical puzzle that requires a lot of computational power and easily gives out a solution. Thus, the node that solves the mathematical puzzle as soon as possible gets to mine the next block. Proof of Burn (PoB): With PoB, instead of investing in expensive hardware equipment, the validators follow the following approach:
+
+we .ise you cookies ackrowledge 10 ensure u-at you you helve Mve 1ho re,d best anrJ browsing urdars1ood experience our Cookie on our Policy webs1t11 & Pnvacy By using Policy
+
+our $lie
+
+r;\~//www PttkfirnrPce.k, nrP/nrnof-nf-h11rn-cnn\~en\<ttliil•AIPnrllhin-in-hlnckchain/
+
+8
+
+Got It I
+
+.1/2023, 08.32 Proor or Bum Consensus Algonlhm in Blockchain - GcclsrorGccks
+
+• They burn coins by sending them to an address from where they are irretrievable.
+
+• By committing the coins to an unreachable address, validators earn a privilege to mine on the system based on a random selection process.
+
+• Thus, burning coins means that validators have a long-term commitment in exchange for their short-term loss.
+
+• Depending on how the PoB is implemented, miners may burn the native currency of the Blockchain application or the currency of an alternative chain. such as bitcoin.
+
+• The more coins validators burn, the better are their chances of being selected to mine the next block.
+
+While PoB is an interesting alternative to PoW, the protocol still wastes resources needlessly. It is also questioned that mining power simply goes to those who are willing to burn more money.
+
+Why Proof of Burn Required?
+
+There were some drawbacks in the PoW consensus algorithm which made researchers work towards a new consensus algorithm i.e PoB.
+
+• The first drawback is that the power consumption of PoW is very high. Miners are awarded by upgrading the ledger under a POW model. Computational power is employed to solve a math problem in exchange for remuneration. Greater the money a miner spends to solve the problem, the greater the chances that they will be allowed to mine blocks.
+
+• PoW requires very high capital investments.
+
+How PoB Works?
+
+1\. As the name itself suggests, there is something which should be burned. Here as we are talking in the context of virtual currency so it's obvious that in PoB virtual currency is burned. The more the currencies are burned by miners the more they have the power to create blocks. 2. By burning we don't exactly mean burning. It means not using that coin. This may be \_, \_\_\_ \~,e \!.t.. •- \_\_\_ .t.. .1,. \_ \_ \_ \_ \_ • . L--- ••. L--- :.1,. \_\_\_ ,...\_ L - ----.L r\_ -•---- \_\_\_ \_..LL-- - \_\_ ; \_\_ \~- DSA Classroom Course Trending Now Data Structures Algorithms DSA to Development Data Science T
+
+where it cannot be accessed and thus can not be used. 3. When the coin is burnt its availability decreases leading to a potential increase in the
+
+value of the coin.
+
+we l.SEI f",okies Jo e\>rst. e you hav., , ,u ut::,l browslrg expr,once, on our websu.,, oy '"'" u uu sue yoJ ackrowledge 1ha1 yo I ravri read and u:iders1c.oa ou. Coo\!1Je\_fohcy & Pnv\~cy .Policy
+
+, • //www Peek\~f nrPf'l'k ii; nrp/ nmnf \~nf -h11rn -\<"nnc;enc;t 1c;-al Pori1 h m\~i n•hl nc kchn in/ 2/7
+
+,0832 Proof of Bum Consc Al . currency by f . nsui; gonlhm In Blodchain - GccksforCcd,s
+
+oregoing a narrow fi · T 'd pro it in exchange for a long-term profit. . 'o avo, any undue advanta f ll f h ges or early adopters, the PoB has devised a method that
+
+a ows or t e periodic burnin of . .
+
+. . 9 crypto coins in order to maintain mining capacity. Any time a fresh block is mined th .
+
+. . , e energy of burned coins decreases slightly . . It 1s a deflationary idea in which th . .
+
+. . e quantity of currencies reduces over time, increasing def1c1ency and, as a result th , .
+
+. , e currency holders value. Coins that grow their quantity over time, on the other hand, tend to lose value.
+
+roof of Stake (PoS):
+
+nother commonly used consensus algorithm is PQ.S. (Pr\_oQf of Star.e'. This is the most ommon alternative to PoW. In this consensus algorithm, instead of investing in expensive ardware to solve a complex mathematical puzzle, the validator uses the following pproach:
+
+• They invest in the coins by locking up some of their coins as a stake.
+
+• All the validators will start validating the blocks.
+
+• Validators will validate blocks by placing a bet on them if they find a block that they think can be added to the chain.
+
+• Based on the actual blocks added in the Blockchain, all the validators get a reward proportionate to their bets, and their stake increase accordingly.
+
+• In the end, a validator is chosen based on their economic stake in the network to generate a new block.
+
+Thus, PoS encourages validators through an incentive mechanism to reach an agreement. It doesn't use hash functions, it uses digital signatures as the proof of ownership of the coins. Block forgers or minters are used for the validation of new blocks. The forger who puts more coins at stake has a greater chance to be selected as the block validator. There are no block rewards in the PoS system. Advantages of PoB Over PoS: In Pas blockchain, market scarcity is not permanent. The scarcity is only for a certain amount of time i.e. until the forger stakes their coin which is usually done by locking them up. But the coins come back into circulation if the forger who is leaving takes those coin and sell them in the market. While in the case of PoB the coins are destroyed thus the scarcity is permanent.
+
+Advantages of PoB:
+
+• It required very little power compared to PoW.
+
+• It reduces energy consumption by wasting insignificant resources when coins are
+
+burned.
+
+we- use COOK e-: to ens,ir" you have the besl browi: 'lCJ r,xper en\<.\~ on o:ir weosIte By 05,:,q our sI:e vou acknow edgo 1r\> .:l you tiava read re\< Jrders.ood au• CQQ\!ill\!\_ F\_olicy & Pnvas;y P\_oJM;y
+
+\- c, ri1hm-1n-hlnc:\~ch,11nl 1n
+
+Proof 2023,0832
+
+of Bum Consensu1 Algorithm in BlockchJrn • Gccksf\<lrGctlu
+
+profit
+
+• The coin distribution is more fair compared to all other consensuses.
+
+Disadvantages Of PoB:
+
+• It is risky because one doesn't know that will they gain the wealth they have burnt in the future or not.
+
+• As coins are burnt, so technically if we see then resources are wasted.
+
+• It may suffer from rich getting richer phenomena. In which those who are wealthy are getting wealthier by having more coins.
+
+Last Updated : 11 May, 2022
+
+Similar Reads
+
+\~ Proof of Weight (PoW) Consensus \~ Mechanism in Blockchain
+
+'":""'f"il\~\~ .. ':..":....,...-\_.,., Proof of Authority consensus
+
+\~ Cryptographic Consensus \~ \] Mechanisms in Blockchain
+
+Implementing the Proof-of-Work Algorithm in Python for Blockchain Mining
+
+Blockchain - Proof of Work (PoW)
+
+Previous
+
+Article Contributed By :
+
+E
+
+2
+
+I Difference (PoW) and between Proof of Work Proof of Stake (PoS) in
+
+blockchain
+
+\~ Consensus Algorithms in \~ Blockchain
+
+\~ I\_-=.\_ I Burn Blockchain and Minting Equilibrium in \~ 1 How does Ripple Protocol \~ Consensus Algorithm work?
+
+Proof of Stake (PoS) in Blockcha1n
+
+Next
+
+error 502 error\_5O2
+
+fo i 1W
+
+Vote for difficulty
+
+w,-, v r1 cor,lq\<:, to 1,n 1,., you hllvo 1h8 \!'Josi brow'1I1l(J oxper'or ca on our wr? Ito J1 11 inrJ our silo you ai:\~\<J011lot1q\<i mat y, u havo roaC'I and 1,nrJor1,to()(\] our Cookie Polley t, Privacy Polley
+
+Wtne·Uwww ectk\&Corrsrk• nrfllnnM,r-,,f .. h11rn•tOnLt"n11&11ll-nl1,nrithm\~lu-hl,w·lcrh11ln/
+
+/09/2023, 08:31 Proor or S1.akc (PoS) in Blockcho.in - GccksforGccks as
+
+DSA Classroom Course Trending Now Data Structures Algorithms DSA to Development Data Science T
+
+Proof of Stake (PoS) in Blockchain
+
+p Parikshit Hooda
+
+Read Discuss Courses
+
+Proof of Stake (PoS) is a type of algorithm which aims to achieve distributed consensus in a Blockchain. This way to achieve consensus was first suggested by Quantum Mechanic here and later Sunny King and his peer wrote a paper on it. This led to Proof-of-Stake (PoS) based Peercoin. A stake is value/money we bet on a certain outcome. The process is called staking. A more particular meaning of stake will be defined later on.
+
+Why Proof-of-Stake: Before proof of stake, the most popular way to achieve distributed consensus was through Proof-of-Work (implemented in Bitcoin). But Proof-of-Work is quite energy(electrical energy in mining a bitcoin) intensive. So, a proof-of-work based consensus mechanism increases an entity's chances of mining a new block if it has more computation resources. Apart from the upper two points, there are other weaknesses of a PoW based consensus mechanism which we will discuss later on. In such a scenario, a Proof-of-Stake based mechanism holds merit.
+
+What is Proof-of-Stake: As understandable from the name, nodes on a network stake an amount of g:\_ygtocurrencv. to become candidates to validate the new block and earn the fee from it. Then, an algorithm chooses from the pool of candidates the node which will validate the new block. This selection algorithm combines the quantity of stake (amount of cryptocurrency) with other factors (like coin-age based selection, randomization process) to make the selection fair to everyone on the network.
+
+e use cookies to ensure you have t.ne best broWStng expen81¥:8 on our website By us ng our site
+
+19'2023. OS.31 Pmor nf Shlkc (l'oS) In Olo\<.kt h11ln • Gcc\~•forGctlo.1
+
+• Coin-age based selection: The algorithm tracks the time every validator candidate node stays a validator. The older the node becomes, the higher the chances of it becoming the new validator.
+
+• Random Block selection: The validator is chosen with a combination of 'lowest hash value' and 'highest stake'. The node having the best weighted-combination of these becomes the new validator.
+
+A typical PoS based mechanism workflow:
+
+1\. Nodes make transactions. The PoS algorithm puts all these transactions in a pool. 2. All the nodes contending to become validator for the next block raise a stake. This
+
+stake is combined with other factors like 'coin-age' or 'randomized block selection' to select the validator. 3. The validator verifies all the transactions and publishes the block. His stake still
+
+remains locked and the forging reward is also not granted yet. This is so that the nodes on the network can 'OK' the new block. 4. If the block is 'OK'-ed, the validator gets the stake back and the reward too. If the
+
+algorithm is using a coin-age based mechanism to select validators, the validator for the current block's has its coin-age reset to 0. This puts him in a low-priority for the next validator election. 5. If the block is not verified by other nodes on the network, the validator loses its stake
+
+and is marked as 'bad' by the algorithm. The process again starts from step 1 to forge the new block.
+
+Features:
+
+• Fixed coins in existence:
+
+There is only a finite number of coins that always circulate in the network. There is no existence of bringing new coins into existence(as in by mining in case of bitcoin and other PoW based systems). Note that the network starts with a finite number of coin or 'initially starts with PoW, then shifts to PoS' in some cases. This initiation with Po is meant to bring coins/cryptocurrency in the network.
+
+• Transaction fee as reward to minters/forgers:
+
+Every transaction is charged some amount of fee. This is accumulated and given to tt; entity who forges the new block. Note that if the forged block is found fraudulent. th\[ transaction fee is not rewarded. Moreover, the stake of the validator is also lost(whic
+
+We use coo1\<1ec:; le- nnsure you have lhe best browsing r,xpenence or our webs,te By using our c,11e yo .. ac\~now Nige that you hava read a"□ U"□erstood our CQQKJe\_p\_oli\_cy & Pnva\_cyj\>\_oJi.cy
+
+·//"'"''"' occ.lsfnn,ttl \< nrolnrnof-or-,1:ike-no\<-in-hlnclcchain/
+
+10912023\. 08.31 Proor or Stal.c (PoS) ,n Blocl..ch:lin - Gccl.sforGccks
+
+• Impracticality of the 51 % attack: To conduct a 51 % atta k th . c • e attacker will have to own 51 % of the total cryptocurrency in the network which is ·t . . qui e expensive. This deems doing the attack too tedious, expensive and not so profitable. There will occur problems when amassing such a share of total cryptocu h . rrency as t ere might not be so much currency to buy, also that buying more and more co· / l 'll b . . . ins va ue w1 ecome more expensive. Also val1dat1ng wrong transactions will cause the validator to lose its stake, thereby being reward-negative.
+
+Advantages of PoS:
+
+• Energy-efficient: As all the nodes are not competing against each other to attach a new block to the blockchain, energy is saved. Also, no problem has to be solved( as in case of Proof-of- Work system) thus saving the energy.
+
+• Decentralization: In blockchains like Bitcoin(Proof of Work system to achieve distributed consensus), an extra incentive of exponential rewards are in place to join a mining pool leading to a more centralized nature of blockchain. In the case of a Proof-of-Stake based system(like Peercoin), rewards are proportional(linear) to the amount of stake. So, it provides absolutely no extra edge to join a mining pool; thus promoting decentralization.
+
+• Security: A person attempting to attack a network will have to own 51 % of the stakes(pretty expensive). This leads to a secure network.
+
+Weakness of a PoS mechanism:
+
+• Large stake validators: If a group of validator candidates combine and own a significant share of total cryptocurrency, they will have more chances of becoming validators. Increased chances lead to increased selections, which lead to more and more forging reward earning, which lead to owning a huge currency share. This can cause the network to become
+
+centralized over time.
+
+• New technology: PoS is still relatively new. Research is ongoing to find flaws, fix them and making it viable for a live network with actual currency transactions.
+
+• The 'Nothing at Stake' problem: This problem describes the little to no disadvantage to the nodes in case they support multiple blockchains in the event of a blockchain split(blockchain forking). In the worst- case scenario, every fork will lead to multiple blockchains and validators will work and
+
+we use .:-ook es 10 ensure yol.l have lhe bE'st brow:. ,g f'xper wee Of' our wPOSl\!e By LIS ng our site ., .. K,. • • .'.:y r • 10 .. ta :::i t.1 J 1 ti t. \~J\~ "c .id cu Cool\< \~PoJu;y f.. Privacy Policy
+
+,·//wv.v.· ottksfor\<\>w\< nro/nrnof ..-,f .\<JaL c-nns-in-hlnc:kchai n/
+
+1/11
+
+Proor (fl slockcha1ns 1)13, 08:3 I • using • p roof-of-Stake:
+
+or Stal\<• (PoS) in Bloc:kchain . G cc.,forGccl.s \~- , Ethereum(Casper update)
+
+, peercoin , Nxt
+
+variants of Proof-of-Stake:
+
+, Regular Proof-of-Stake - The one d' tscussed . 1n this art' l • Delegated Proof-of-Stake ,c e.
+
+, Leased Proof-of-Stake
+
+• Masternode Proof-of-Stake
+
+Last Updated : 30 Sep, 2022
+
+Similar Reads
+
+14
+
+Difference between Proof of Work (PoW) and Proof of Stake (PoS) in b\\ockchain
+
+Delegated Proof Of Sta\!te (DPoS)
+
+\~ GE\_\!n\_era\~ized Proof-of-Stake \~ Mining in Cryptocurrencies
+
+Proof of Burn Consensus Algorithm in Blockchain
+
+Implementing the Proof-of-Work Algorithm in Python for Blockchain Mining
+
+Proof of Elapsed Time( PoET) in Blockchain
+
+Previous
+
+Article Contributed By :
+
+Parikshit Hooda p Parikshit Hooda
+
+\- Blockcham \~ P\<0of of We\<k (PoW\]
+
+Blocl\<chain
+
+\-
+
+Proof of Importance (Pol) in
+
+\-
+
+Proof of Weight (PoW) Consensus Mechanism in Blocl\<chain
+
+r· - - Zero Knowledge Proof
+
+1 \_ \_ \_1
+
+Next
+
+,,\_.\_ , \_\_ ...1:£C-,.• ..... ·I ce 0\~ "Ur V,t\~Oslll.' Bv USll"O our \~•I'? vvr: u::,t\< Cl.Ju\~,,,,\~ iu you aCKl'\\ow1edgB vn::ure you hcNC the beSI brOW,:lng exi:-e Q(\] , c\>I" r cookie ' that you have •ead ard understo Ju
+
+policy & p nvacY p o t·cy 1

@@ -1,14 +1,16 @@
 # Tracker
 
-_Last updated: 2026-12-20_
+_Last updated: 2026-12-20 (Blockchain plan)_
 
 ## 📍 NOW (Claude: read this first after every compact or new chat)
 - **Subject:** Foundations of Blockchain (exam **Tue 23 Dec, 2–5 PM**, paper 11686) → `subjects/4-blockchain.md`
-- **Step:** Cyber exam done (19 Dec). Blockchain not started. Fresh chat = start Blockchain here
-- **First thing in the Blockchain chat:** 1) ask Meet how the **Cyber** paper went + which questions came → log in `subjects/3-cyber.md` (also still pending: **OB** paper questions → `subjects/2-ob.md`) 2) get Blockchain syllabus (Meet pastes it, **never take a syllabus from the web**) + notes (Drive/Downloads) + any PYQ / pre-univ → save text to `sources/blockchain-*.txt` 3) build mega-topics by section (template: `subjects/3-cyber.md`) 4) teach P0 first
-- **Time budget:** 20–22 Dec ≈ 3 days → normal pace possible (not crash): teach → mock rounds → exam-eve skeleton revision
+- **Step:** Plan ready (20 Dec): syllabus saved, Drive notes pulled (`sources/blockchain-*.txt`), class notebook transcribed, 10 mega-topics + day plan. **21 Dec: M1 taught (game round pending). Next: M4 → M2 → M5 → M6 today** (day plan compressed, see subject file)
+- **Cyber:** Meet says the paper went "theek" (questions not shared). OB paper questions also still not logged; low priority
+- **Time budget:** 20–22 Dec ≈ 3 days → normal pace: teach → mock rounds (22 night + 23 morning) → skeletons
 - **Method that worked (Cyber):** mega-topic per message with ratta defs + mnemonics + tables/diagrams; then **mock rounds** (README rule 11)
-- **Blocked on:** Blockchain notes/syllabus/PYQ · later IPR (31 Dec) notes
+- **PYQ:** 6 other-university papers + 2 Q banks pulled and analysed → "PYQ heat" + top-12 predictions in the subject file. Top heat: smart contracts, architecture/elements, public vs private, Bitcoin transactions, PoW/PoS, consensus/BFT, crypto, applications
+- **Ask Meet (non-blocking):** any pre-univ Blockchain paper? · the "Notes pdf" the class notebook mentions for U2/U3 · optional: download `UNIT 4 cryptography.pdf` (61 MB scan) to ~/Downloads so Claude can read it
+- **Blocked on:** nothing for Blockchain · later IPR (31 Dec) notes
 
 ## Revision queue (spaced repetition: D+1, D+3, exam eve)
 | Topic | Learnt on | D+1 | D+3 | Exam eve |
@@ -90,15 +92,17 @@ Confidence: 0 = didn't start · 1 = read once · 2 = can explain · 3 = can writ
 | IES | 🟠 Unit I good, II–IV thin | ✅ 2025 (+pre-univ copy) + syllabus | 8 / 8 core ✅ | 2 | avg ~78% |
 | OB | ✅ PDF (U1–U3; U4 from GFG) | ✅ 2025 + pre-univ 2022 + syllabus | 9 / 9 (M3–M9 crash) | 1–2 | — · **EXAM DONE 17 Dec** |
 | Cyber | 🟠 Drive notes (other univ syllabus; U1 good, U2–U4 thin) | ✅ pre-univ 2026 + syllabus | 9 / 10 (M10 not taught) | 1–2 | mock R1 27/50 · **EXAM DONE 19 Dec** |
-| Blockchain | ❌ need notes | ❌ | — | 0 | — |
+| Blockchain | 🟠 Drive (class notebook = our syllabus; rest other-syllabus GfG/ChatGPT printouts) | 🟠 6 other-univ papers + 2 Q banks (no own-univ PYQ) | 0 / 10 | 0 | — |
 | IPR | ❌ need notes | ❌ | — | 0 | — |
 
 ## Pending from Meet
 - [ ] **IES Units II–IV notes** (ESDLC, KA techniques, pitfalls, tools, CAD/CAPP/GT): class notes or a friend's, by 10 Dec
 - [x] IES syllabus (transcribed → `sources/ies-syllabus.txt`)
 - [x] Cyber notes (Drive) + syllabus + pre-univ (17 Dec)
-- [ ] **Blockchain syllabus + notes + PYQ/pre-univ (needed now, exam 23 Dec)**
-- [ ] OB + Cyber: which questions came in the paper (for the log)
+- [x] Blockchain syllabus + Drive notes (20 Dec)
+- [x] Blockchain other-univ PYQs + Q banks (Drive, 20 Dec)
+- [ ] Blockchain pre-univ paper (if the college gives one)
+- [ ] OB: which questions came in the paper (for the log) · Cyber: "theek gaya", questions not shared
 - [ ] IPR notes + syllabus
 - [x] OB syllabus + 2025 PYQ (saved 15 Dec; U4 not in notes)
 - [ ] ~~OB syllabus / any PYQ (to check whether the notes cover all units)~~
@@ -123,3 +127,5 @@ Confidence: 0 = didn't start · 1 = read once · 2 = can explain · 3 = can writ
 | 19 Dec | Cyber | M9 taught; mock round 1 (10 Qs, U1–U3) | 27/50 | tables w/o values, Q3 confidentiality effect, STRIDE R/DREAD A-D, ARP def, IP-spoof defence, app vs circuit gateway swapped |
 | 19 Dec | Cyber | mock round 2 (top-10, excl. R1 topics) given, not attempted before exam | — | — |
 | 19 Dec | Cyber | **CYBER EXAM written** (M10 untaught) | — | paper questions to log next chat |
+| 20 Dec | Blockchain | Syllabus saved (5 units vs 4 sections, mapping unknown), Drive notes pulled (7 PDFs; 1 unreadable), class notebook transcribed from images, research: same syllabus as VIT BCSE324L, no PYQ found, RLA undefined; plan = 10 mega-topics | — | — |
+| 20 Dec | Blockchain | Drive subfolders re-listed (first search missed them): 6 other-univ PYQs + 2 Q banks analysed → PYQ heat table, top-12 predicted Qs, M8 now smart contracts + attacks (🔥🔥🔥), M10 promoted to P0-lite | — | — |
