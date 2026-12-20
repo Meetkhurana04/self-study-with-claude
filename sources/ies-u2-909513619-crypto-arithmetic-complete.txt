@@ -1,0 +1,521 @@
+SOURCE: 909513619-Crypto-Arithmetic-Complete.pptx | https://drive.google.com/file/d/1quQgaucf8RTzm20fiWS6MKxIZzBe1COr/view?usp=drivesdk
+
+# index.html
+
+CSE
+
+Cryptarithmetic
+
+All the questions are discussion based
+
+A cryptarithmetic puzzle is a mathematical exercise where the digits of some numbers are represented by letters (or symbols). Each letter represents a unique digit. The goal is to find the digits such that a given mathematical equation is verified
+
+
+Rules for Cryptarithmetic
+
+Rules for Solving Cryptarithmetic Problems
+
+Each Letter, Symbol represents only one digit throughout the problem.
+
+Numbers must not begin with zero i.e. 0567 (wrong) , 567 (correct).
+
+Aim is to find the value of each letter in the Cryptarithmetic problems
+
+There must be only one solution to the Cryptarithmetic problems
+
+The numerical base, unless specifically stated , is 10.
+
+After replacing letters by their digits, the resulting arithmetic operations must be correct.
+
+
+
+
+
+Concept of cryptarithmetic
+
+The cryptarithmetic is entirely based on carry over
+
+Examples
+
+1\. OH + GO = GEE, then G + E + E = ?
+
+(a) 0 (b) 1 (c) 2 (d) 3
+
+2\. TO + GO = OUT, then O + U + T = ?
+
+(a) 2 (b) 3 (c) 4 (d) 6
+
+3\. DOWN + WWW = ERROR, then 3 × W= ?
+
+(a) 10 (b) 18 (c) 30 (d) 36
+
+4\. NOT + THIS = YOUTH, then Y + O + U + T + H =?
+
+(a) 11 (b) 17 (c) 18 (d) 20
+
+5\. NEVER - DRIVE = RIDE, then R + I + D + E =?
+
+(a) 22 (b) 24 (c) 20 (d) 30
+
+6\. USA + USSR = PEACE, then P + E + A + C + E =?
+
+(a) 9 (b) 10 (c) 11 (d) 8
+
+7\. WHAT + THAT= HERE, then 2 × R= ?
+
+(a) 2 (b) 4 (c) 6 (d) 8
+
+8\. TRIED + RIDE = STEER, then S + T + E + E + R =?
+
+(a) 26 (b) 27 (c) 28 (d) 29
+
+Solutions ( 1 to 3)
+
+Solution 1:
+
+Step 1: G must be 1(it cannot be 0, being the digit at 1st place else GEE wont be a 3-digit number) and it is obtained by the carry over by addition of 2 numbers so, it cannot be anything else than 1
+
+Step 2: G is 1 we know, one more thing is clear it is obtained by carry over. So, G + O + Carry over (if any) must be 10+E and hence 1 is carry over which is G
+
+So, 1 + O + carry over(if any) = 10 + E…………….(1)
+
+Further H + O = E or 10+E…………………………(2)
+
+Using (1) O must be 8 or 9 and so, in 2nd equation
+
+H + O must be 10 + E
+
+So, in (1) carry over is 1
+
+So, O is 8, E is 0 and H is 2
+
+So, 82 + 18 = 100
+
+So, required answer = G + E + E = 1 + 0 + 0 = 1
+
+Solution 2:
+
+Step 1: O must be 1(it cannot be 0, being the digit at 1st place else OUT won't be a 3-digit number) and it is obtained by the carry over by addition of 2 numbers so, it cannot be anything else than 1
+
+Step 2: T must be 2 (if O is 1)
+
+Step 3: Now, 2 + G + no carry over = 10 + U
+
+So, G is 8 and U is 0
+
+21 + 81 = 102
+
+So, O + U + T = 1 + 0 + 2 = 3
+
+Solution 3: This is a tricky question. It can be solved easily by using options,
+
+if 3W is 10, W must be 10/3 which is not possible.
+
+If 3W is 18, W is 6 which is possible
+
+If 3W = 30, W must be 10 which is not possible
+
+If 3W = 36, W must be 12 which is not possible
+
+So, 3W is 18
+
+Solutions 4 to 5
+
+4\. NOT + THIS = YOUTH, then Y + O + U + T + H =?
+
+(a) 11 (b) 17 (c) 18 (d) 20
+
+Solution 4: By careful observation based on carry over we can conclude that Y = 1, T = 9 and O = 0
+
+So, N09 + 9HIS = 10U9H
+
+9 + S = H or 10 + H. Bu, we know S is neither o nor 1. So, 9 + S = 10 + H. hence, I must be 8
+
+Hence, N + H = 10 + U.
+
+So, we need to solve 2 equations, 9 + S = 10 + H and N + H = 10 + U
+
+Now, assume values for H and accordingly find value of S. And then find any feasible possible values of N and U
+
+The only possible value of H is 5 ( S = 6 and feasible possible vales of N and U are 7 and 2)
+
+So, Y = 1, O = 0, T = 9, I = 8, H = 5, S = 6, N = 7 and U =2
+
+Hence, Y + O + U + T + H = 1 + 0 + 2 + 9 + 5 = 17
+
+5\. NEVER - DRIVE = RIDE, then R + I + D + E =?
+
+(a) 22 (b) 24 (c) 20 (d) 30
+
+Solution 5: Cryptarithmetic is valid for Addition and multiplication only (not for subtraction or division)
+
+Hence, NEVER - DRIVE = RIDE is changed to DRIVE + RIDE = NEVER
+
+By careful observation based on carry over we can conclude that D + 1(carry over) = N
+
+E + E = R or 10 + R. So, R must be an even digit
+
+R + R + 0/1 (carry over) = 10 + E (this 10 is generating carry over). So, R must be more than 4 (else 2R + 0/1 cannot be 10 or more) So, we know R is even and more than 4. hence, R = 6 or 8
+
+R + R + 0/1 = 10 + E
+
+And E + E = R or 10 + R
+
+Checking the possibilities, R = 6 and E = 3 (R + R + 1 = 10 + E and E + E = R)
+
+So, D6IV3 + 6ID3 = N3V36
+
+Now, V + D = 3 or 10 + 3
+
+Is it possible that V + D = 3. No, as if D = 1 and V = 2 (then N = D + 1 = 2 and so not feasible). If D = 2 and V = 1 (N = 3). Then I + I = 1 and it is not possible for any value of I
+
+So, V + D = 10 + 3 (i.e. 13)
+
+And also I + I + 1 (carry over) = 10 + V
+
+Solve yourself after this.
+
+Solutions 6 to 8
+
+6\. USA + USSR = PEACE, then P + E + A + C + E =?
+
+(a) 9 (b) 10 (c) 11 (d) 8
+
+Solution 6: By careful observation based on carry over we can conclude that P= 1, U = 9 and E = 0. hence, 9SA + 9SSR = 10AC0
+
+So, A + R = 10 (as both A and R cannot be 0, so A + R cannot be 0)
+
+S + S + 1 (carry over) = C or 10 + C
+
+9 + S + 0/1 (carry over) = 10 + A
+
+Now, assume possible values of S and accordingly find C, A and R and check feasibility. Solve it further yourself
+
+(S = 3, C = 7, A = 2 and R = 8)
+
+7\. WHAT + THAT= HERE, then 2 × R= ?
+
+(a) 2 (b) 4 (c) 6 (d) 8
+
+Solution 7: By careful observation based on carry over we can conclude that
+
+T + T = E or 10 + E. So, E must be even in either case.
+
+A + A + 0/1 (carry over) = R (it cannot be 10 + R as then 1 would be carry over and so H + H + 1 = E or 10+E. So, E must be an odd digit in this case. But, we know E is an even digit)
+
+H + H = E or 10 + E
+
+W + T + 0/1 (carry over) = H (it is clearly not 10 + H)
+
+W, T or H cannot be 0. So, minimum possible value of H is 3
+
+We must begin with assuming values for T.
+
+If T = 0, E = 0. So, not possible
+
+If T = 1, E = 2, H = 6. Now, W + T + 1 = H. hence, W = 4. Now, A + A + 0(carry over) = R. So, 2A = R. But, no possible feasible values for A and R can be selected
+
+If T = 2, E = 4, H = 7. Now, W + T + 1 = H. hence, W = 4. So, E = W = 4. So, it is not feasible
+
+If T = 7, E = 4, H = 2. But, the minimum possible value of H must be 3. So, it is not feasible
+
+Similarly check for T = 3, 4, 5, 6, 8 and 9. Please check which case is feasible and why others are not feasible
+
+The only feasible case is T = 3 \[ Then, E = 6, H = 8. Now, W + T + 1 = H. hence, W = 4. Now, A + A + 0(carry over) = R. So, 2A = R. So, A = 1 and R = 2\]
+
+Hence, R = 2
+
+8\. TRIED + RIDE = STEER, then S + T + E + E + R =?
+
+(a) 26 (b) 27 (c) 28 (d) 29
+
+Solution 8: Try to solve it yourself. Answer is 27. discuss in case you are facing problem in solving it.
+
+Examples
+
+9\. LETS + WAVE = LATER, then L + A + T + E + R =?
+
+(a) 12 (b) 14 (c) 16 (d) 18
+
+10\. TOMATO + POTATO = PUMPKIN, then K= ?
+
+(a) 8 (b) 9 (c) 10 (d) 11
+
+11\. GRAPE - APPLE = PEAR, then G × R × A × P × E =?
+
+(a) 1 (b) 0 (c) 18 (d) 20
+
+12\. WAIT + ALL = GIFTS, then F × T × S =?
+
+(a) 40 (b) 80 (c) 60 (d) 20
+
+Then A + R + ?
+
+(a) 12 (b) 14 (c) 16 (d) 20
+
+Examples
+
+Solution 9: It is provided in pdf file 1 (solved example 14). Answer is 14
+
+Solution 10: It is provided in pdf file 1 (solved example 13). Answer is 9
+
+Solution 11: It is provided in pdf file 1 (solved example 11). Answer is 0
+
+Solution 12: By careful observation based on carry over we can conclude that G= 1, W = 9 and I = 0
+
+So, 9A0T + ALL = 10FTS. So, we can make following equations
+
+T + L = 10 + S (this 10 is generating carry over). There must be carry over 1, so that L + 0 + 1 = T else, L + 0 = T is not possible. So, T + L = 10 + S and not just S
+
+L + 0 + 1(carry over by L + T) = T (this cannot be 10 + T as for that L must be 9 and T must be 0 and its not possible as I = 0 and W = 9)
+
+A + A + 0 (carry over for L + 0 + 1 = T is 0) = 10 + F. So, 2A = 10 + F
+
+So, T = L + 1, L + T = 10 + S which means 2L + 1 = 10 + S. So, L must be more than 4.
+
+So, now we need to assume the possible values of L (i.e. 5/6/7/8 and accordingly we need to find values of T and S. Then, we will find the feasible values for F and A.
+
+If, L = 5, T = 6 and S = 1 (but 1 = G). So, this is not feasible
+
+Similarly, check for L = 6,7,8. For L = 6 and L = 8 we wont get feasible solution (check it yourself)
+
+If L = 7, T = 8, S = 5, A = 6 and F = 2. This is feasible solution
+
+Hence, F × T × S = 2 × 8 × 5 = 80
+
+Solution 13: By careful observation we can conclude that B= 1 (it can be observed in 2 ways out of which 1 way is observing GET × B = GET)
+
+Next focus on G and E.
+
+G + 1 (i.e. B) + 0/1 (carry over) = 10 + E (10 denoted the carry over generated)
+
+It is possible if and only if E = 0 and G = 9
+
+Now, T × Y = 10 + 0 = 10 and (9 × Y) + carry over (if any) = 10 + A
+
+This is possible if and only if Y = 2 and T = 5. So, A = 8 and R = 6
+
+Hence, A + R = 8 + 6 = 14 (please try yourself too)
+
+Solution- H is 1 ( as HE × H = HE, it is possible only and only if H =1)
+
+Now, what is N?
+
+Only possible value for N is 2 (with 1 as carry over) If carry over is 0 here, then H+0 must be H. But, the value of H + carry over (if any) = N. Hence if H = 1, N must be 2 with 1 as carry over
+
+Further, A must be 9 and M must be 0
+
+Finally E must be 7 as HE × E = HHA. So, 1E × E = 119
+
+This equation is possible if and only if E is 7
+
+So, N + A + M + E = 2 + 9 + 0 + 7 = 18
+
+Solution- B is 1 ( as JE × B = JE, it is possible only and only if B =1)
+
+Now, what is A?
+
+J + Carry over (if any) = 10 + A (this 10 signifies 1 as carry over which is value of B i.e. 1)
+
+The only possibility is 9 + 1 (as carry over) = 10 = 10 + 0
+
+So, 9 + 1 = 10 + 0
+
+Hence, J = 9
+
+Solution- We need to find value of MAY and options are
+
+a) 328, it means M =3, A = 2 and Y = 8
+
+b) 239, it means M =2, A = 3 and Y = 9
+
+c) 146, it means M =1, A = 4 and Y = 6
+
+d) 319, it means M =3, A = 1 and Y = 9
+
+This problem is not easy, we need strong observation to solve it.
+
+I + A + 0(carry over) = A
+
+It is possible if and only if, I = 0
+
+Now, G + I + carry over if any (0/1/2) = A (its not 10 + A as no carry over is generated)
+
+What is the carry over in above equation?
+
+It is 0 or 1 or 2. We need to find the exact value of this carry over
+
+We can observe,
+
+S + M + R + carry over if any (0/1/2) = S or 10 +S (1 is generated as carry over) or 20 + S (2 is generated as carry over)
+
+Removing S from equation, M + R + carry over if any (0/1/2) = 0 or 10 or 20
+
+M and R both cannot be 0, so M + R + carry over if any (0/1/2) cannot be 0
+
+If we use values of M and R as 9 and 8 and 2 as carry over, even then M + R + carry over if any (0/1/2) could be 19. So, this value cannot be 20
+
+M + R + carry over if any (0/1/2) = 10
+
+So, the value of carry over in equation G + I + carry over if any (0/1/2) = A must be 1 and we know I = 0
+
+So, G + 1 = A
+
+Now check option b) A = 3 and M = 2 and we know G = A-1. So, in this case it is also 2. So, M = G = 2 and a digit must be denoted by same letter. So, this option is not correct
+
+Now check option d) A = 1 and we know G = A-1. So, in this case G = 0. But we already know I = 0. So, I = G = 0. But, a digit must be denoted by same letter. So, this option is not correct
+
+Now check option c) M = 1 But it is not possible as EYE × M = AIRY and not EYE. So, M cannot be 1. So, this option is not correct
+
+Hence, correct option is (a)
+
+Set A – Problem 1
+
+Set A – Problem 2
+
+Solution - Set A
+
+By careful observation based on carry over we can conclude that M= 1 and O = 0. It is also clear that A + 0/1/2 (carry over) = 10 + O. It is clear O = 0 and so, A + 0/1/2 (carry over) = 10. So, there are 2 possible cases-
+
+i) A = 8 with 2 as carry over
+
+Ii) A = 9 with 1 as carry over
+
+Hence, ADA1 + AND + EVE = 10VED
+
+So, 1 + D + E = 10 + D
+
+It means E = 9 and so A must be 8 with 2 as carry over \[ A + 2(carry over) = 10\]
+
+Hence, 8D81 + 8ND + 9V9 = 10V9D
+
+So, N + V = 10 and 18 + D = 20 + V
+
+We can assume the values for V and accordingly find the values of D and N.
+
+The only feasible solution is obtained for V = 3. In that case D = 5 and N = 7
+
+So, M = 1, O = 0, E = 9, A = 8, V = 3, D = 5 and N = 7
+
+Solution for Problem 1: D = 5
+
+Solution for Problem 2: E × V = 9 × 3 = 27
+
+Set B – Problem 1
+
+Set B – Problem 2
+
+Solution - Set B
+
+We cannot solve cryptarithmetic problems based on division. So, we must convert division (SEND/A = GIFT) into multiplication (SEND = GIFT × A).
+
+There are many possible solutions of this problem
+
+SEND = A × GIFT
+
+15 possible solutions are shown in next slide. There may be more possible solutions too.
+
+Solution - Set B
+
+
+Possible solutions for SEND = A × GIFT
+
+
+
+Solution for Set B
+
+Solution of Problem 1 (Set B)
+
+SEND = GIFT × A
+
+Clearly
+
+1\. S, G must not be 0 (as 1st digit of a number cannot be 0 in cryptarithmetic)
+
+2\. A must not be 0 (as GIFT × A must be AAAA if A is 0)
+
+3\. A must not be 1 (as GIFT × A must be GIFT if A is 1)
+
+Hence, minimum possible value of A is 2 and similarly minimum possible value of G is 1.
+
+So, S must be at least 3 (S cannot be 2 if G is 1 and A is 2 as then S = G = 2 which is not possible in cryptarithmetic). So, there must be some carry over to make sure S is at least 3
+
+So, possible values of S are 3, 4, 5, 6, 7, 8 and 9
+
+Hence, 7 is a possible value of S
+
+So, the answer of problem 1 of set B is 7
+
+Solution of Problem 2 (Set B)
+
+With the help of last slide we can see there are many possible values of G + I + F + T
+
+The possible values of G + I + F + T as per last slide (which has 15 possible solutions) are-
+
+(A) 12 (for 1 possible solution)
+
+(B) 13 (for 1 possible solution)
+
+(C) 16 (for 1 possible solution)
+
+(D) 18 (for 4 possible solutions)
+
+(E) 19 (for 2 possible solutions)
+
+(F) 20 (for 4 possible solutions)
+
+(G) 23 (for 2 possible solutions)
+
+The options given are 17, 15, 19 and 20
+
+So, 19 and 20 are our correct options
+
+(However, this problem cannot be solved in exam. As we wont be able to make these possible 15 solutions for SEND = GIFT × A). This problem must not be attempted in an actual exam (unless and until some hint is given to solve it)
+
+Solve the following problem
+
+Solution:- TWO + TWO = FOUR
+
+By careful observation based on carry over we can conclude that F= 1 and these equations are obtained-
+
+(A) O + O = R or 10 + R (in both cases, R must be an even digit or 0 i.e. R = 0/2/4/6/8)
+
+(B) W + W + 0/1 (carry over) = U or 10 + U
+
+(C) T + T + 0/1 (carry over) = 10 + O (as F = 1 and it is obtained due to carry)
+
+Now, we need to use the given options for W which are 6/7/8/9. So, we can conclude that
+
+W + W + 0/1 (carry over) = 10 + U…………………………(1)
+
+T + T + 1 (carry over) = 10 + O………………………………(2)
+
+From (2) above it is clear that O must be an odd digit. So, O = 1/3/5/7/9. But, we know F = 1. Hence, O = 3/5/7/9
+
+(i) If O = 3
+
+In this case, R = 6, T = 6. But, it is not possible
+
+(ii) If O = 5
+
+In this case R = 0, T = 7. Now, W + W + 1 = 10 + U. We also know that W = 6/7/8/9
+
+If W = 6 then U = 3
+
+W must not be 7 or 8 or 9 (check yourself why so?)
+
+(iii) If O = 7
+
+In this case R = 4, T = 8. Now, W + W + 1 = 10 + U. We also know that W = 6/7/8/9
+
+If W = 6 then U = 3
+
+W must not be 7 or 8 or 9 (check yourself why so?)
+
+(iv) If O = 9
+
+In this case R = 8, T = 9. But, it is not possible
+
+W must be 6 and U must be 3 (if O is 5 or 7)
+
+Hence, the value of W is 6

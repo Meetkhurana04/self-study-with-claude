@@ -1,0 +1,64 @@
+SOURCE: HILL CLIMBING.pptx | https://drive.google.com/file/d/1U5j5I4hYo72iPrvQsLLwUEevPA0FYfk0/view?usp=drivesdk
+
+# index.html
+
+ARITIFICIAL INTELLIGENCE HILL CLIMBING
+
+ARTIFICIAL INTELLIGENCE
+HILL CLIMBING
+
+Hill Climbing Algorithm
+
+It is an iterative algorithm that starts with an arbitrary solution to a problem, then attempts to find a better solution by making a change. If the change produces a better solution, another incremental change is made to the new solution, and so on until no further improvements can be found.
+
+Hill climbing is sometimes called greedy local search with no backtracking because it grabs a good neighbor state without thinking ahead about where to go next.
+
+Problems with Hill Climbing
+
+Local maxima: a local maximum is a peak that is higher than each of its neighboring states but lower than the global maximum. Hill-climbing algorithms that reach the vicinity of a local maximum will be drawn upward toward the peak but will then be stuck with nowhere else to go.
+
+Plateau
+
+Plateau: A plateau is a flat area of the state-space landscape. It can be a flat local maximum, from which no uphill exit exists, or a shoulder, from which progress is possible. A hill-climbing search might get lost on the plateau. In each case, the algorithm reaches a point at which no progress is being made.
+
+Advantages
+
+Simple to implement – easy to understand and code compared to other search techniques.
+
+Uses less memory – it only needs to keep track of the current state, not the entire search tree.
+
+Efficient for simple problems – works well when the search space doesn't have many local maxima or plateaus.
+
+No need to maintain a search tree – since it only looks at neighboring states, it's less resource-intensive.
+
+Disadvantages
+
+Local maximum problem – the algorithm can get stuck at a peak that is higher than its neighbors but lower than the global maximum, with no way to move further.
+
+Plateau problem – on a flat area of the search space, the algorithm has no clear direction to move, so it may wander or stop making progress.
+
+Ridge problem – a ridge is a sequence of local maxima that is difficult to navigate in a single move, causing the algorithm to oscillate or
+
+move very slowly even though the overall direction is uphill.
+
+No backtracking – since it's a greedy approach, it doesn't look back once it makes a move, so it can miss better overall solutions.
+
+Doesn't guarantee the optimal (global) solution – it may return a solution that only looks good locally.
+
+THANK YOU \!\!\!
+
+A medical diagnosis system uses an AND-OR graph to identify a disease. From node S, either A or B can be selected. To establish A, both C and D must be satisfied. To establish B, either E or F is sufficient. Further, D requires both G and H.
+
+Given the following costs and heuristic values:
+
+h(A)=8, h(B)=10, h(C)=4, h(D)=5
+
+h(E)=6, h(F)=3, h(G)=2, h(H)=1
+
+S→A = 2, S→B = 4
+
+A→C = 2, A→D = 3
+
+B→E = 2, B→F = 4
+
+D→G = 2, D→H = 3

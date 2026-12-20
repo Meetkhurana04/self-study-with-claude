@@ -1,0 +1,239 @@
+SOURCE: 2025.-Intelligent-and-Expert-System-7th.-Sem-(AIML).pdf | https://drive.google.com/file/d/1a6QGosan1EUEvxMyJjDezYgJqzho880u/view?usp=drivesdk
+
+(T)
+
+Roll No.
+
+PAPER ID11678
+
+B. Tech. (Computer Science and
+
+Engineering) (Artificial Intelligence and Machine Learning) EXAMINATION, 2025
+
+(Seventh Semester)
+
+INTELLIGENT AND EXPERT SYSTEM
+
+Time: 3 Hours
+
+Maximum Marks: 70
+
+Before answering the question-paper candidates should ensure that they have been supplied to correct and complete question-paper. No complaint, in this
+
+regard, will be entertained after the examination.
+
+Note: Question No. 1 is compulsory. Attempt total Five questions by selecting one question
+
+from each Section.
+
+(9-825-22/9) T-11678
+
+P.T.O.
+
+1\.
+
+Write the following:
+
+(a) Differentiate
+
+between
+
+7×2=14
+
+Breadth-First
+
+(g) Give any two applications of expert manufacturing
+
+Search (BFS) and Depth-First Search (DFS).
+
+(b) What is Heuristic Search? Explain briefly
+
+with an example.
+
+(c) Define an Expert System. Mention any two basic characteristics of expert
+
+systems.
+
+(d) What are the main stages of the Expert System Development Life-Cycle?
+
+(e) Who is a Knowledge Engineer? State any two responsibilities of a knowledge engineer.
+
+(f) List any two techniques of knowledge
+
+representation
+
+systems.
+
+used in expert
+
+systems in modern
+
+systems.
+
+Section A
+
+2\. (a) Explain the differences between blind search strategies and heuristic search strategies in intelligent systems.
+
+7
+
+(b) Discuss the working principles of Breadth-First Search (BFS), Depth-First Search (DFS). Hill Climbing and the Best-First Search/A\* algorithm with suitable examples.
+
+7
+
+3\. (a) Draw and explain the architecture of an expert system. Describe, how knowledge
+
+representation
+
+and
+
+knowledge
+
+organization are handled within an expert
+
+T-11678
+
+2
+
+system.
+
+(9-825-22/10) T-11678
+
+7
+
+P.T.O.
+
+(b) Discuss the basic characteristics of expert systems and explain the types of problems they are best suited to solve. Provide at least two real-world examples illustrating
+
+these problem types.
+
+Section B
+
+7
+
+4\. (a) Explain in detail the Expert System Development Life-Cycle (ESDLC). Describe each phase-Problem Selection, Prototype Construction, Formalization, Implementation, and Evaluation-with
+
+suitable examples.
+
+10
+
+(b) Define knowledge acquisition in the context of expert systems. Who is a knowledge engineer, and how does influence the cognitive behaviour
+
+T-11678
+
+acquisition process?
+
+4
+
+4
+
+5\. (a)
+
+Describe various knowledge acquisition
+
+techniques used in expert system development. Compare at least three techniques in terms of their advantages
+
+and limitations.
+
+7
+
+(b) Discuss the common difficulties and
+
+pitfalls encountered when developing expert systems. Highlight issues related to planning, interaction with domain. experts and technical challenges during
+
+development
+
+appropriate
+
+examples.
+
+with
+
+Section C
+
+6\. (a) Explain the various
+
+7
+
+knowledge
+
+representation techniques used in expert
+
+systems, such as rules, frames, semantic
+
+networks, and decision trees.
+
+(9-825-22/11) T-11678
+
+5
+
+7
+
+P.T.O.
+
+(b) Describe the system-building aids and support facilities available in expert system tools. Explain, how these components assist different stages in the development of expert systems?
+
+7
+
+7\. (a) Discuss the complete expert system development process, starting from
+
+problem identification to prototype
+
+completion. Explain the criteria for selecting an expert system development
+
+tool.
+
+7
+
+(b) What is meant by knowledge acquisition in building an expert system? Describe the role of domain experts and knowledge engineers in the knowledge-building process, with suitable examples.
+
+T-11678
+
+6
+
+7
+
+8\. (a)
+
+Section D
+
+Explain the justification for using expert systems in modern industrial and
+
+engineering environments. Describe the structure of an expert system and the different knowledge sources that contribute to its knowledge base. 7
+
+(b) What is expert knowledge acquisition? Discuss the features of expert system languages and ES building tools/shells, highlighting how they support expert system development.
+
+7
+
+9\. (a) Discuss the applications of Artificial Intelligence and Expert Systems in the following manufacturing and engineering
+
+domains:
+
+(9-825-22/12) T-11678
+
+7
+
+P.T.O.
+
+(1) CAD
+
+(ii) CAPP
+
+(iii) Process selection
+
+(iv) Group Technology (GT)
+
+(b) Explain the role of Al-based expert
+
+systems in adaptive control, robotics,
+
+process control, fault diagnosis and failure
+
+analysis.
+
+T-11678
+
+8
+
+120
+
+7

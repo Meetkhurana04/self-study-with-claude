@@ -1,0 +1,149 @@
+SOURCE: BEST FIRST SEARCH.pptx | https://drive.google.com/file/d/1EOP0Abz-2z-7mFRe3yrFaBwh7uymg_XO/view?usp=drivesdk
+
+# index.html
+
+Slide 1
+
+Topic To Be Covered:
+
+BEST FIRST SEARCH IN AI
+
+Artificial Intelligence
+
+BEST FIRST SEARCH(BFS)
+
+technique(Greedy Search) also
+
+called as
+
+This is informed search HEURISTIC search.
+
+This algo. Works using heuristic value.
+
+This algorithm uses evaluation function to decide which adjacent node is most promising and then explore.
+
+Priority queue is used to store cost of function.
+
+Space & Time Complexity of BFS is also O(V+E) where V is vertices and E is edges.
+
+Also Written as:-O(b) ^d Where, b-\>Branching factor
+
+d-\>depth
+
+Example Finding a Product in a Supermarket
+
+You want to find milk.
+
+Instead of checking every aisle randomly, you choose the aisle that looks closest to the dairy section.
+
+Entrance
+
+|
+
+↓
+
+Aisle 1 → h = 8
+
+Aisle 2 → h = 5
+
+Aisle 3 → h = 2 ← Choose this
+
+|
+
+Dairy Section ð¥
+
+|
+
+Milk ð¯
+
+This is the basic idea of Best-First Search:
+
+Look at the available choices → estimate which is closest to the goal → choose the best-looking one.
+
+Best First Search (Informed, Heuristic)Algorithm:→
+
+Let OPEN be a priority queue containing the initial state.
+
+Loop
+
+if OPEN is empty return failure
+
+Node ← Remove-First(OPEN)
+
+if Node is a Goal
+
+then return the path from initial to Node
+
+else generate all successors of Node and put the newly generated Node into OPEN according to their f values
+
+END Loop
+
+BEST
+
+FIRST
+
+SEARCH(BFS)
+
+The implementation of Best First Search Algorithm involves maintaining two lists- OPEN and CLOSED.
+
+OPEN contains those nodes that have been evaluated by the heuristic function but have not been expanded into successors yet.
+
+CLOSED contains those nodes that have already been visited.
+
+BEST FIRST SEARCH(BFS)
+
+Algorithm
+
+Priority queue ‘PQ’ containing initial states
+
+Loop
+
+If PQ=Empty Return Fail Else
+
+Insert Node into PQ(Open-List)
+
+Remove First(PQ) -\>NODE(Close-List)\<
+
+If NODE=GOAL
+
+Return path from initial state to NODE
+
+ELSE
+
+Generate all successor of NODE and insert newly generated NODE into ‘PQ’ according to cost value.
+
+END LOOP
+
+BEST FIRST SEARCH(BFS)
+
+Advantages of BFS:
+
+Memory efficient as compared with DFS & BFS
+
+It is Complete
+
+Disadvantages of BFS:
+
+It gives good solution but not optimal solution.
+
+In worst case it may behave like unguided DFS
+
+BEST FIRST SEARCH(BFS)
+
+Heuristic Value
+
+Home 120
+
+Bank 80
+
+Garden 100
+
+school 70
+
+Railway Station 20
+
+post office 110
+
+Police station 26
+
+Univer

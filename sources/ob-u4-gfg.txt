@@ -1,0 +1,709 @@
+ORGANIZATIONAL BEHAVIOUR - UNIT IV : SOURCE NOTES
+Organizational Structure | Organizational Culture | Organizational Change
+=====================================================================
+Compiled from web sources (fetched Dec 2026). Source URL(s) listed at top of each section.
+Legend: [B] = added by the compiler (standard textbook material, Robbins / Luthans style),
+        not taken from the fetched page. Everything else is condensed from the cited page.
+
+
+#####################################################################
+PART A : ORGANIZATIONAL STRUCTURE
+#####################################################################
+
+=====================================================================
+A1. MEANING OF ORGANIZATIONAL STRUCTURE
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/6-types-of-organization-structure/
+Source: https://ecampusontario.pressbooks.pub/orgbehavior/chapter/14-2-organizational-structure/
+
+- Organisation structure = the way a company arranges its people, departments and
+  responsibilities. It shows WHO DOES WHAT, WHO REPORTS TO WHOM, and how work and
+  communication flow within the organisation. (GFG)
+- [B] Robbins: "Organizational structure defines how job tasks are formally divided,
+  grouped and coordinated."
+- [B] Six key elements a manager decides (Robbins): work specialization,
+  departmentalization, chain of command, span of control, centralization/decentralization,
+  formalization.
+
+BUILDING BLOCKS (ELEMENTS) OF STRUCTURE and their effect on behaviour (eCampusOntario):
+
+1. CENTRALIZATION
+   - Degree to which decision-making authority is concentrated at higher levels.
+   - Centralized: important decisions made at top. Decentralized: decisions made at lower
+     levels by employees closer to the problem.
+   - Behaviour effect: decentralization -> sense of EMPOWERMENT, faster decisions,
+     employees perceive greater PROCEDURAL FAIRNESS; job candidates more attracted to it.
+   - Centralization puts heavy demands on top managers but may be more EFFICIENT in a
+     stable environment.
+   - Examples: Caterpillar (1980s) - all pricing decided at HQ in Peoria; a sales rep in
+     Africa had to ask HQ for discounts -> slow, poor decisions -> reorganized to
+     decentralize. FBI - argued to be TOO decentralized (field agents decide). Home Depot -
+     CEO Nardelli centralized purchasing -> big cost savings but lost the store-level
+     entrepreneurial/service culture.
+
+2. FORMALIZATION
+   - Extent to which policies, procedures, job descriptions and rules are WRITTEN and
+     explicitly stated.
+   - Behaviour effect (+): behaviour becomes PREDICTABLE and CONSISTENT; reduces ambiguity,
+     gives direction.
+   - Behaviour effect (-): reduced INNOVATIVENESS, reduced MOTIVATION and JOB SATISFACTION,
+     slower decisions; strategic decisions often only in a crisis.
+   - Example: in many airlines front-line staff cannot solve a customer problem because of
+     rigid rules; Southwest Airlines empowers staff instead.
+
+3. HIERARCHICAL LEVELS (TALL vs FLAT) and SPAN OF CONTROL
+   - Tall structure: many layers of management between front line and top; NARROW span of
+     control (few subordinates per manager) -> close supervision and monitoring.
+   - Flat structure: few layers; WIDE span of control -> less close supervision, more
+     freedom of action.
+   - Span of control = number of employees reporting to one manager.
+
+   Effect on human behaviour (table built from the eCampusOntario text):
+   +------------------------------+-------------------------------+-------------------------------+
+   | Aspect                       | TALL structure                | FLAT structure                |
+   +------------------------------+-------------------------------+-------------------------------+
+   | Layers / span of control     | Many layers, narrow span      | Few layers, wide span         |
+   | Supervision                  | Close supervision, guidance   | Little supervision; employee  |
+   |                              |                               | must be self-reliant          |
+   | Needs satisfied              | SECURITY needs (job security, | Higher-order needs, SELF-     |
+   |                              | large established firms)      | ACTUALIZATION, need satisf.   |
+   | Freedom / autonomy           | Low                           | High; job involvement,        |
+   |                              |                               | ownership (e.g. IKEA)         |
+   | Role clarity                 | Clearer                       | More ROLE AMBIGUITY (manager  |
+   |                              |                               | has too many reports)         |
+   | Promotion opportunities      | More (many levels)            | Fewer (few management layers) |
+   | [B] Communication            | Slow, distorted through many  | Fast, direct, more informal   |
+   |                              | levels                        |                               |
+   | [B] Decision making          | Slower, more centralized      | Faster, more decentralized    |
+   +------------------------------+-------------------------------+-------------------------------+
+
+4. DEPARTMENTALIZATION (FUNCTIONAL vs DIVISIONAL)
+   - FUNCTIONAL: jobs grouped by similar function (marketing, manufacturing, finance, HR,
+     IT). Each person is a SPECIALIST handling a large volume of one type of task (e.g. a
+     marketing employee plans events for ALL products).
+   - DIVISIONAL: departments represent unique PRODUCTS, services, CUSTOMERS or GEOGRAPHIC
+     regions. Functions (marketing, manufacturing...) are replicated inside each division.
+     Employees act as GENERALISTS doing many different tasks for one product.
+   - Many real firms are HYBRIDS: product divisions for marketing/production, but HR and IT
+     kept functional and centralized for cost; geographic divisions when serving
+     several countries.
+   - When effective: functional -> few products, STABLE environment. Divisional/product ->
+     diverse product lines, TURBULENT environment, more AGILE.
+   - Behaviour effect: in product departments in turbulent environments, performance
+     depends on employees' general mental ability (diverse, complex activities).
+
+=====================================================================
+A2. TYPES OF ORGANIZATIONAL STRUCTURE
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/6-types-of-organization-structure/
+Source (matrix, mechanistic/organic): https://ecampusontario.pressbooks.pub/orgbehavior/chapter/14-2-organizational-structure/
+
+1. LINE ORGANISATION (scalar / military organisation)
+   - Simplest and OLDEST form. Clear, direct chain of command; authority flows vertically
+     top to bottom.
+   - Each employee has ONE supervisor -> clear responsibility and accountability.
+   - Decision making centralized at the top, limited delegation.
+   - No staff specialists; persons at the same level are independent of each other.
+   - Suits: small organisations with simple hierarchy.
+   - Drawbacks: delays (all decisions pass up the hierarchy), communication limited to
+     immediate supervisor.
+   - [B] Behaviour effect: strong discipline and clarity, but overloads the line manager,
+     little initiative or specialist advice; can feel autocratic.
+
+2. FUNCTIONAL ORGANISATION
+   - Departments based on specialised functions (marketing, finance, operations, HR).
+     Each headed by a functional manager expert in that area.
+   - Pros: efficient use of specialised skills, clear career paths within each function,
+     specialists work with considerable independence.
+   - Cons: SILOS - departments become inward-focused; limited communication and
+     collaboration between departments; coordination across functions is hard.
+   - [B] F.W. Taylor's functional foremanship is the classic origin; violates unity of
+     command (worker may get orders from several functional bosses).
+   - [B] Behaviour effect: expertise and job satisfaction from specialization, but
+     departmental loyalty > organisational loyalty; inter-department conflict.
+
+3. LINE AND STAFF ORGANISATION
+   - LINE positions handle core operations (with command authority); STAFF positions
+     (e.g. HR, legal) give specialised SUPPORT and ADVICE to line managers.
+   - Staff specialists are ADVISORY - no power of command over subordinates in other
+     departments.
+   - Pros: balances operations with expert support -> better decision making and problem
+     solving.
+   - Cons: roles must be clarified to avoid LINE-STAFF CONFLICT; can cause confusion; can
+     be expensive for small firms.
+   - [B] Behaviour effect: line managers may resent "interference" by staff; staff may
+     feel ignored because they lack authority -> friction.
+
+4. PROJECT ORGANISATION
+   - TEMPORARY structure for a specific project, with a defined timeframe.
+   - Project team led by a project manager with authority over team and resources.
+   - Focused, good coordination/communication/collaboration within the team; disbanded on
+     completion. Useful for complex, time-limited, cross-functional work.
+   - Unity of command IS followed.
+   - [B] Behaviour effect: high team spirit and goal focus, but job insecurity / anxiety
+     about what happens when the project ends.
+
+5. MATRIX ORGANISATION
+   - Hybrid GRID: project organisation superimposed on a functional structure.
+   - DUAL REPORTING: each employee reports to a functional manager AND a project/product
+     manager. Permanent functional setup + temporary cross-functional project teams.
+   - Pros (GFG + eCampus): flexible resource allocation; sharing of expertise across
+     projects; multi-directional communication; increases frequency of formal and informal
+     communication; quick responses to technical problems and customer demands; project
+     manager keeps focus on the product.
+   - Cons: complex to manage; VIOLATES UNITY OF COMMAND; power struggles / turf wars
+     between managers; managers more interdependent, spend more effort coordinating.
+   - Behaviour effect on employee: ROLE CONFLICT (multiple bosses), ROLE OVERLOAD,
+     interpersonal conflict with leaders and team, TASK CONFLICT (mixed functional
+     backgrounds); but also more chances to learn from several senior people.
+   - Examples: IT/software companies (analysts, developers, testers report to functional
+     head + project manager); Nike (product managers decide launch, regional managers
+     adapt it per region).
+   - Tips for working with multiple bosses: don't assume it is bad; make sure all managers
+     know your total workload (e.g. shared to-do list).
+
+6. COMMITTEE ORGANISATION
+   - Decision making and authority spread across COMMITTEES/groups drawn from different
+     departments and levels. Decisions by discussion and consensus.
+   - Allen: "A committee is a body of persons appointed or elected to meet on an organised
+     basis for the consideration of matters brought before it."
+   - Pros: collaboration, participation, diverse viewpoints and consultation.
+   - Cons: limited scope of activity.
+   - [B] Also: slow, costly, "buck-passing", diluted responsibility.
+
+7. [B] DIVISIONAL ORGANISATION  (see A1 point 4 for source text)
+   - Self-contained divisions by product / geography / customer, each with its own
+     functions, headed by a division manager accountable for results (profit centre).
+   - Behaviour effect: autonomy, accountability, entrepreneurial behaviour, trains general
+     managers; but duplication of resources and inter-division rivalry.
+
+8. [B] TEAM-BASED STRUCTURE
+   - Whole organisation (or large parts) organised around self-managed / cross-functional
+     teams instead of departments. Breaks departmental barriers, decentralizes decisions
+     to team level.
+   - Behaviour effect: higher involvement, participation, motivation and cooperation;
+     risks - social loafing, groupthink, unclear individual accountability.
+
+9. [B] NETWORK / VIRTUAL / BOUNDARYLESS ORGANISATION
+   - Network/virtual: small core organisation that OUTSOURCES major functions (manufacturing,
+     distribution, IT) to partners, linked by contracts and IT (e.g. Nike outsources
+     production; many e-commerce firms).
+   - Boundaryless (Jack Welch, GE): removes vertical (hierarchy), horizontal (department)
+     and external (supplier/customer) boundaries; uses cross-hierarchical teams, IT.
+   - Behaviour effect: high flexibility and autonomy, remote/digital work; but low
+     control, weak identification/loyalty, job insecurity, trust issues.
+
+10. MECHANISTIC vs ORGANIC (Burns & Stalker) - two configurations of the building blocks
+   (eCampusOntario)
+   +--------------------+-------------------------------------+-------------------------------------+
+   |                    | MECHANISTIC                         | ORGANIC                             |
+   +--------------------+-------------------------------------+-------------------------------------+
+   | Formalization      | High (specific job descriptions)    | Low (broad job descriptions)        |
+   | Centralization     | High                                | Decentralized                       |
+   | Communication      | Formal channels                     | Fluid, flexible lines               |
+   | Change/innovation  | Rigid, resists change, inhibits     | Entrepreneurial behaviour,          |
+   |                    | initiative                          | innovativeness                      |
+   | Effect on people   | Less autonomy & self-determination  | Higher JOB SATISFACTION             |
+   |                    | -> lower INTRINSIC MOTIVATION       |                                     |
+   | Best when          | Stable environment; efficiency/cost | Dynamic environment, innovation     |
+   |                    | focus; also helps NEW ventures      |                                     |
+   |                    | (reduces role ambiguity)            |                                     |
+   | Example            | McDonald's (uniform product, min.   | 3M (~100 profit centres, each       |
+   |                    | cost worldwide)                     | division like a small company)      |
+   +--------------------+-------------------------------------+-------------------------------------+
+
+=====================================================================
+A3. [B] EFFECT OF ORGANIZATIONAL STRUCTURE ON HUMAN BEHAVIOUR - SUMMARY
+=====================================================================
+(Synthesised from A1/A2 above; useful as a 10-mark answer skeleton.)
+1. Job satisfaction & motivation - decentralized, flat, organic structures -> higher
+   satisfaction and intrinsic motivation; high formalization/mechanistic -> lower.
+2. Need satisfaction - tall satisfies security needs; flat satisfies esteem /
+   self-actualization needs (Porter & Lawler).
+3. Role clarity vs role ambiguity/conflict - line & formalized structures give clarity;
+   matrix -> role conflict & overload; very wide span -> role ambiguity.
+4. Communication - tall: slow, filtered, top-down; flat/matrix: faster, multi-directional.
+5. Decision making & empowerment - centralization reduces initiative; decentralization
+   empowers and is seen as fairer.
+6. Conflict - functional silos, line vs staff, matrix turf wars, inter-division rivalry.
+7. Creativity & innovation - organic / team / matrix encourage; mechanistic inhibits.
+8. Career & growth - tall: more promotion steps; flat: fewer promotions but richer jobs.
+9. Stress & insecurity - project/virtual structures (temporary roles), matrix (two bosses).
+10. Predictability & discipline - formalization makes behaviour consistent and predictable.
+Conclusion: no single best structure; it must FIT strategy, size, technology and
+environment (contingency approach), and the people working in it.
+
+
+#####################################################################
+PART B : ORGANIZATIONAL CULTURE
+#####################################################################
+
+=====================================================================
+B1. MEANING OF ORGANIZATIONAL CULTURE
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/organisational-culture-meaning-importance-types-and-challenges/
+
+- Organisational culture = the SHARED VALUES, BELIEFS, ATTITUDES and BEHAVIOURS that
+  characterize a company. It covers the norms and practices that shape how people
+  interact, approach their work and perceive the organisation's mission. Often called
+  the "PERSONALITY" of a company; influences engagement, decision making, performance.
+- Key takeaways (GFG): culture = shared values/beliefs/behaviours; shapes how employees
+  interact and decide; positive culture -> engagement, productivity, satisfaction;
+  affects performance, innovation and adaptability to change.
+- [B] Edgar Schein: "A pattern of shared basic assumptions that the group learned as it
+  solved its problems of external adaptation and internal integration, that has worked
+  well enough to be considered valid and therefore to be taught to new members as the
+  correct way to perceive, think and feel."
+- [B] Robbins: "A system of shared meaning held by members that distinguishes the
+  organization from other organizations."
+- MSG: culture represents beliefs, ideologies, policies and practices; gives employees a
+  sense of direction, controls how they behave with each other, and unites them on a
+  common platform.
+
+IMPORTANCE / ROLE OF CULTURE (GFG)
+1. Employee engagement - sense of belonging and purpose; valued employees are committed.
+2. Performance & productivity - shared values raise motivation, morale, collaboration.
+3. Innovation & adaptability - culture of creativity, risk-taking, learning keeps the
+   firm agile.
+4. Decision making & problem solving - open culture brings more alternatives -> better
+   decisions.
+5. Customer satisfaction - customer-centric culture -> better service and loyalty.
+
+=====================================================================
+B2. ELEMENTS / CHARACTERISTICS OF ORGANIZATIONAL CULTURE
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/organisational-culture-meaning-importance-types-and-challenges/
+
+GFG characteristics (elements):
+1. SHARED VALUES - basic assumptions and norms that unite members, regulate actions and
+   build trust.
+2. NORMS & EXPECTATIONS - unwritten guidelines on how to behave and interact
+   (communication style, ethics, collaboration); create unity and consistency.
+3. COMMUNICATION STYLE - how information flows: frequency, channels, tone; open and
+   transparent vs hierarchical and formal.
+4. LEADERSHIP STYLE - how managers interact and decide: autocratic, democratic,
+   transformational, laissez-faire.
+5. WORK ENVIRONMENT - physical, social and psychological atmosphere (office layout,
+   facilities, relationships, overall "vibe").
+6. RITUALS & TRADITIONS - recurring symbolic practices that express and stabilize values
+   and identity; build connection.
+
+GFG "how to identify your culture" - also shows the visible elements:
+observe behaviours; analyse SYMBOLS & ARTIFACTS (office layout, decor, branding); listen
+to STORIES & LANGUAGE; assess structure and processes; compare mission/vision/values
+statements with actual practice; surveys and interviews.
+
+[B] Standard textbook elements (often asked):
+- Robbins' 7 primary characteristics: (1) innovation & risk taking, (2) attention to
+  detail, (3) outcome orientation, (4) people orientation, (5) team orientation,
+  (6) aggressiveness, (7) stability.
+- How employees LEARN culture (Robbins): stories, rituals, material symbols, language.
+- Schein's 3 levels: (1) ARTIFACTS - visible: dress, office layout, logos, ceremonies;
+  (2) ESPOUSED VALUES - stated values, philosophies, goals; (3) BASIC UNDERLYING
+  ASSUMPTIONS - unconscious, taken-for-granted beliefs (the deepest level).
+- Other elements: founder's philosophy, heroes, ceremonies, beliefs, norms, symbols.
+
+=====================================================================
+B3. TYPES OF ORGANIZATIONAL CULTURE
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/organisational-culture-meaning-importance-types-and-challenges/
+
+1. HIERARCHICAL CULTURE - rigid structure, centralized decisions, top-down communication,
+   strict procedures; power with senior leaders. Stable and efficient but inflexible.
+2. CLAN CULTURE - organisation as an EXTENDED FAMILY; mutual support, belongingness;
+   leaders act as coaches/mentors; open communication and trust.
+3. ADHOCRACY CULTURE - innovation, flexibility, creativity; dynamic and ENTREPRENEURIAL;
+   little hierarchy; employees encouraged to take risks and challenge the status quo;
+   externally focused.
+   [B] Note: adhocracy suits a DYNAMIC (not stable) environment - GFG text says "stable",
+   which is likely an error.
+4. MARKET CULTURE - competitiveness, RESULTS and goal achievement; strong external
+   orientation; motivated by metrics, targets, market share; high accountability.
+5. BUREAUCRATIC CULTURE - formalized procedures and rules, hierarchy; management decides,
+   lower employees bound by protocol.
+6. INNOVATIVE CULTURE - promotes creativity, experimentation, new ideas; thinking outside
+   the box; collaborative, open-minded.
+
+[B] Competing Values Framework (Cameron & Quinn) - 4 types: Clan (internal + flexible),
+Adhocracy (external + flexible), Market (external + stable/control), Hierarchy (internal +
+stable/control).
+[B] Other classifications often asked:
+- STRONG vs WEAK culture: strong = core values intensely held and widely shared -> high
+  consistency, low turnover, acts as a substitute for formalization; weak = values not
+  shared, behaviour inconsistent.
+- DOMINANT culture vs SUBCULTURES (department/location-level cultures).
+- Handy's 4 cultures: Power (club), Role (bureaucratic), Task (project/matrix), Person.
+- Deal & Kennedy: Tough-guy/macho, Work hard-play hard, Bet-your-company, Process.
+
+=====================================================================
+B4. FACTORS AFFECTING (SHAPING) ORGANIZATIONAL CULTURE
+=====================================================================
+Source: https://www.managementstudyguide.com/factors-affecting-organization-culture.htm
+Source: https://www.geeksforgeeks.org/business-studies/organisational-culture-meaning-importance-types-and-challenges/
+Source: https://iedunote.in.guru/factors-affecting-organizational-culture/
+
+Management Study Guide (most exam-friendly list):
+1. THE INDIVIDUALS (EMPLOYEES) - their attitudes, mentality, interests, perception and
+   thinking shape culture. E.g. firms hiring ex-army/defence people tend to have a strict,
+   disciplined, punctual culture; firms with mostly youngsters encourage healthy
+   competition.
+2. GENDER COMPOSITION - e.g. male-dominated workplaces where late sitting is normal
+   (page's example; generalisation).
+3. NATURE OF THE BUSINESS - stock broking, banking, financial services depend on market
+   factors; market crashes -> layoffs, unrest, tension, demotivation, career uncertainty.
+4. GOALS AND OBJECTIVES - and the strategies/procedures to achieve them. E.g. government
+   bodies follow set guidelines without feedback; advertising/event firms expect
+   attentive, aggressive, hyperactive staff.
+5. CLIENTS AND EXTERNAL PARTIES - e.g. firms serving UK/US clients work in shifts to match
+   their timings.
+6. MANAGEMENT AND ITS STYLE - participative management (employees decide, join strategy
+   making) -> attachment and long-term association; disrespectful management -> employees
+   work only for money and leave soon.
+
+GFG "factors that shape culture":
+1. LEADERSHIP - leaders guide, set goals, define roles, and shape culture by example.
+2. VALUES & BELIEFS - define what is important/acceptable; aligned with mission and vision.
+3. COMMUNICATION - open information sharing builds transparency and collaboration.
+4. EMPLOYEE BEHAVIOUR - professionalism and cooperation (positive) vs absenteeism and
+   conflict (negative).
+
+iedunote (national/societal culture dimensions that shape organisational culture):
+- Centralized vs decentralized decision making
+- Safety vs risk (risk-averse vs risk-taking)
+- Individual vs group rewards
+- Informal vs formal procedures
+- Cooperation vs competition
+- High vs low organisational loyalty (identify with employer vs with profession)
+- Short-term vs long-term horizons (profit/efficiency vs market share/technology)
+- Stability vs innovation
+- Goals and objectives
+- Others: language, religion, wealth, climate, dress, education/literacy, living
+  standards, employment regulations.
+
+[B] Other standard factors: FOUNDER / top management philosophy (e.g. Tata, Infosys
+values), SELECTION process (hiring people who fit), SOCIALIZATION of newcomers, size and
+age of organisation, technology, ORGANIZATIONAL STRUCTURE, reward systems, history and
+past successes, external environment (industry, national culture, laws).
+
+[B] Robbins - how culture is created and sustained:
+Founder philosophy -> Selection criteria -> Top management + Socialization -> Culture.
+Socialization stages: Pre-arrival -> Encounter -> Metamorphosis.
+
+Challenges to building a good culture (GFG): leadership misalignment, diversity &
+inclusion (unconscious bias), work-life balance (burnout), communication breakdowns,
+resistance to change.
+Ways to improve culture (GFG): define core values, foster open communication, promote
+collaboration, training & development, work-life balance.
+Qualities of a great culture (GFG): clear mission & values, transparency, collaboration &
+teamwork, employee development, recognition & appreciation.
+
+=====================================================================
+B5. [B] HOW CULTURE AND STRUCTURE INFLUENCE ORGANIZATIONAL EFFECTIVENESS
+=====================================================================
+(Compiler's synthesis; points supported by sections A and B above.)
+Organizational effectiveness = degree to which the organisation achieves its goals
+efficiently while satisfying employees, customers and stakeholders and adapting to its
+environment.
+
+Structure -> effectiveness:
+- Clear structure gives role clarity, coordination, accountability (line, mechanistic).
+- Appropriate centralization/decentralization speeds decisions (Caterpillar case).
+- Fit with environment: mechanistic/functional = efficiency in stable settings;
+  organic/divisional/matrix = agility, innovation in turbulent settings.
+- Wrong structure -> silos, delays, role conflict, low morale (e.g. too much
+  formalization lowers motivation; Home Depot over-centralization hurt service culture).
+
+Culture -> effectiveness:
+- Strong, positive culture -> engagement, commitment, productivity, lower turnover.
+- Acts as social control / substitute for formal rules; guides decisions.
+- Innovation/adaptability culture -> survival in change; customer-centric culture ->
+  satisfaction and loyalty.
+- Liabilities: strong culture can become a BARRIER to change, to diversity, and to
+  mergers & acquisitions (culture clash).
+
+Structure + culture interact:
+- Structure shapes culture (hierarchical structure -> hierarchical/bureaucratic culture;
+  flat/team structure -> clan/adhocracy culture). Culture determines whether a structure
+  actually works (a matrix fails in a culture of turf protection).
+- Effectiveness is highest when STRATEGY, STRUCTURE and CULTURE are ALIGNED
+  (e.g. McDonald's: mechanistic structure + efficiency culture; 3M: organic structure +
+  innovation culture).
+
+
+#####################################################################
+PART C : ORGANIZATIONAL CHANGE
+#####################################################################
+
+=====================================================================
+C1. CONCEPT / MEANING AND NATURE OF ORGANIZATIONAL CHANGE
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/organizational-change-nature-causes-and-change-process/
+Source: https://www.geeksforgeeks.org/business-studies/types-of-change-and-john-kotters-eight-step-model/
+
+- Organisational change = making significant modifications to the organisation's
+  STRUCTURE, CULTURE, PROCESSES, SYSTEMS, STRATEGIES and PERSONNEL to enhance performance,
+  effectiveness and adaptability, so it stays competitive in a dynamic environment.
+  Triggered by internal or external factors. Needs planning, leadership and stakeholder
+  engagement.
+- Also defined as a dynamic process of deliberate transformation of structures, processes,
+  culture or strategies to adapt to shifting circumstances, stay competitive and grow.
+- [B] Change = alteration of the existing work environment (status quo); "making things
+  different". Planned change = intentional, goal-oriented activity (Robbins).
+
+NATURE / CHARACTERISTICS (GFG)
+1. CONTINUOUS - ongoing journey, not a one-time event; environment keeps evolving.
+2. COMPLEX - interplay of structure, culture, processes, technology, people; many
+   stakeholders.
+3. MULTIDIMENSIONAL - affects structure, culture, strategy, systems, roles at once; needs a
+   holistic approach.
+4. DISRUPTIVE - challenges routines and mindsets; creates uncertainty, discomfort,
+   resistance.
+5. CONTEXTUAL - shaped by each organisation's industry, market, regulations, capabilities;
+   what works in one firm may not in another.
+6. STRATEGIC - aligned with vision, goals and long-term objectives.
+
+=====================================================================
+C2. TYPES OF ORGANIZATIONAL CHANGE
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/organizational-change-nature-causes-and-change-process/
+Source: https://www.geeksforgeeks.org/business-studies/types-of-change-and-john-kotters-eight-step-model/
+
+(a) GFG "Organisational Change" page:
+1. REMEDIAL change - corrects existing problems (low productivity, poor performance,
+   complaints, inefficiency).
+2. UNPLANNED change - sudden, without preparation, due to emergencies (economic crisis,
+   tech failure, natural disaster, sudden regulation or competition); needs quick response.
+3. PERSONNEL change - workforce changes: recruitment, promotion, transfer, retirement,
+   resignation, layoffs.
+4. ORGANIZATION-WIDE change - affects the whole organisation (restructuring, new policies,
+   new technology across all departments).
+5. TRANSFORMATIONAL change - major, long-term change that completely changes structure,
+   culture, strategy or operations (e.g. for globalization, major technology shifts);
+   needs strong leadership and employee support.
+
+(b) GFG "Types of Change" page - by what is changed:
+1. STRATEGIC change - shift in mission, goals or fundamental approach.
+   Examples: digital transformation (IBM, Microsoft -> cloud and AI); market repositioning
+   (Apple: PCs -> consumer electronics/iPhone); M&A (Disney acquiring Marvel, Lucasfilm).
+2. STRUCTURAL change - altering hierarchy, roles, reporting relationships, systems.
+   Examples: flattening hierarchy for faster decisions; integrating departments after a
+   merger; process re-engineering. Can hurt morale / trigger resistance.
+3. PROCESS-ORIENTED change (process improvement / re-engineering) - redesigning workflows.
+   Examples: LEAN manufacturing (minimise waste/inventory), BUSINESS PROCESS
+   RE-ENGINEERING (BPR - radical redesign for quality, speed, cost), SIX SIGMA (data-driven
+   defect reduction).
+4. CULTURAL change - deliberate shift in shared values, norms, behaviours.
+   Examples: diversity & inclusion initiatives; agile/innovation culture; customer-centric
+   culture.
+
+(c) [B] Other standard classifications (textbook):
+- PLANNED (proactive, deliberate) vs UNPLANNED / REACTIVE (forced by events).
+- INCREMENTAL (first-order, small continuous improvements) vs RADICAL / TRANSFORMATIONAL
+  (second-order, fundamental).
+- Change by TARGET (Robbins / Leavitt): structure, technology, physical setting, people.
+- Anticipatory vs reactive; tuning, adaptation, reorientation, re-creation (Nadler &
+  Tushman).
+
+=====================================================================
+C3. FACTORS (FORCES) AFFECTING / CAUSING CHANGE
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/organizational-change-nature-causes-and-change-process/
+
+GFG causes of organisational change:
+1. EXTERNAL INFLUENCES - market trends, technology, government regulation, economic
+   conditions, shifting customer preferences.
+2. COMPETITIVE PRESSURES - new rivals / intense competition force better products,
+   efficiency, process redesign, new marketing.
+3. ORGANISATIONAL GROWTH OR DECLINE - growth needs more resources, new roles,
+   decentralised systems; decline needs restructuring, cost cutting, workforce realignment.
+4. TECHNOLOGICAL ADVANCEMENTS - new tools, digital systems, automation; resisting
+   technology -> inefficiency.
+5. MERGERS & ACQUISITIONS - integrating structures, cultures and workflows; removing
+   duplication.
+6. INTERNAL INEFFICIENCIES / PERFORMANCE GAPS - delays, high costs, low productivity,
+   outdated methods, customer dissatisfaction.
+7. LEADERSHIP & STRATEGIC SHIFTS - new leader or priorities bring new goals, policies,
+   culture and decision approaches.
+
+[B] Exam format - group into EXTERNAL vs INTERNAL forces:
+- External: technology, economic conditions (inflation, recession), competition
+  (global), government policies & laws, social/demographic trends (workforce diversity,
+  education, values), customer expectations, globalization, political factors.
+- Internal: change in top management/leadership, new strategy or goals, structure
+  redesign, employee expectations and needs, low morale / high absenteeism / turnover,
+  poor performance, new equipment/technology, growth or decline, M&A.
+- [B] Robbins' six forces for change: nature of the workforce, technology, economic
+  shocks, competition, social trends, world politics.
+
+=====================================================================
+C4. RESISTANCE TO CHANGE - MEANING AND CAUSES
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/causes-of-resistance-to-change/
+
+- Resistance to change = opposition or reluctance shown by individuals or groups when an
+  organisation introduces new policies, processes, technologies or structures; people
+  feel uncertain, uncomfortable or threatened.
+- Individual responses to change: ACCEPTANCE, INDIFFERENCE or RESISTANCE - depending on how
+  the change is perceived. Resistance can come from INDIVIDUALS and from the ORGANISATION.
+- [B] Forms of resistance (Robbins): OVERT & IMMEDIATE (complaints, strikes, slowdowns)
+  vs IMPLICIT & DEFERRED (loss of loyalty, more errors, absenteeism, "sickness").
+
+CAUSES (GFG list; [B] grouping into individual vs organisational):
+
+Individual causes:
+1. FEAR OF ECONOMIC LOSS - job security, fewer hours, demotion, more work for less
+   incentive pay; resistance proportional to perceived loss.
+2. OBSOLESCENCE OF SKILLS - fear that existing expertise becomes outdated, esp. for those
+   with limited marketable skills.
+3. ATTACHMENT TO THE STATUS QUO / HABIT - comfort in familiar routines and customs.
+4. FEAR OF THE UNKNOWN - uncertainty and risk cause anxiety (e.g. relocation to a remote
+   branch).
+5. EGO DEFENSIVENESS - change challenges one's authority or implies admitting
+   shortcomings.
+[B] Also: selective information processing / perception (hearing only what one wants),
+   security needs.
+
+Group / social causes:
+6. SOCIAL DISPLACEMENT - groups lose status, influence or access to resources; break-up
+   of work groups and friendships.
+7. PEER PRESSURE - pressure to conform to group's view against the change.
+
+Organisational causes:
+8. ORGANISATIONAL STRUCTURE - existing division of labour, hierarchy, communication
+   channels and power distribution resist change ([B] = "structural inertia" in Robbins).
+9. RESOURCE CONSTRAINTS - shortage of money, people, technology, assets.
+10. SUNK COSTS - past investments that cannot be recovered; "sunk cost fallacy" makes
+    firms cling to old ways.
+11. THREAT TO POWER AND INFLUENCE - those in power resist losing authority/status.
+[B] Robbins' organisational sources also include: limited focus of change, group inertia,
+    threat to expertise, threat to established resource allocations.
+
+=====================================================================
+C5. OVERCOMING RESISTANCE TO CHANGE (KOTTER & SCHLESINGER, 1979)
+=====================================================================
+Source: https://www.tutor2u.net/business/reference/change-management-how-to-overcome-resistance-to-change
+Also (techniques in unfreezing): https://www.geeksforgeeks.org/business-studies/organizational-change-nature-causes-and-change-process/
+
+Six approaches:
+1. EDUCATION & COMMUNICATION
+   - Communicate honestly WHY change is needed; helps people see the logic.
+   - Corrects misconceptions and misinformation.
+   - Slow - needs consistent effort over a long period.
+   - [B] Best when resistance is due to lack of / inaccurate information.
+2. PARTICIPATION & INVOLVEMENT
+   - Involve potential resisters in designing/implementing change.
+   - Leads to COMMITMENT, not just compliance.
+   - Issue: how much involvement to allow without delays.
+3. FACILITATION & SUPPORT
+   - For "adjustment problems": training, counselling, mentoring, listening to concerns.
+   - Most important when FEAR and ANXIETY drive resistance.
+   - [B] Can be time-consuming and expensive, and may still fail.
+4. NEGOTIATION & BARGAINING (Agreement)
+   - Give resisters an incentive to change, or to leave (better rewards, enhanced
+     severance).
+   - Common in restructuring (e.g. delayering).
+   - [B] Used when a powerful group clearly loses out; can be costly and invite others to
+     bargain.
+5. CO-OPTATION & MANIPULATION
+   - Co-option: give key (likely resistant) individuals a role in the change process.
+   - Manipulation: selective use of information to steer behaviour.
+   - Possibly unethical; may be the only option if others fail. [B] Backfires if people
+     feel tricked.
+6. EXPLICIT & IMPLICIT COERCION
+   - LAST RESORT. Explicit: tell people the exact consequences of resisting (e.g. job loss,
+     transfer). Implicit: suggest negative consequences for the business without direct
+     threats.
+   - Damages trust and morale. [B] Used when speed is essential.
+
+[B] Summary table:
++--------------------------+-------------------------------+------------------------------+
+| Approach                 | Commonly used when            | Drawback                     |
++--------------------------+-------------------------------+------------------------------+
+| Education & comm.        | Lack of / wrong information   | Time-consuming               |
+| Participation & involv.  | Initiators lack full info;    | Slow; may produce poor       |
+|                          | others have power to resist   | design                       |
+| Facilitation & support   | Fear and anxiety              | Costly, no guarantee         |
+| Negotiation & agreement  | A group clearly loses         | Expensive; others may demand |
+| Manipulation & co-option | Other tactics fail / too      | Mistrust if discovered       |
+|                          | costly                        |                              |
+| Coercion                 | Speed essential, initiators   | Resentment, low morale       |
+|                          | have power                    |                              |
++--------------------------+-------------------------------+------------------------------+
+
+GFG techniques listed under "unfreezing" (same idea): education, communication,
+participation in decision-making, negotiation through exchange of rewards, persuasion,
+encouragement and support.
+[B] Robbins adds: building support & commitment, developing positive relationships
+(trust in the change agent), implementing changes fairly, selecting people who accept
+change.
+
+=====================================================================
+C6. LEWIN'S THREE-STEP MODEL OF PLANNED CHANGE (BONUS)
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/organizational-change-nature-causes-and-change-process/
+
+[B] Basis - FORCE FIELD ANALYSIS: behaviour is in equilibrium between DRIVING forces
+(push for change) and RESTRAINING forces (resist change). To change: increase driving
+forces, decrease restraining forces, or both.
+
+STEP 1 - UNFREEZING
+- Break away from established practices; discard outdated beliefs/processes/behaviours;
+  help members see the status quo is no longer viable.
+- Steps: (1) RECOGNISE the driving forces (environmental changes, internal issues);
+  (2) INCREASE the driving forces (communicate the need, explain reasons);
+  (3) MANAGE the RESISTING forces (address fears, highlight benefits, clear misconceptions).
+- Techniques: education, communication, participation in decision making, negotiation /
+  exchange of rewards, persuasion, encouragement & support.
+
+STEP 2 - CHANGING (MOVING)
+- New behaviours introduced systematically; new learning occurs.
+- Mechanisms: COMPLIANCE (change enforced via rewards/punishment - not enough on its
+  own); INTERNALISATION (people experience situations that need new behaviour and adopt
+  it); IDENTIFICATION (people copy suitable role models).
+- Period of experimentation and ambiguity; needs guidance.
+- Approaches: transparent communication, supportive training & resources, continuous
+  feedback, fostering adaptability, leadership guidance (leaders as role models).
+
+STEP 3 - REFREEZING
+- New behaviours become a permanent part of the culture; manager (change agent)
+  integrates them with existing patterns; otherwise people revert to old ways.
+- Aim: DYNAMIC EQUILIBRIUM, sustained by continuous REINFORCEMENT.
+- Approaches: integration & alignment with goals/values, ongoing support (training,
+  coaching, mentoring), celebrate success, feedback & evaluation, align performance
+  management, rewards and recognition with the new behaviour.
+
+[B] Criticism: assumes stability between changes ("ice cube"); too simple for today's
+continuous change ("white-water rapids" metaphor, Robbins).
+
+=====================================================================
+C7. KOTTER'S EIGHT-STEP MODEL OF LEADING CHANGE (BONUS)
+=====================================================================
+Source: https://www.geeksforgeeks.org/business-studies/types-of-change-and-john-kotters-eight-step-model/
+
+1. CREATE A SENSE OF URGENCY - show why change is needed and the risks of not changing.
+2. FORM A POWERFUL GUIDING COALITION - team with expertise, credibility and authority.
+3. CREATE A VISION for change - clear, inspiring picture of the future state.
+4. COMMUNICATE THE VISION - consistently and transparently; explain each person's role.
+5. EMPOWER OTHERS to act on the vision - tools, resources, training; remove barriers.
+6. GENERATE SHORT-TERM WINS - celebrate visible early wins; reward contributors.
+7. CONSOLIDATE GAINS and produce more change - use momentum; tackle resistance and
+   obstacles.
+8. ANCHOR NEW APPROACHES IN THE CULTURE - update policies, procedures, systems;
+   leadership development.
+[B] Link to Lewin: steps 1-4 = unfreezing, 5-7 = moving, 8 = refreezing.
+
+=====================================================================
+QUICK REVISION - ONE-LINERS  [B]
+=====================================================================
+- Oldest/simplest structure: LINE (scalar/military). Advisory specialists: LINE & STAFF.
+- Violates unity of command: FUNCTIONAL (Taylor) and MATRIX (dual reporting).
+- Temporary structure: PROJECT. Grid structure: MATRIX. Outsourced core: NETWORK/VIRTUAL.
+- Tall = narrow span, security needs; Flat = wide span, self-actualization, role ambiguity.
+- Mechanistic vs Organic: Burns & Stalker. McDonald's vs 3M.
+- Culture = "personality" of the organisation; Schein's 3 levels: artifacts, espoused
+  values, basic assumptions.
+- Competing Values types: Clan, Adhocracy, Market, Hierarchy.
+- Lewin: Unfreeze -> Change/Move -> Refreeze (force field: driving vs restraining).
+- Kotter (1996): 8 steps, starts with URGENCY, ends with ANCHORING in culture.
+- Kotter & Schlesinger (1979): 6 ways to overcome resistance - Education/communication,
+  Participation, Facilitation/support, Negotiation, Manipulation/co-optation, Coercion.

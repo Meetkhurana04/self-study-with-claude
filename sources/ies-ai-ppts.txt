@@ -1,0 +1,1325 @@
+SOURCE: AI PPTs.pdf | https://drive.google.com/file/d/1AWkD05M9CY6CKiddD1cKkU8JSlW2HEaM/view?usp=drivesdk
+
+Unit
+
+Introduction to AI,
+
+Artificial Intelligence (AI)
+
+Search and Control Strategies
+
+Computer Science and Engineering
+
+srinivascsedept@gmail.com 9347556447
+
+www.srinivas-materials.blogspot.com Darshan Institute of Engineering & Technology, Rajkot
+
+\-
+
+1
+
+✓ Looping Outline
+
+▪ Introduction to Artificial Intelligence (AI)
+
+ Intelligent Systems  Foundations of AI  Sub Areas of AI  Applications of AI  Problem solving-State Space
+
+▪ Search and Control Strategies
+
+ Introduction  General Problem Solving  Characteristics of Problem  Exhaustive Searches  Heuristic Search Techniques  Constrain Satisfaction  Game playing  Bounded Lock-ahead strategy and use of Evolution Functions  Alpha – Beta Pruning
+
+Dedicated Faculty. Committed Education
+
+Darshan
+
+Institute of Engineering & Technology
+
+What is Artificial Intelligence (AI)?
+
+AI is the science and engineering of making intelligent machines, especially intelligent computer programs
+
+(1956). John McCarthy
+
+(the father of Artificial Intelligence)  Definition:
+
+ AI is a branch of computer science dealing with the simulation of intelligent behavior in computers.  AI is the study of how to make computers do things which, at the moment, people do better.  AI is, the study and design of intelligent agents where an intelligent agent is a system that perceives its environment and takes actions.  Modeling human cognition or mental faculties using computers.  AI is a broad area consisting of different fields, from machine vision, expert systems to the creation of machines that can "think".  In order to classify machines as "thinking", it is necessary to define intelligence.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+4
+
+AI Techniques
+
+ There are three important AI techniques: 1. Search –
+
+ Provides a way of solving problems for which no direct approach is available.  It also provides a framework into which any direct techniques that are available can be embedded. 2. Use of knowledge –
+
+ Provides a way of solving complex problems by exploiting the structure of the objects that are involved. 3. Abstraction –
+
+ Provides a way of separating important features and variations from many unimportant ones that would otherwise overwhelm any process.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+5
+
+Task Domains of AI
+
+Mundane tasks Formal tasks Expert tasks Perception - Computer Vision - Speech, Voice
+
+Games - Go - Chess (Deep Blue) - Ckeckers
+
+Engineering - Design - Fault Finding - Manufacturing - Monitoring
+
+Natural Language Processing - Understanding - Language Generation - Language Translation
+
+Mathematics - Geometry - Logic - Integration and Differentiation
+
+Scientific Analysis
+
+Common Sense Reasoning Theorem Proving Financial Analysis Planning Medical Diagnosis Robot Control
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+6
+
+History of AI
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+7
+
+Intelligence
+
+ Definition  Intelligence is a property of mind that encompasses many related mental abilities, such as the capabilities to
+
+ reason  plan  solve problems  think abstractly  comprehend ideas and language and  learn
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+8
+
+Characteristics of AI Systems
+
+ Learn new concepts and tasks  Reason and draw useful conclusions about the world around us
+
+ remember complicated interrelated facts and draw conclusions from them (inference)  Understand a natural language or perceive and comprehend a visual scene
+
+ look through cameras and see what's there (vision), to move themselves and objects around in the real world (robotics)  Plan sequences of actions to complete a goal  Offer advice based on rules and situations  May not necessarily imitate human senses and thought processes
+
+ but indeed, in performing some tasks differently, they may actually exceed human abilities  Capable of performing intelligent tasks effectively and efficiently  Perform tasks that require high levels of intelligence
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+9
+
+Categories of AI System
+
+ Systems that think like humans
+
+ Most of the time it is a black box where we are not clear about our thought process.  One has to know functioning of brain and its mechanism for processing information.  It is an area of cognitive science.  The stimuli are converted into mental representation.  Cognitive processes manipulate representation to build new representations that are used to generate actions.  Neural network is a computing model for processing information similar to brain.  Systems that act like humans
+
+ The overall behavior of the system should be human like.  It could be achieved by observation  Systems that think rationally
+
+ Such systems rely on logic rather than human to measure correctness.  For thinking rationally or logically, logic formulas and theories are used for synthesizing outcomes.  For example,
+
+▪ given John is a human and all humans are mortal then one can conclude logically that John is mortal  Not all intelligent behavior are mediated by logical deliberation.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+10
+
+Categories of AI System
+
+ Systems that act rationally
+
+ Rational behavior means doing right thing.  Even if method is illogical, the observed behavior must be rational.
+
+▪ Acting Humanly: The Turing Test proposed by Alan Turing (1950)
+
+▪ A Turing Test is a method of inquiry for determining whether or not a computer is capable of thinking like a human being.
+
+▪ The interrogator job is to try and figure out which one is human and which one is computer by asking questions to both of them.
+
+▪ The computer would try to remain indistinguishable from human as much as possible
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+11
+
+Foundations of AI
+
+ Foundation of AI is based on
+
+ Mathematics
+
+▪ More formal logical methods
+
+• Boolean logic
+
+• Fuzzy logic
+
+▪ Uncertainty
+
+• The basis for most modern approaches to handle uncertainty in AI applications can be handled by
+
+✓ Probability theory ✓ Modal and Temporal logics  Neuroscience
+
+▪ How do the brain works?
+
+• Early studies (1824) relied on injured and abnormal people to understand what parts of brain work
+
+• More recent studies use accurate sensors to correlate brain activity to human thought
+
+• By monitoring individual neurons, monkeys can now control a computer mouse using thought alone
+
+• Moore’s law states that computers will have as many gates as humans have neurons in 2020
+
+▪ How close are we to have a mechanical brain?
+
+• Parallel computation, remapping, interconnections,….
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+12
+
+Foundations of AI
+
+ Foundation of AI is based on
+
+ Control Theory
+
+▪ Machines can modify their behavior in response to the environment (sense/action loop)
+
+• Water-flow regulator, steam engine governor, thermostat
+
+▪ The theory of stable feedback systems (1894)
+
+• Build systems that transition from initial state to goal state with minimum energy
+
+• In 1950, control theory could only describe linear systems and AI largely rose as a response to this shortcoming  Linguistics
+
+▪ Speech demonstrates so much of human intelligence
+
+▪ Analysis of human language reveals thought taking place in ways not understood in other settings
+
+• Children can create sentences they have never heard before
+
+• Language and thought are believed to be tightly intertwined  Two Views of AI Goals
+
+ AI is about duplicating what the (human) brain DOES
+
+▪ Cognitive Science  AI is about duplicating what the (human) brain SHOULD do
+
+▪ Rationality (doing things logically)
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+13
+
+AI Techniques
+
+ AI Techniques
+
+ Rule-based  Fuzzy Logic  Neural Networks  Genetic Algorithms  Components of AI Program
+
+ navigational capability  AI techniques must be independent of the problem domain as far as possible.
+
+▪ Navigational capability contains various control strategies  AI program should have
+
+▪ Control Strategy  knowledge base
+
+▪ determines the rule to be applied
+
+▪ AI programs should be learning in nature and update its ▪ some heuristics (thump rule) may be applied knowledge accordingly.
+
+ Inferencing
+
+▪ Knowledge base consists of facts and rules.
+
+▪ Inferencing requires
+
+▪ Characteristics of Knowledge:
+
+▪ search through knowledge base and
+
+▪ It is voluminous in nature and requires proper structuring
+
+▪ It may be incomplete and imprecise
+
+▪ derive new knowledge
+
+▪ It may keep on changing (dynamic)
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+14
+
+Sub-areas of AI
+
+ Sub areas of AI are:
+
+ Knowledge representation  Theorem proving  Game playing  Vommon sense reasoning dealing with uncertainty and decision making  Learning models, inference techniques, pattern recognition, search and matching etc.  Logic (fuzzy, temporal, modal) in AI  Planning and scheduling  Natural language understanding  Computer vision  Understanding spoken utterances  Intelligent tutoring systems  Robotics  Machine translation systems  Expert problem solving  Neural Networks, AI tools etc
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+15
+
+Types of Agents
+
+ Agents can be grouped into four classes based on their degree of perceived intelligence and capability :
+
+ Simple Reflex Agents  Model-Based Reflex Agents  Goal-Based Agents  Utility-Based Agents  Simple reflex agents:
+
+ Simple reflex agents ignore the rest of the percept history and act only on the basis of the current percept.  The agent function is based on the condition-action rule.  If the condition is true, then the action is taken, else not. This agent function only succeeds when the environment is fully observable.  Model-based reflex agents:
+
+ The Model-based agent can work in a partially observable environment, and track the situation.  A model-based agent has two important factors:  Model: It is knowledge about "how things happen in the world," so it is called a Model-based agent.  Internal State: It is a representation of the current state based on percept history.  Goal-based agents:
+
+ A goal-based agent has an agenda.  It operates based on a goal in front of it and makes decisions based on how best to reach that goal.  A goal-based agent operates as a search and planning function, meaning it targets the goal ahead and finds the right action in order to reach it.  D.Srinivas, Dr. ➢ Gopi Expansion Sanghani Asst.Professor, of model-based CSE agent. \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+16
+
+Types of Agents
+
+ Utility-based agents:
+
+ A utility-based agent is an agent that acts based not only on what the goal is, but the best way to reach that goal.  The Utility-based agent is useful when there are multiple possible alternatives, and an agent has to choose in order to perform the best
+
+action.  The term utility can be used to describe how "happy" the agent is.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+17
+
+Model-Based Reflex agents
+
+Simple Reflex agents
+
+Goal-Based Reflex agents Utility-Based Reflex agents
+
+Types of AI
+
+ Artificial Intelligence can be divided in various types, there are mainly two types of main categorization which are based on capabilities and based on functionally of AI. Following is flow diagram which explain the types of AI.
+
+
+
+AI
+
+Artificial Intelligence
+
+Based on Capabilities Based on Functionalities
+
+Weak AI or Narrow AI
+
+General AI
+
+Super AI
+
+Reactive Machines
+
+Limited Memory
+
+Theory of Mind
+
+type
+
+Capabilities
+
+Self-Awareness
+
+ 1. Weak AI or Narrow AI:
+
+▪ Narrow AI is a type of AI which is able to perform a dedicated task with intelligence.The most common and currently available AI is Narrow AI in the world of Artificial Intelligence.
+
+▪ Narrow AI cannot perform beyond its field or limitations, as it is only trained for one specific task. Hence it is also termed as weak AI. Narrow AI can fail in unpredictable ways if it goes beyond its limits.
+
+▪ Apple Siriis a good example of Narrow AI, but it operates with a limited pre-defined range of functions.
+
+▪ IBM's Watson supercomputer also comes under Narrow AI, as it uses an Expert system approach combined with Machine learning and natural language processing.
+
+▪ Some Examples of Narrow AI are playing chess, purchasing suggestions on e-commerce site, self-driving cars, speech recognition, and image recognition.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+18
+
+\-
+
+1
+
+:
+
+Based
+
+on
+
+Types of AI
+
+ 2. General AI:
+
+▪ General AI is a type of intelligence which could perform any intellectual task with efficiency like a human.
+
+▪ The idea behind the general AI to make such a system which could be smarter and think like a human by its own.
+
+▪ Currently, there is no such system exist which could come under general AI and can perform any task as perfect as a human.
+
+▪ The worldwide researchers are now focused on developing machines with General AI.
+
+▪ As systems with general AI are still under research, and it will take lots of efforts and time to develop such systems.  3. Super AI:
+
+▪ Super AI is a level of Intelligence of Systems at which machines could surpass human intelligence, and can perform any task better than human with cognitive properties. It is an outcome of general AI.
+
+▪ Some key characteristics of strong AI include capability include the ability to think, to reason, solve the puzzle, make judgments, plan, learn, and communicate by its own.
+
+▪ Super AI is still a hypothetical concept of Artificial Intelligence. Development of such systems in real is still world changing task.  Type-2: Based on functionality
+
+ 1. Reactive Machines
+
+▪ Purely reactive machines are the most basic types of Artificial Intelligence.
+
+▪ Such AI systems do not store memories or past experiences for future actions.
+
+▪ These machines only focus on current scenarios and react on it as per possible best action.
+
+▪ Example of reactive machines: IBM's Deep Blue system , Google's AlphaGo etc..,
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+19
+
+Types of AI
+
+ 2. Limited Memory
+
+▪ Limited memory machines can store past experiences or some data for a short period of time.
+
+▪ These machines can use stored data for a limited time period only.
+
+▪ Self-driving cars are one of the best examples of Limited Memory systems. These cars can store recent speed of nearby cars, the distance of other cars, speed limit, and other information to navigate the road.  3. Theory of Mind
+
+▪ Theory of Mind AI should understand the human emotions, people, beliefs, and be able to interact socially like humans.
+
+▪ This type of AI machines are still not developed, but researchers are making lots of efforts and improvement for developing such AI machines.  4. Self-Awareness
+
+▪ Self-awareness AI is the future of Artificial Intelligence. These machines will be super intelligent, and will have their own consciousness, sentiments, and self-awareness.
+
+▪ These machines will be smarter than human mind.
+
+▪ Self-Awareness AI does not exist in reality still and it is a hypothetical concept.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+20
+
+Applications of AI
+
+ Applications of AI:
+
+ Business : Financial strategies, give advice  Engineering: check design, offer suggestions to create new product  Manufacturing: Assembly, inspection & maintenance  Mining: used when conditions are dangerous  Hospital : monitoring, diagnosing & prescribing  Education : In teaching  household : Advice on cooking, shopping etc.  farming : prune trees & selectively harvest mixed crops.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+21
+
+Problem Definition
+
+ A problem is defined by its elements and their relations. To provide a formal description of a problem, we need to do following:
+
+ a. Define a state space that contains all the possible configurations of the relevant objects, including some impossible ones.  b. Specify one or more states, that describe possible situations, from which the problem-solving process may start. These states are
+
+called initial states.  c. Specify one or more states that would be acceptable solution to the problem. These states are called goal states.  d. Specify a set of rules that describe the actions (operators) available. The problem can then be solved by using the rules, in combination with an appropriate control strategy, to move through the problem space until a path from an initial state to a goal state is found.  Problem Space
+
+ A tree is a graph in which any two vertices are connected by exactly one path.  Alternatively, any connected graph with no cycles is a tree.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+22
+
+Problem Characteristics
+
+ Problem Characteristics
+
+ search is a very general method applicable to a large class of problem.  In order to choose the most appropriate method (or combination of methods) for a particular problem it is necessary to analyze the problem along several key dimensions.  Is the problem decomposable into a set of independent smaller sub problems?  Decomposable problems can be solved by the divide-and-conquer technique.  Use of decomposing problems:  Each sub-problem is simpler to solve.  Each sub-problem can be handed over to a different processor. Thus can be solved in parallel processing environment.  There are non decomposable problems.  For example, Block world problem is non decomposable.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+23
+
+Problem Solving
+
+ Problem solving is a process of generating solutions from observed data.
+
+ a ‘problem’ is characterized by a set of goals,  a set of objects, and  a set of operations.  These could be ill-defined and may evolve during problem solving.  A ‘problem space’ is an abstract space.
+
+ A problem space encompasses all valid states that can be generated by the application of any combination of operators on any combination of objects.  The problem space may contain one or more solutions. A solution is a combination of operations and objects that achieve the goals.  A ‘search’ refers to the search for a solution in a problem space.
+
+ Search proceeds with different types of ‘search control strategies’.  The depth-first search and breadth-first search are the two common search strategies.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+24
+
+Problem Solving
+
+ AI programs have a clean separation of
+
+ computational components of data,  operations & control.  Search forms the core of many intelligent processes.  It is useful to structure AI programs in a way that facilitates describing the search process.  Production System – PS
+
+ PS is a formation for structuring AI programs which facilitates describing search process.  It consists of  Initial or start state of the problem  Final or goal state of the problem  It consists of one or more databases containing information appropriate for the particular task.  The information in databases may be structured  using knowledge representation schemes.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+25
+
+Problem Solving
+
+ Production Rules
+
+ PS contains set of production rules,  each consisting of a left side that determines the applicability of the rule and  a right side that describes the action to be performed if the rule is applied.  These rules operate on the databases.  Application of rules change the database.  A control strategy that specifies the order in which the rules will be applied when several rules match at once.  One of the examples of Production Systems is an Expert System.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+26
+
+General Problem solving
+
+ Problem solving has been the key area of concern for Artificial Intelligence.  Problem solving is a process of generating solutions from observed or given data.  It is however not always possible to use direct methods (i.e. go directly from data to solution).  Instead, problem solving often needs to use indirect or model based methods.
+
+ General Problem Solver (GPS) was a computer program created in 1957 by Simon and Newell to build a universal problem solver machine.  GPS was based on Simon and Newell’s theoretical work on logic machines.  GPS in principle can solve any formalized symbolic problem, such as theorems proof and geometric problems and chess playing.  GPS solved many simple problems, such as the Towers of Hanoi, that could be sufficiently formalized, but GPS could not solve any real-world problems.  To build a system to solve a particular problem, we need to:
+
+ Define the problem precisely – find input situations as well as final situations for an acceptable solution to the problem  Analyze the problem – find few important features that may have impact on the of various possible techniques for solving the problem  Isolate and represent task knowledge necessary to solve the problem  Choose the best problem-solving technique(s) and apply to the particular problem
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+27
+
+Structures of State Space
+
+ The Structuresof state space are trees and graphs.
+
+ Tree is a hierarchical structure in a graphical form; and
+
+ Graph is a non-hierarchical structure.
+
+ Tree has only one path to a given node; i.e., a tree has one and only one path from any point to any other point.◊  Graph consists of a set of nodes(vertices)and a set of edges (arcs).  Arcs establish relationships (connections) between the nodes; i.e., a graph has several paths to a given node.  operators are directed arcs between nodes.  Search process explores the state space. In the worst case, the search explores all possible paths between the initial state and the goal state.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+28
+
+Problem solving-State Space
+
+ The steps that are required to build a system to solve a particular problem are:
+
+1\. Problem Definition that must include precise specifications of what the initial situation will be, as well as what final situations constitute acceptable solutions to the problem. 2. Problem Analysis, this can have immense impact on the appropriateness of various possible techniques for solving the problem. 3. Isolate and Represent the task knowledge required to solve the problem. 4. Selection of the best technique(s) for solving the particular problem.  Problem solving is a process of generating solutions from the observed data.  A State space is the set of all states reachable from the initial state.  Definitions of terms :
+
+ A state space forms a graph (or map) in which the nodes are states and the arcs between nodes are actions.  In state space, a path is a sequence of states connected by a sequence of actions.  The solution of a problem is part of the map formed by the state space.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+29
+
+State and State Space Representation
+
+ A state is a representation of problem elements at a given moment.  A state space is the set of all possible states reachable from the initial state.  A state space forms a graph in which the nodes are states and the arcs between nodes are actions.  In a state space, a path is a sequence of states connected by a sequence of actions.  The solution of a problem is a part of the graph formed by the state space.
+
+Position Chess - Initial Position
+
+after a legal move
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+30
+
+Define the Problem as State Space Search
+
+ To provide a formal description of a problem, we need to do the following:
+
+1\. Define a state space that contains all the possible configurations of the relevant objects. 2. Specify one or more states that describe possible situations, from which the problem solving process may start. These
+
+states are called initial states. 3. Specify one or more states that would be acceptable solution to the problem. These states are called goal states.  Specify a set of rules that describe the actions (operators) available.  The problem can then be solved by using the rules, in combination with an appropriate control strategy, to move through the problem space until a path from an initial state to a goal state is found. This process is known as ‘search’.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+31
+
+State Space Representation – Water Jug
+
+ Problem Definition: You are given two jugs, a 4-gallon one and a 3-gallon one, a pump which has unlimited water which you can use to fill the jug, and the ground on which water may be poured. Neither jug has any measuring markings on it. How can you get exactly 2 gallons of water in the 4-gallon jug? 1. Initial State
+
+ We will represent a state of the problem as a tuple (x, y), where x represents the amount of water in the 4-gallon jug and y
+
+represents the amount of water in the 3-gallon jug.  Note that 0 ≤ x ≤ 4, and 0 ≤ y ≤ 3.  Here the initial state is (0, 0). The goal state is (2, n) for any value of n. 2. Production Rules
+
+Sr. Current state Next state Description
+
+1 (x, y) If x\<4 (4, y) fill the 4- gallon jug
+
+2 (x, y) If x\<3 (x,3) fill the 3-gallon jug
+
+3 (x, y) If x\>0 (x-d, y) pour some water out of the 4- gallon jug
+
+4 (x, y) If y\>0 (x, y-d) pour some water out of the 3- gallon jug
+
+5 (x, y) If x\>0 (0, y) empty the 4- gallon jug on the ground
+
+6 (x, y) If y\>0 (x, 0) empty the 3- gallon jug on the ground
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+32
+
+Define the Problem as State Space Search
+
+Sr. Current state Next state Description
+
+7 (x, y) If x + y \>= 4 & y\>0 (4,y-(4-x)) pour water from the 3- gallon jug into the 4-gallon jug until the 4-gallon jug is full
+
+8 (x, y) If x + y \>= 3 & x\>0 (x-(3-y),3)) pour water from the 4- gallon jug into the 3-gallon jug until e 3-gallon jug is full
+
+9 (x, y) If x + y \<= 4 & y\>0 (x+y,0) pour all the water from the 3-gallon jug into the 4-gallon jug
+
+10 (x, y) If x + y \<= 3 & x\>0 (0,x+y) pour all the water from the 4 - gallon jug into the 3-gallon jug
+
+11 (0,2) (2,0) pour the 2-gallon from the 3 – gallon jug into the 4-gallon jug
+
+12 (2,y) (0, x) empty the 2 gallon in the 4 gallon on the ground
+
+3\. Productions for the water jug problem
+
+Gallons in the 4- gallon Jug Gallons in the 3- gallon Rule Applied
+
+0 0
+
+0 3 2
+
+3 0 9 3 3 2
+
+4 2 7
+
+0 2 5 or 12 2 0 9 or 11
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+33
+
+Problem Solving –Tower of Hanoi
+
+ Tower of Hanoi is a mathematical puzzle where we have three rods (A, B, and C) and N disks. Initially, all the disks are stacked in decreasing value of diameter i.e., the
+
+smallest disk is placed on the top and they are on rod A. The objective of the puzzle is to move the entire stack to  Tower of Hanoi using Recursion:
+
+ The idea is to use the helper node to reach the destination using recursion. Below is the pattern for this problem:
+
+ Shift ‘N-1’ disks from ‘A’ to ‘B’, using C. another rod (here considered C), obeying the following
+
+ Shift last disk from ‘A’ to ‘C’. simple rules:
+
+ Shift ‘N-1’ disks from ‘B’ to ‘C’, using A.  Only one disk can be moved at a time.  Each move consists of taking the upper disk from one of the stacks and placing it on top of another stack i.e. a disk can only be moved if it is the uppermost disk on a stack.  No disk may be placed on top of a smaller disk.  Input:3
+
+ Output: Disk 1 moved from A to C
+
+Disk 2 moved from A to B Disk 1 moved from C to B Disk 3 moved from A to C Disk 1 moved from B to A Disk 2 moved from B to C Disk 1 moved from A to C
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+34
+
+Dedicated Faculty. Committed Education
+
+Darshan
+
+Institute of Engineering & Technology
+
+Introduction
+
+ Searching  Searching is the universal technique of problem solving in AI.  Search algorithms are algorithms that help in solving search problems. A search problem consists of a search space, start state, and goal state.  Many traditional search algorithms are used in AI applications.  For complex problems, the traditional algorithms are unable to find the solution within some practical time and space limits.  Consequently, many special techniques are developed; using heuristic functions.  The algorithms that use heuristic functions are called heuristic algorithms.  Heuristic algorithms are not really intelligent; they appear to be intelligent because they achieve better performance.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+36
+
+Properties of Search Algorithms
+
+ Which search algorithm one should use will generally depend on the problem domain. There are four important factors to consider:
+
+ 1. Completeness – Is a solution guaranteed to be found if at least one solution exists?  2. Optimality – Is the solution found guaranteed to be the best (or lowest cost) solution if there exists more than one solution?  3. Time Complexity – The upper bound on the time required to find a solution, as a function of the complexity of the problem.  4. Space Complexity – The upper bound on the storage space (memory) required at any point during the search, as a function of the complexity of the problem.  State Spaces versus Search Trees:
+
+ State Space
+
+▪ Set of valid states for a problem
+
+▪ Linked by operators
+
+▪ e.g., 20 valid states (cities) in the Romanian travel problem  Search Tree
+
+▪ Root node = initial state
+
+▪ Child nodes = states that can be visited from parent
+
+▪ Note that the depth of the tree can be infinite - E.g., via repeated states
+
+▪ Partial search tree -Portion of tree that has been expanded so far
+
+▪ Fringe- Leaves of partial search tree, candidates for expansion Search trees = data structure to search state-space
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+37
+
+Search Terminologies
+
+ Which search algorithm one should use will generally depend on the problem domain. There are four important factors to consider:
+
+ 1. Completeness – Is a solution guaranteed to be found if at least one solution exists?  2. Optimality – Is the solution found guaranteed to be the best (or lowest cost) solution if there exists more than one solution?  3. Time Complexity – The upper bound on the time required to find a solution, as a function of the complexity of the problem.  4. Space Complexity – The upper bound on the storage space (memory) required at any point during the search, as a function of the complexity of the problem.  State Spaces versus Search Trees:
+
+ State Space
+
+▪ Set of valid states for a problem
+
+▪ Linked by operators
+
+▪ e.g., 20 valid states (cities) in the Romanian travel problem  Search Tree
+
+▪ Root node = initial state
+
+▪ Child nodes = states that can be visited from parent
+
+▪ Note that the depth of the tree can be infinite - E.g., via repeated states
+
+▪ Partial search tree -Portion of tree that has been expanded so far
+
+▪ Fringe- Leaves of partial search tree, candidates for expansion Search trees = data structure to search state-space
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+38
+
+Control Strategies
+
+ The word ‘search’ refers to the search for a solution in a problem space.
+
+ Search proceeds with different types of ‘search control strategies’.  A strategy is defined by picking the order in which the nodes expand.  The Search strategies are evaluated along the following dimensions: Completeness, Time  complexity, Space complexity, Optimality (the search- related terms are first explained, and then
+
+ the search algorithms and control strategies are illustrated next).  Search-related terms
+
+ Algorithm’s performance and complexity
+
+▪ Ideally we want a common measure so that we can compare approaches in order to select the most appropriate algorithm for a given situation.
+
+▪ Performance of an algorithm depends on internal and external factors.  Internal factors/ External factors
+
+▪ Time required to run
+
+▪ Size of input to the algorithm
+
+▪ Space (memory) required to run
+
+▪ Speed of the computer
+
+▪ Quality of the compiler
+
+▪ Complexity is a measure of the performance of an algorithm. Complexity measures the internal factors, usually in time than space.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+39
+
+Control Strategies
+
+ Computational complexity
+
+ It is the measure of resources in terms of Time and Space.  If A is an algorithm that solves a decision problem f, then run-time of A is the number of steps taken on the input of length n.  Time Complexity T(n) of a decision problem f is the run-time of the ‘best’ algorithm A for f.  Space Complexity S(n) of a decision problem f is the amount of memory used by the ‘best’ algorithm A for f.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+40
+
+Search Techniques
+
+ Search Techniques can be classified as: 1. Uninformed/Blind Search Control Strategy:
+
+ Do not have additional information about states beyond problem definition.  Total search space is looked for the solution.  Example: Breadth First Search (BFS), Depth First Search (DFS), Uniform-cost search (UCS).
+
+2\. Informed/Directed Search Control Strategy:
+
+ Some information about problem space is used to compute the preference among various possibilities for exploration and expansion.  Examples: Best First Search, Problem Decomposition, A\*, Mean end Analysis
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+41
+
+Uninformed Search Techniques
+
+✓
+
+A
+
+✓ B ✓
+
+C
+
+✓ D ✓ E F ✓ G
+
+H
+
+✓
+
+✓
+
+✓
+
+A
+
+✓
+
+B C
+
+✓
+
+✓
+
+D ✓
+
+E F ✓ G
+
+✓
+
+✓
+
+H
+
+Breadth First Search Depth First Search
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+42
+
+Breadth First Search (BFS)
+
+ One simple search strategy is a breadth-first search. In this strategy, the root node is expanded first, then all the nodes generated by the root node are expanded next, and then their successors, and so on.  In general, all the nodes at depth d in the search tree are expanded before the nodes at depth d + 1.  Breadth first search is:
+
+ One of the simplest search strategies  Complete. If there is a solution, BFS is guaranteed to find it.  If there are multiple solutions, then a minimal solution will be found  The algorithm is optimal (i.e., admissible) if all operators have the same cost. Otherwise, breadth first search finds a solution with the shortest path length.  Time complexity : O(bd )  Space complexity : O(bd )  Optimality :Yes  b - branching factor(maximum no of successors of any node), d – Depth of the shallowest goal node  Maximum length of any path (m) in search space
+
+ Advantages:
+
+ Disadvantages:  BFS will provide a solution if any solution exists.  If there are more than one solutions for a given problem, then BFS will provide the minimal solution which requires the least number of steps.
+
+ Requires the generation and storage of a tree whose size is exponential the depth of the shallowest goal node.  The breadth first search algorithm cannot be effectively used unless the search space is quite small.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+43
+
+Depth First Search (BFS)
+
+ Depth-first search is an algorithm for traversing or searching tree or graph data structures. The algorithm starts at the root node (selecting some arbitrary node as the root node in the case of a graph) and explores as far as
+
+possible along each branch before backtracking.  So the basic idea is to start from the root or any arbitrary node and mark the node and move to the adjacent unmarked node and continue this loop until there is no unmarked adjacent node. Then backtrack and check for other unmarked nodes and traverse them. Finally, print the nodes in the path.  Depth first search is:
+
+ Start by putting any one of the graph's vertices on top of a stack.  Take the top item of the stack and add it to the visited list.  Create a list of that vertex's adjacent nodes. Add the ones which aren't in the visited list to the top of the stack.  Keep repeating steps 2 and 3 until the stack is empty.  Time complexity : O(bm )  Space complexity : O(bm)  Optimality :No  Advantages:
+
+ Disadvantages:  It combines the benefits of BFS and DFS search algorithm in  The main drawback of IDDFS is that it repeats all the work
+
+terms of fast search and memory efficiency.
+
+of the previous phase.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+44
+
+Difference Between DFS & BFS
+
+Depth First Search Breath First Search
+
+1\. DFS requires less memory since only the nodes on the current path are stored.
+
+1\. BFS guarantees that the space of possible moves is systematically examined; this search requires considerably more memory resources.
+
+2\. By chance, DFS may find a solution without examining much of the search space at all. Then it finds a solution faster.
+
+2\. The search systematically proceeds testing each node that is reachable from a parent node before it expands to any child of those nodes.
+
+3\. If the selected path does not reach to the solution node, DFS gets stuck into a blind alley.
+
+3\. BFS will not get trapped exploring a blind alley.
+
+4\. Does not guarantee to find solution. Backtracking is required if wrong path is selected.
+
+4\. If there is a solution, BFS is guaranteed to find it.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+45
+
+Uniform-cost search(UCS)
+
+ Uniform-cost search is an uninformed search algorithm that uses the lowest cumulative cost to find a path from the source to the destination. Nodes are expanded, starting from the root, according to the minimum cumulative
+
+cost. The uniform-cost search is then implemented using a Priority Queue.  Depth first search is:
+
+ Insert the root node into the priority queue  Repeat while the queue is not empty:  Remove the element with the highest priority  If the removed node is the destination,print total cost and stop the algorithm  Else, enqueue all the children of the current node to the priority queue, with their cumulative cost from the root as priority  Time complexity : O(b(1 + C / ε))
+
+Where: b–branching factor, C-optimal cost ε - cost of each step  Space complexity : O(b1 + \[C\*/ε\]).  Optimality :Yes
+
+ Advantages:
+
+ Disadvantages:  It combines the benefits of BFS and DFS search algorithm in  The main drawback of IDDFS is that it repeats all the work
+
+terms of fast search and memory efficiency.
+
+of the previous phase.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+46
+
+Heuristic Search Techniques
+
+ Every search process can be viewed as a traversal of a directed graph, in which the nodes represent problem states and the arcs represent relationships between states.  The search process must find a path through this graph, starting at an initial state and ending in one or more final states.  Domain-specific knowledge must be added to improve search efficiency.  The Domain-specific knowledge about the problem includes the nature of states, cost of transforming from one state to another, and characteristics of the goals.  This information can often be expressed in the form of Heuristic Evaluation Function.  Heuristic function maps from problem state descriptions to the measures of desirability, usually represented as numbers.  The value of the heuristic function at a given node in the search process gives a good estimate of whether that node is on the desired path to a solution.  Well-designed heuristic functions can play an important role in efficiently guiding a search process toward a solution.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+47
+
+Heuristic Search Techniques
+
+ In general, heuristic search improves the quality of the path that is explored.  In such problems, the search proceeds using current information about the problem to predict which path is closer
+
+to the goal and follow it, although it does not always guarantee to find the best possible solution.  Such techniques help in finding a solution within reasonable time and space (memory).  Some prominent intelligent search algorithms are stated below:
+
+1\. Generate and Test Search 2. Greedy Search 3. A\* Search 4. Hill Climbing Search 5. Local Search 6. Constraint Search
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+48
+
+Heuristic Search Techniques
+
+ Greedy Best First Search
+
+ Greedy best-first search algorithm always selects the trail which appears best at that moment.  Within the best first search algorithm, we expand the node which is closest to the goal node and therefore the closest
+
+cost is estimated by heuristic function.  This sort of search reliably picks the way which appears best by then.  It is the blend of BFS and DFS. It uses heuristic limit and searches. The BFS grants us to take the advantages of the two estimations.  A\*Search
+
+ A\* search is also known as best-first search  A\* search is the most consistently known kind of best-first interest. It uses heuristic limit h(n), and cost to show up at the center point n from the earliest starting point state g(n).  It has solidified features of UCS and insatiable best-first request, by which it deal with the issue capably.  A\* search computation finds the briefest path through the chase space using the heuristic limit. This chase count expands less interest trees and gives a perfect result snappier.  A\* count resembles UCS beside that it uses g(n)+h(n) instead of g(n).  It is formulated with weighted graphs, which suggests it can find the simplest path involving the littlest cost in terms of distance and time.  This makes A\* algorithm in AI an informed search algorithm for best-first search.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+49
+
+Heuristic Search Techniques
+
+ Hill Climbing Algorithms
+
+ Hill climbing algorithm is a local search algorithm which continuously moves in the direction of increasing elevation/value to find the peak of the mountain or best solution to the problem. It terminates when it reaches a peak
+
+value where no neighbor has a higher value. ✓ It is also called greedy local search as it only looks to its good immediate neighbor state and not beyond that. ✓ Hill Climbing is mostly used when a good heuristic is available. ✓ In this algorithm, we don't need to maintain and handle the search tree or graph as it only keeps a single current state.  The idea behind hill climbing is as follows. 1. Pick a random point in the search space. 2. Consider all the neighbors of the current state. 3. Choose the neighbor with the best quality and move to that state. 4. Repeat 2 thru 4 until all the neighboring states are of lower quality. 5. Return the current state as the solution state.  Features of Hill Climbing
+
+▪ Produce and Test variation: Hill Climbing is the variation of the Generate and Test strategy. The Generate and Test technique produce input which assists with choosing which bearing to move in the inquiry space.
+
+▪ Use of Greedy Approach: Hill-climbing calculation search moves toward the path which improves the expense.
+
+▪ No backtracking: It doesn’t backtrack the pursuit space, as it doesn’t recall the past states.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+50
+
+Heuristic Search Techniques
+
+ Best First Search:
+
+ A combination of depth first and breadth first searches.  Depth first is good because a solution can be found without computing all nodes and breadth first is good because it does not get
+
+trapped in dead ends.  The best first search allows us to switch between paths thus gaining the benefit of both approaches.  At each step the most promising node is chosen.  If one of the nodes chosen generates nodes that are less promising it is possible to choose another at the same level and in effect the search changes from depth to breadth.  If on analysis these are no better than this previously unexpanded node and branch is not forgotten and the search method reverts to the OPEN is a priority queue of nodes that have been evaluated by the heuristic function but which have not yet been expanded into successors.  The most promising nodes are at the front.  CLOSED are nodes that have already been generated and these nodes must be stored because a graph is being used in preference to a tree.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+51
+
+Heuristic Search Techniques
+
+ Constraint Satisfaction Problem
+
+ CSP or Constraint Satisfaction Problem is a set of questions that requires its answer inside certain confinements/conditions otherwise called limitations. It comprises of :  Limited arrangement of factors which stores the arrangement. (V = {V1, V2, V3,….., Vn} )  Lot of discrete qualities from which the arrangement is picked. (D = {D1, D2, D3,…..,Dn} )  Limited arrangement of limitations. (C = {C1, C2, C3,……, Cn} )  In the case of AI, we most of the time, deal with discrete quantities.  The common problems which can be solved using a CSP are Sudoku problems, Cryptarithmetic, Crossword, etc.  Example: The map coloring problem.
+
+▪ The task of coloring each region red, green or blue in such a way that no neighboring regions have the same color.
+
+▪ We are given the task of coloring each region red, green, or blue in such a way that the neighboring regions must not have the same color.
+
+▪ To formulate this as CSP, we define the variable to be the regions: MH, TS, KA, CH and AP
+
+▪ The domain of each variable is the set {red, green, blue}.
+
+▪ The constraints require neighboring regions to have states colors: for example, the allowable combinations for MH and CH are the pairs {(red,green),(red,blue),(green,red),(green,blue),(blue,red),(blue,green)}. (The constraint can also be represented as the inequality MH ≠ CH). There are many possible solutions,
+
+▪ Initial state : the empty assignment {},in which all variables are unassigned.
+
+▪ Successor function: a value can be assigned to any unassigned variable, provided that it does not conflict with previously assigned variables.
+
+▪ Goal test: the current assignment is complete.
+
+▪ Path cost: a constant cost(E.g.,1) for every step.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+52
+
+Heuristic Search Techniques
+
+ Constraint Graph:
+
+ A CSP is usually represented as an undirected graph, called constraint graph where the nodes are the variables and the edges are the binary constraints.
+
+D.Srinivas, Asst.Professor, CSE Unit-I Artificial Intelligence
+
+Dr. Gopi Sanghani \#3170716 (AI) ◆ Unit 1 – Introduction 53
+
+Telangana
+
+CH
+
+TS MH
+
+OD
+
+KA
+
+AP
+
+Heuristic Search Techniques
+
+ Alpha-Beta Pruning:
+
+ Alpha-beta pruning is a modified version of the minimax algorithm. It is an optimization technique for the minimax algorithm.  As we have seen in the minimax search algorithm that the number of game states it has to examine are exponential in depth of the tree. Since we cannot eliminate the exponent, but we can cut it to half. Hence there is a technique by which without checking each node of the game tree we can compute the correct minimax decision, and this technique is called pruning.  This involves two threshold parameter Alpha and beta for future expansion, so it is called alpha-beta pruning. It is also called as Alpha-
+
+Beta Algorithm.  Alpha-beta pruning can be applied at any depth of a tree, and sometimes it not only prune the tree leaves but also entire sub-tree.  The two-parameter can be defined as:
+
+▪ Alpha: The best (highest-value) choice we have found so far at any point along the path of Maximizer. The initial value of alpha is - ∞.
+
+▪ Beta: The best (lowest-value) choice we have found so far at any point along the path of Minimizer. The initial value of beta is +∞.  The Alpha-beta pruning to a standard minimax algorithm returns the same move as the standard algorithm does, but it removes all the nodes which are not really affecting the final decision but making algorithm slow. Hence by pruning these nodes, it makes the algorithm fast.  Key Points:
+
+▪ The Max player will only update the value of alpha.
+
+▪ The Min player will only update the value of beta.
+
+▪ While backtracking the tree, the node values will be passed to upper nodes instead of values of alpha and beta.
+
+▪ We will only pass the alpha, beta values to the child nodes.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+54
+
+Heuristic Search Techniques
+
+ Working of Alpha-Beta Pruning:
+
+ Working of Alpha-Beta Pruning:  Let's take an example of two-player search tree to understand  Step 2: At Node D, the value of α will be calculated as its the working of Alpha-beta pruning turn for Max. The value of α is compared with firstly 2 and  Step 1: At the first step the, Max player will start first move from node A where α= -∞ and β= +∞, these value of alpha and then 3, and the max (2, 3) = 3 will be the value of α at node D and node value will also 3. beta passed down to node B where again α= -∞ and β= +∞,  Step 3: Now algorithm backtrack to node B, where the value and Node B passes the same value to its child D. of β will change as this is a turn of Min, Now β= +∞, will compare with the available subsequent nodes value, i.e. min (∞, 3) = 3, hence at node B now α= -∞, and β= 3.
+
+D.Srinivas, Asst.Professor, CSE Unit-I Artificial Intelligence
+
+Dr. Gopi Sanghani \#3170716 (AI) ◆ Unit 1 – Introduction 55
+
+Heuristic Search Techniques
+
+ Working of Alpha-Beta Pruning:
+
+ Working of Alpha-Beta Pruning:  In the next step, algorithm traverse the next successor of  Step 5: At next step, algorithm again backtrack the tree, Node B which is node E, and the values of α= -∞, and β= 3 from node B to node A. At node A, the value of alpha will be will also be passed. changed the maximum available value is 3 as max (-∞, 3)= 3,  Step 4: At node E, Max will take its turn, and the value of alpha will change. The current value of alpha will be and β= +∞, these two values now passes to right successor of A which is Node C. compared with 5, so max (-∞, 5) = 5, hence at node E α= 5  At node C, α=3 and β= +∞, and the same values will be and β= 3, where α\>=β, so the right successor of E will be passed on to node F. pruned, and algorithm will not traverse it, and the value at node E will be 5.
+
+ Step 6: At node F, again the value of α will be compared with left child which is 0, and max(3,0)= 3, and then compared with right child which is 1, and max(3,1)= 3 still α remains 3, but the node value of F will become 1.
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+56
+
+Heuristic Search Techniques
+
+ Working of Alpha-Beta Pruning:
+
+ Working of Alpha-Beta Pruning:  Step 7: Node F returns the node value 1 to node C, at C  Step 8: C now returns the value of 1 to A here the best value α= 3 and β= +∞, here the value of beta will be changed, it for A is max (3, 1) = 3. Following is the final game tree which will compare with 1 so min (∞, 1) = 1. Now at C, α=3 and is the showing the nodes which are computed and nodes β= 1, and again it satisfies the condition α\>=β, so the which has never computed. Hence the optimal value for the next child of C which is G will be pruned, and the maximizer is 3 for this example.
+
+algorithm will not compute the entire sub-tree G.
+
+D.Srinivas, Asst.Professor, CSE Unit-I Artificial Intelligence
+
+Dr. Gopi Sanghani \#3170716 (AI) ◆ Unit 1 – Introduction 57
+
+Dedicated Faculty. Committed Education
+
+Darshan
+
+Institute of Engineering & Technology
+
+Natural Language Processing
+
+Email Spam Filter in Gmail Neural Network D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence 59
+
+Image Processing
+
+Deep Face Detection in Camera Learning D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence 60
+
+Speech Recognition
+
+Deep Learning Voice Technology in Virtual Agents
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+61
+
+Data Mining
+
+Product recommendation Market Basket Analysis
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+62
+
+Expert System
+
+Reinforcement Learning IBM Watson
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+63
+
+Robotics
+
+Deep Learning Home Automation
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+64
+
+Scheduling
+
+Aurora - Advanced Intelligent Planning and Scheduling Solution Resource Scheduling
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+65
+
+Optimization
+
+Google map path planner Shortest Path
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+66
+
+Game Playing
+
+Alpha Go
+
+Deep Neural Network
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+67
+
+Virtual Agents
+
+Conversational AI Chatbots
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+68
+
+Personalized Recommender Systems
+
+Machine Learning Online Shopping
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+69
+
+Automated Control Systems
+
+Fuzzy Logic Washing Machine
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+70
+
+Security
+
+Machine Learning NVIDIA Metropolis
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+71
+
+AI – ML – DL and Data ScienceAI
+
+Technique that enables machines to mimic human behavior
+
+Data
+
+Machine Learning
+
+Subset of AI which uses statistical methods to enable machine to learn and improve with time Science
+
+Deep Learning
+
+Subset of ML that includes algorithms and enables system to train itself
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+72
+
+Important Questions
+
+ Short Questions:
+
+1\. Define Artificial Intelligence.
+
+2\. Describe the characteristics of Artificial Intelligence.
+
+3\. List out the applications of Artificial Intelligence.
+
+4\. What are the four basic types of agent program in any intelligent system?
+
+5\. What are the four categories of AI?
+
+6\. Give a brief note on Alpha-Beta Pruning.
+
+7\. What are the foundations categories of AI?
+
+8\. List out the Sub areas of Artificial Intelligence.
+
+9\. Define a problem and its components.
+
+10\. What is A\* search?
+
+11\. What is Greedy Best First Search?
+
+12\. What is Constrain Satisfaction Problem ?
+
+13\. Describe the characteristics of Problem.
+
+14\. What is structure of state space ?
+
+15\. What is control strategy?
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+73
+
+Important Questions
+
+ Long Questions:
+
+1\. Define Artificial Intelligence. Explain the techniques of A.I. Also describe the characteristics of Artificial Intelligence.
+
+2\. Explain the state space representation of Water –Jug problem.
+
+3\. Explain in detail about Uninformed Search and Informed Search Strategies.
+
+4\. List and explain the applications of Artificial Intelligence.
+
+5\. Discuss the characteristics of AI problem. Can Towers of Hanoi problem be considered as AI problem? Justify your answer with suitable
+
+6\. What are the four basic types of agent program in any intelligent system? Explain how did you convert them into learning agents?
+
+7\. Explain the following uninformed search strategies with examples.
+
+(a) Breadth First Search.(b) Uniform Cost Search (c) Depth First Search. (d) Depth Limited Search
+
+8\. What is Greedy Best First Search? Explain with an example the different stages of Greedy Best First search.
+
+9\. What is A\* search? Explain various stages of A\* search with an example.
+
+10\. Explain the following local search strategies with examples.(i) Hill climbing (ii) Genetic Algorithms (iii) Constrain Satisfaction Problem
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-I Artificial Intelligence
+
+74
+
+Dedicated Faculty. Committed Education
+
+Darshan
+
+Institute of Engineering & Technology
+
+Unit
+
+Logic Concepts
+
+Artificial Intelligence (AI)
+
+Knowledge Representation
+
+Computer Science and Engineering
+
+srinivascsedept@gmail.com 9347556447
+
+www.srinivas-materials.blogspot.com Darshan Institute of Engineering & Technology, Rajkot
+
+\-
+
+2
+
+,
+
+✓ Looping Outline
+
+▪ Introduction to Logic Concepts
+
+ Introduction  Propositional calculus  Proportional logic  Natural deduction system  Axiomatic system  Semantic tableau system in proportional logic  Resolution refutation in proportional logic  Predicate logic  Logic Programming
+
+▪ Introduction to Knowledge Representation
+
+ Introduction  Approaches to Knowledge representation,  Knowledge representation using Semantic Network,  Extended Semantic Network for KR,  Knowledge representation using Frames
+
+Dedicated Faculty. Committed Education
+
+Darshan
+
+Institute of Engineering & Technology
+
+Introduction to Logic Concepts
+
+ Logic
+
+ The logical formalism of a language is useful because it immediately suggests a powerful way of deriving
+
+new knowledge from old using mathematical deduction.  In this formalism, we can conclude that a new statement is true by proving that it follows from the statements that are already known.  Proposition
+
+ A proposition is a statement, or a simple declarative sentence.  For example, “the book is expensive” is a proposition.  A proposition can be either true or false
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-2 Artificial Intelligence
+
+79
+
+Propositional Calculus
+
+ Propositional Calculus (PC) is a language of propositions basically refers
+
+ − to set of rules used to combine the propositions to form compound propositions using logical operators often called connectives such as ∧, ∨, \~, ⇒,  Well-formed formula is defined as:
+
+▪ An atom is a well-formed formula.
+
+▪ − Ifα is a well-formed formula, then \~α is a well-formed formula.
+
+▪ − If α and β are well formed formulae, then (α ∧ β ), (α ∨ β ), (α ⇒ β ), (α ⇔ β ) are also well-formed formulae.
+
+▪ − A propositional expression is a well-formed formula if and only if it can be obtained by using above conditions.  Truth Table
+
+ Truth table gives us operational definitions of important logical operators.
+
+▪ By using truth table, the truth values of well-formed formulae are calculated.  Truth table elaborates all possible truth values of a formula.  The meanings of the logical operators are given by the following truth table.
+
+P Q \~P P ∧ Q P ∨ Q P ⇒ Q P ⇔ Q
+
+T T F T T T T
+
+T F F F T F F
+
+F T T F T T F
+
+F F T F F T T
+
+D.Srinivas, Dr. Gopi Sanghani Asst.Professor, CSE \#3170716 (AI) ◆ Unit 1 – Introduction Unit-2 Artificial Intelligence
+
+80

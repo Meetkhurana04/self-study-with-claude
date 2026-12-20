@@ -1,0 +1,40 @@
+Dronacharya College of Engg, Pre-University Exam (Aug-Dec 2026), Gurugram University
+PEC-IV-IOT-701 Cyber Security Threats, B.Tech VII CSE(AIML), 70 marks, 3 hr, date 27/11/2026
+Note: Q1 compulsory. Attempt one from each section. Each question 14 marks.
+
+Q1 (7x2=14)
+a) Illustrate how security threats are categorized based on their sources and motives. CO1
+b) Identify the major vulnerability assessment tools used for security threat management. CO3
+c) Summarize the importance of authorization and authentication policies in securing network systems. CO2
+d) Enumerate the security models applied in trusted computing environments. CO4
+e) Outline the stages of forensic analysis during a post-attack investigation. CO5
+f) Specify the roles of firewalls and honey pots in intrusion monitoring. CO3
+g) Highlight the role of security awareness and training in preventing human-induced cyber incidents. CO4
+
+SECTION-A
+Q2 (a) Analyze the influence of target assets and vulnerabilities in shaping the consequences of cyber threats on enterprise networks. CO1
+   (b) Develop a comparative study of email threats and web threats, emphasizing their modes of attack and mitigation mechanisms. CO1
+OR
+Q3 (a) Investigate the lifecycle and propagation behavior of worms, viruses, and trojans in network-based environments. CO1
+   (b) Assess the effect of active and passive network threats such as interception, interference, and impersonation on data confidentiality. CO1
+
+SECTION-B
+Q4 (a) Construct a framework for risk assessment and threat correlation to prioritize potential security risks. CO3
+   (b) Evaluate the role of threat identification, analysis, and modeling in formulating an effective information security plan. CO5
+OR
+Q5 (a) Formulate a methodology for vulnerability assessment integrating multiple threat awareness sources. CO3
+   (b) Develop a threat modeling structure that aligns with information security planning and policy development. CO3
+
+SECTION-C
+Q6 (a) Design a robust authentication technique integrating biometric and token-based authorization methods for enterprise systems. CO2
+   (b) Assess the application of security monitoring and auditing tools in detecting system anomalies and enforcing compliance. CO2
+OR
+Q7 (a) Develop a layered security requirements specification that aligns with security policies and procedures for data centers. CO1
+   (b) Demonstrate how log files and intrusion detection systems (IDS) contribute to proactive security certification and assurance. CO3
+
+SECTION-D
+Q8 (a) Analyze the significance of access control and trusted computing mechanisms in achieving multilevel security. CO4
+   (b) Discuss the interplay between software security issues and human factors in maintaining a trusted computing base. CO4
+OR
+Q9 (a) Formulate a physical and infrastructure security strategy ensuring continuity of operations under cyber and environmental threats. CO3
+   (b) Assess how email and internet use policies can be institutionalized to reduce social engineering and insider threats. CO4

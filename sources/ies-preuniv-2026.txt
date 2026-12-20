@@ -1,0 +1,48 @@
+SOURCE: Dronacharya College of Engineering, Pre-University Exam (Aug–Dec 2026), Gurugram University | photo from Meet, paper dated 21/11/2026
+
+Course Code: PCC-AIML-701 · Intelligent and Expert System · Max Marks 70 · 3 Hours
+Note: Q.1 compulsory. Each question 14 marks. (OR between the two questions in each section)
+
+Q.1 Short answer (REMEMBER/UNDERSTAND), 2×7 = 14
+a) Key differences between BFS and DFS? (CO-2)
+b) Name two techniques commonly used for knowledge representation in expert systems. (CO-3)
+c) How would you define a heuristic search? Brief explanation with an example. (CO-2)
+d) What is an expert system, and what are two of its fundamental characteristics? (CO-1)
+e) Outline the primary stages involved in the Expert System Development Life-Cycle (ESDLC). (CO-3)
+f) Define the role of a knowledge engineer and state two of their core responsibilities. (CO-3)
+g) Provide two practical applications of expert systems within modern manufacturing. (CO-4)
+
+SECTION-A
+Q.2 (a) Contrast blind (uninformed) search strategies with heuristic (informed) search strategies in the context of intelligent systems.
+    (b) Using suitable examples, explain how Breadth-First Search, Depth-First Search, Hill Climbing, and the Best-First Search/A* algorithm [work]. (CO-2)
+OR
+Q.3 (a) Illustrate and explain the standard architecture of an expert system. How are knowledge representation and knowledge organization managed inside it?
+    (b) Discuss the core traits of expert systems and identify the categories of problems they handle best. Give at least two real-world examples. (CO-1)
+
+SECTION-B
+Q.4 (a) Detailed breakdown of the ESDLC: problem selection, prototype construction, formalization, implementation, evaluation, with examples.
+    (b) Explain knowledge acquisition for expert systems. Who is a knowledge engineer, and in what ways does cognitive behaviour affect the acquisition phase? (CO-3)
+OR
+Q.5 (a) What are the different knowledge acquisition techniques used when building expert systems? Compare at least three based on pros and cons.
+    (b) Outline common obstacles and pitfalls during ES development (planning issues, expert interactions, technical hurdles), backed by examples. (CO-3)
+
+SECTION-C
+Q.6 (a) Detail the various KR methods used in expert systems: rules, frames, semantic networks, decision trees.
+    (b) Explain the tools and support facilities available in ES environments and how they aid the different phases of development. (CO-3)
+OR
+Q.7 (a) Walk through the end-to-end process of developing an ES, from identifying the problem to finishing the prototype. What criteria guide the choice of a development tool?
+    (b) Clarify what knowledge acquisition means in this context. Describe the roles of domain experts and knowledge engineers during the knowledge-building stage, with examples. (CO-3)
+
+SECTION-D
+Q.8 (a) Why are expert systems justified in modern industrial and engineering settings? Describe an ES's structure along with the various sources that feed its knowledge base.
+    (b) Define expert knowledge acquisition. Discuss the features of ES languages and building shells, focusing on how they facilitate development. (CO-4)
+Q.9 (a) How are AI and ES applied in: (i) CAD (ii) CAPP (iii) Process selection (iv) Group Technology (GT)?
+    (b) How do AI-based ES contribute to adaptive control, robotics, process control, fault diagnosis, and failure analysis? (CO-4)
+
+---
+SECONDARY (weak signal, different syllabus): KUK B.Tech 7th sem "Expert Systems" CSE-425N, May 2021, 75 marks
+Source: https://topperworld.in/media/2022/09/ES-2021-KUK-7TH-SEM.pdf
+U-I: Q1 (i) Minimax with alpha-beta cutoff (7) (ii) Algorithm for DFS with example (8) · Q2 Declarative vs procedural frames; deductive vs inductive learning
+U-II: Q3 Algorithm for KA using conceptual dependency; role of decision making in ES design · Q4 Notes on KEE, ART, Knowledge Craft
+U-III: Q5 Network architecture; blackboard architecture · Q6 ES design stages: interrelation, identification, monitoring, simulate
+U-IV: Q7 Uncertainty propagation through rule chain in MYCIN · Q8 Problems during planning, design, updation, review, changeover

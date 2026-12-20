@@ -1,0 +1,163 @@
+SOURCE: AO.pptx | https://drive.google.com/file/d/1YjjpplNRHCtT5wx7iaPmaj7RZLrm5SYD/view?usp=drivesdk
+
+# index.html
+
+AO\* ALGORITHM
+
+AO\* ALGORITHM
+
+AND/OR Heuristic Search (AO\* Algorithm)
+
+Problem Reduction
+
+Sometimes certain real-life problems which are extremely complicated and seems hard to solve.
+
+An effective way of solving a complex problem is to reduce it to simpler parts and solve each part separately. The problem is automatically solved when we obtain solutions to all the smaller, simpler problems.
+
+This is the basic intuition behind the method of problem reduction.
+
+AND/OR Heuristic Search (AO\* Algorithm)
+
+Problem Representation
+
+If we are looking for a sequence of actions to achieve some goal, then one way to do it is to use state-space search, where each node in your search space is a state of the world, and you are searching for a sequence of actions that get you from an initial state to a final state.
+
+AND/OR Heuristic Search (AO\* Algorithm)
+
+AO\* ALGORITHM
+
+This is also called AND-OR GRAPH
+
+It is an extension of A\* Algorithm
+
+It is designed to solve problems where the solution involves multiple sub-goals (AND nodes) or choosing alternative sub-goals (OR nodes)
+
+It is used to solve problems represented in DAG (Directed Acyclic Graph)
+
+AND/OR Heuristic Search (AO\* Algorithm)
+
+Steps of AO\* Algorithm
+
+Start from initial node & expand
+
+Expand the most promising node using heuristic value to decide from which node to explore
+
+Update the cost of each path
+
+Mark solved nodes which are can't be further explored
+
+Backtrack and update the old cost by new cost
+
+Repeat until actual solution
+
+AND/OR Heuristic Search (AO\* Algorithm)
+
+The Function of Node N using the equation:
+
+f(n) = g(n) + h(n)
+
+f(n) → Actual cost
+
+g(n) → Cost of initial node to current node
+
+h(n) → Estimated cost from current node to goal state
+
+AND/OR Heuristic Search (AO\* Algorithm)
+
+Diagram (Graph structure):
+
+A is the root node, branching to B, C, D
+
+B and D connect via OR nodes (arcs)
+
+C connects to F, G, H, I via AND nodes (shown with the curved "AND arc" markings)
+
+D connects to J
+
+Node values shown: A(7,5√), B: 8(4√), C: (2)(3)2√, D: (3)1
+
+F(2), G(0), H(0), I(0) — marked "solved" / "solved solved"
+
+J(0)
+
+AND/OR Heuristic Search (AO\* Algorithm)
+
+Step 1–2: Expand leaves, get heuristics
+F = 2, G = 0, H = 0, I = 0, J = 0 (all marked SOLVED — they're terminal/goal nodes, so f = h here)
+
+Step 3: Compute cost of each AND/OR grouping
+
+f(B) = \[g(B,F) + h(F)\] + \[g(B,G) + h(G)\]
+\= (1+2) + (1+0) = 3 + 1 = 4 ✓ (matches the revised "(4)" at B, down from initial h=8)
+
+f(C) = \[g(C,H) + h(H)\] + \[g(C,I) + h(I)\]
+\= (1+0) + (1+0) = 2 ✓ (the (3) alternative pairing was costlier, so (2) is selected — checkmark)
+
+f(D) = g(D,J) + h(J)
+\= 1 + 0 = 1 ✓ (revised from initial h=3)
+
+Step 4–5: Backtrack to A, update
+
+Path via B (OR):
+f(A)\_via B = g(A,B) + f(B) = 1 + 4 = 5
+
+Path via C,D (AND):
+f(A)\_via {C,D} = \[g(A,C) + f(C)\] + \[g(A,D) + f(D)\]
+\= (1+2) + (1+1) = 3 + 2 = 5
+
+Both branches tie at 5 — this matches the "7,5√" at A (initial heuristic 7, revised actual cost 5).
+
+Step 6: Mark solved
+Since every leaf under both candidate paths is SOLVED, A is marked solved too. Either path (B, or the C–D pair) is a valid optimal solution subtree since they cost the same.
+
+Final answer:
+f(A) = 5 — solution subtree: A → B → {F, G} or A → {C → {H,I}, D → J}, both giving actual cost 5.
+
+If your original board actually used different edge costs (not all 1), let me know the specific weights on each arrow and I'll redo the arithmetic exactly against those.
+
+HILL CLIMBING ALGORITHM
+
+Local Search Algo
+
+It only has the knowledge of local domain only and it does not have any info of the global domain.
+
+Greedy Approach
+
+As it only looks at its good immediate neighbour's state and not beyond that.
+
+It only moves in 1 direction and if we have taken up a path (based on heuristic value) but it's not optimal, then we cannot backtrack. The algo will eventually stop. (no backtracking)
+
+Here, we don't maintain search tree or graph as it keeps only a single current state.
+
+Hill Climbing Algorithm
+
+It is an iterative algorithm that starts with an arbitrary solution to a problem, then attempts to find a better solution by making a change. If the change produces a better solution, another incremental change is made to the new solution, and so on until no further improvements can be found.
+
+Hill climbing is sometimes called greedy local search with no backtracking because it grabs a good neighbor state without thinking ahead about where to go next.
+
+The diagram alongside shows a graph of "objective function" vs "state space," illustrating key landmarks on the curve: global maximum, local maximum, a "flat" local maximum, and a shoulder — points relevant to understanding where hill climbing can succeed or get stuck.
+
+Hill climbing
+
+ALGORITHM
+
+Evaluate Initial State
+
+Goal State? → Yes → Sol → Quit
+→ No ↓
+
+Current State = Initial State
+
+Apply Operator (O) & get the New State (NS)
+
+Goal State? → Yes → Sol → Quit
+→ No ↓
+
+if (NS) is better than (CS)? → Yes → CS = NS
+→ No → Quit
+
+Given the following graph with edges S–A, S–B, A–C, A–D, B–E, B–F, and E–G, and the heuristic values:
+
+h(S)=12, h(A)=9, h(B)=7, h(C)=6, h(D)=4, h(E)=5, h(F)=8, h(G)=0
+
+Apply the Best First Search algorithm to find the path from the initial node S to the goal node G. Show the contents of the OPEN and CLOSED lists after each step and indicate the node selected for expansion at every step.

@@ -1,0 +1,344 @@
+SOURCE: SEARCH TECHNIQUE.pptx | https://drive.google.com/file/d/1Yvy0WeDL4a2RobI4ZL65Nji8uMNMgfC_/view?usp=drivesdk
+
+# index.html
+
+AI Search Techniques
+
+AI Search Techniques
+
+Search and Control Strategies
+
+Problem-solving agents:
+
+In Artificial Intelligence, Search techniques are universal problem-solving methods. Rational agents or Problem-solving agents in AI mostly used these search strategies or algorithms to solve a specific problem and provide the best result. Problem-solving agents are the goal-based agents and use atomic representation. In this topic, we will learn various problem-solving search algorithms.
+
+Search Algorithm Terminologies:
+
+Search: Searching is a step by step procedure to solve a search-problem
+
+in a given search space. A search problem can have three main factors:
+
+Search Space: Search space represents a set of possible solutions, which a system may have.
+
+Start State: It is a state from begins the search.
+
+Goal test: It is a function which where agent observe the current state
+
+and returns whether the goal state is achieved or not.
+
+Search and Control Strategies
+
+Search tree: A tree representation of search problem is called Search tree. The root of the search tree is the root node which is corresponding to the initial state.
+
+Actions: It gives the description of all the available actions to the agent.
+
+Transition model: A description of what each action do, can be represented as a transition model.
+
+Path Cost: It is a function which assigns a numeric cost to each path.
+
+Solution: It is an action sequence which leads from the start node to the goal node.
+
+Optimal Solution: If a solution has the lowest cost among all solutions.
+
+Search and Control Strategies
+
+Properties of Search Algorithms:
+
+Completeness: A search algorithm is said to be complete if it guarantees to return a solution if at least any solution exists for any random input.
+
+Optimality: If a solution found for an algorithm is guaranteed to be the best solution (lowest path cost) among all other solutions, then such a solution for is said to be an optimal solution.
+
+Time Complexity: Time complexity is a measure of time for an algorithm to complete its task.
+
+Space Complexity: It is the maximum storage space required at any point during the search, as the complexity of the problem.
+
+Types of search algorithms
+
+Based on the search problems we can classify the search algorithms into uninformed (Blind search) search and informed search (Heuristic search) algorithms.
+
+Search and Control Strategies
+
+Search and Control Strategies
+
+Uninformed/Blind Search:
+
+The uninformed search does not contain any domain knowledge such as closeness, the location of the goal. It operates in a brute-force way as it only includes information about how to traverse the tree and how to identify leaf and goal nodes. Uninformed search applies a way in which search tree is searched without any information about the search space like initial state operators and test for the goal, so it is also called blind search. It examines each node of the tree until it achieves the goal node.
+
+It can be divided into five main types:
+
+Breadth-first search Uniform cost search Depth-first search
+
+Iterative deepening depth-first search Bidirectional Search
+
+Search and Control Strategies
+
+Informed Search
+
+Informed search algorithms use domain knowledge. In an informed search, problem information is available which can guide the search.
+
+Informed search strategies can find a solution more efficiently than an uninformed search strategy. Informed search is also called a Heuristic search.
+
+A heuristic is a way which might not always be guaranteed for best solutions but guaranteed to find a good solution in reasonable time.
+
+Informed search can solve much complex problem which could not be solved in another way.
+
+An example of informed search algorithms is a traveling salesman problem.
+
+Greedy Search
+
+A\* Search , AO\*
+
+Search and Control Strategies
+
+Uninformed Search Algorithms
+
+Uninformed search is a class of general-purpose search algorithms which operates in brute force-way.
+
+Uninformed search algorithms do not have additional information about state or search space other than how to traverse the tree, so it is also called blind search.
+
+Following are the various types of uninformed search algorithms: Breadth-first Search
+
+Depth-first Search
+
+Depth-limited Search
+
+Iterative deepening depth-first search Uniform cost search
+
+Bidirectional Search
+
+Issues in the design of search programs
+
+Issues in the design of search programs :
+
+The direction in which to conduct search (forward versus backward reasoning). If the search proceeds from start state towards a goal state, it is a forward search or we can also search from the goal.
+
+How to select applicable rules (Matching). Production systems typically spend most of their time looking for rules to apply. So, it is critical to have efficient procedures for matching rules against states.
+
+How to represent each node of the search process (knowledge representation problem).
+
+Breadth-first Search
+
+Breadth-first Search:
+
+Breadth-first search is the most common search strategy for traversing a tree or graph. This algorithm searches breadth wise in a tree or graph, so it is called breadth-first search.
+
+BFS algorithm starts searching from the root node of the tree and expands all successor node at the current level before moving to nodes of next level.
+
+The breadth-first search algorithm is an example of a general-graph
+
+search algorithm.
+
+Breadth-first search implemented using FIFO queue data structure.
+
+Advantages:
+
+BFS will provide a solution if any solution exists.
+
+If there are more than one solutions for a given problem, then BFS will provide the minimal solution which requires the least number of steps.
+
+Breadth-first Search
+
+Disadvantages:
+
+It requires lots of memory since each level of the tree must be saved into
+
+memory to expand the next level.
+
+BFS needs lots of time if the solution is far away from the root node.
+
+Example:
+
+In the below tree structure, we have shown the traversing of the tree using BFS algorithm from the root node S to goal node K. BFS search algorithm traverse in layers, so it will follow the path which is shown by the dotted arrow, and the traversed path will be:
+
+S---\> A---\>B----\>C---\>D----\>G---\>H---\>E----\>F----\>I----\>K
+
+Breadth-first Search
+
+Breadth-first Search
+
+Time Complexity: Time Complexity of BFS algorithm can be obtained by the number of nodes traversed in BFS until the shallowest Node. Where the d= depth of shallowest solution and b is a node at every state.
+
+T (b) = 1+b2+b3+.......+ bd= O (bd)
+
+Space Complexity: Space complexity of BFS algorithm is given by the Memory size of frontier which is O(bd).
+
+Completeness: BFS is complete, which means if the shallowest goal node is at some finite depth, then BFS will find a solution.
+
+Optimality: BFS is optimal if path cost is a non-decreasing function of the depth of the node.
+
+Depth-first Search
+
+Depth-first Search
+
+Depth-first search is a recursive algorithm for traversing a tree or graph
+
+data structure.
+
+It is called the depth-first search because it starts from the root node and follows each path to its greatest depth node before moving to the next path.
+
+DFS uses a stack data structure for its implementation.
+
+The process of the DFS algorithm is similar to the BFS algorithm.
+
+Advantage:
+
+DFS requires very less memory as it only needs to store a stack of the nodes on the path from root node to the current node.
+
+It takes less time to reach to the goal node than BFS algorithm (if it traverses in the right path).
+
+Depth-first Search
+
+Disadvantage:
+
+There is the possibility that many states keep re-occurring, and there is no guarantee of finding the solution.
+
+DFS algorithm goes for deep down searching and sometime it may go to
+
+the infinite loop.
+
+Example:
+
+In the below search tree, we have shown the flow of depth-first search, and
+
+it will follow the order as:
+
+Root node---\>Left node ----\> right node.
+
+It will start searching from root node S, and traverse A, then B, then D and E, after traversing E, it will backtrack the tree as E has no other successor and still goal node is not found. After backtracking it will traverse node C and then G, and here it will terminate as it found goal node.
+
+Depth-first Search
+
+Depth-first Search
+
+Completeness: DFS search algorithm is complete within finite state space as it will expand every node within a limited search tree.
+
+Time Complexity: Time complexity of DFS will be equivalent to the node
+
+traversed by the algorithm. It is given by:
+
+T(n)= 1+ n2+ n3 +.........+ nm=O(nm)
+
+Where, m= maximum depth of any node and this can be much larger than d (Shallowest solution depth)
+
+Space Complexity: DFS algorithm needs to store only single path from the root node, hence space complexity of DFS is equivalent to the size of the fringe set, which is O(bm).
+
+Optimal: DFS search algorithm is non-optimal, as it may generate a large number of steps or high cost to reach to the goal node.
+
+Difference between BFS & DFS
+
+| BFS | DFS |
+| :-: | :-: |
+| BFS stands for Breadth First Search. | DFS stands for Depth First Search. |
+| BFS(Breadth First Search) uses Queue data structure for finding the shortest path. | DFS(Depth First Search) uses Stack data structure. |
+| BFS can be used to find single source shortest path in an unweighted graph, because in BFS, we reach a vertex with minimum number of edges from a source vertex. | In DFS, we might traverse through more edges to reach a destination vertex from a source. |
+| BFS is more suitable for searching vertices which are closer to the given source. | DFS is more suitable when there are solutions away from source. |
+| BFS considers all neighbors first and therefore not suitable for decision making trees used in games or puzzles. | DFS is more suitable for game or puzzle problems. We make a decision, then explore all paths through this decision. And if this decision leads to win situation, we stop. |
+| The Time complexity of BFS is O(V + E) when Adjacency List is used and O(V^2) when Adjacency Matrix is used, where V stands for vertices and E stands for edges. | The Time complexity of DFS is also O(V + E) when Adjacency List is used and O(V^2) when Adjacency Matrix is used, where V stands for vertices and E stands for edges. |
+
+Informed Search Algorithms
+
+The informed search algorithm is more useful for large search space. Informed search algorithm uses the idea of heuristic, so it is also called Heuristic search.
+
+Heuristics function: Heuristic is a function which is used in Informed Search, and it finds the most promising path. It takes the current state of the agent as its input and produces the estimation of how close agent is from the goal. The heuristic method, however, might not always give the best solution, but it guaranteed to find a good solution in reasonable time. Heuristic function estimates how close a state is to the goal. It is represented by h(n), and it calculates the cost of an optimal path between the pair of states. The value of the heuristic function is always positive.
+
+Informed Search Algorithms
+
+Admissibility of the heuristic function is given as:
+
+h(n) \<= h\*(n)
+
+Here h(n) is heuristic cost, and h\*(n) is the estimated cost. Hence heuristic cost should be less than or equal to the estimated cost.
+
+Pure Heuristic Search:
+
+Pure heuristic search is the simplest form of heuristic search algorithms. It expands nodes based on their heuristic value h(n). It maintains two lists, OPEN and CLOSED list. In the CLOSED list, it places those nodes which have already expanded and in the OPEN list, it places nodes which have yet not been expanded.
+
+On each iteration, each node n with the lowest heuristic value is expanded and generates all its successors and n is placed to the closed list. The algorithm continues unit a goal state is found.
+
+In the informed search we will discuss two main algorithms which are
+
+given below:
+
+Best First Search Algorithm(Greedy search) A\* Search Algorithm
+
+1\) Best-first Search Algorithm (Greedy Search):
+
+Greedy best-first search algorithm always selects the path which appears best at that moment. It is the combination of depth-first search and breadth-first search algorithms. It uses the heuristic function and search. Best-first search allows us to take the advantages of both algorithms. With the help of best-first search, at each step, we can choose the most promising node.
+
+In the best first search algorithm, we expand the node which is closest to the goal node and the closest cost is estimated by heuristic function, i.e. f(n)= g(n)
+
+Best-first Search
+
+Where, h(n)= estimated cost from node n to the goal.
+
+The greedy best first algorithm is implemented by the priority queue.
+
+Best first search algorithm:
+
+Step 1: Place the starting node into the OPEN list.
+
+Step 2: If the OPEN list is empty, Stop and return failure.
+
+Step 3: Remove the node n, from the OPEN list which has the lowest value of h(n), and places it in the CLOSED list.
+
+Step 4: Expand the node n, and generate the successors of node n.
+
+Step 5: Check each successor of node n, and find whether any node is a goal node or not. If any successor node is goal node, then return success and terminate the search, else proceed to Step 6.
+
+Step 6: For each successor node, algorithm checks for evaluation function f(n), and then check if the node has been in either OPEN or CLOSED list. If the node has not been in both list, then add it to the OPEN list.
+
+Step 7: Return to Step 2.
+
+Best-first Search
+
+Advantages:
+
+Best first search can switch between BFS and DFS by gaining the advantages of both the algorithms.
+
+This algorithm is more efficient than BFS and DFS algorithms.
+
+Disadvantages:
+
+It can behave as an unguided depth-first search in the worst case scenario.
+
+It can get stuck in a loop as DFS.
+
+This algorithm is not optimal.
+
+Example:
+
+Consider the below search problem, and we will traverse it using greedy best-first search. At each iteration, each node is expanded using evaluation function f(n)=h(n) , which is given in the below table.
+
+Best-first Search
+
+Best-first Search
+
+Best-first Search
+
+In this search example, we are using two lists which are OPEN and CLOSED Lists. Following are the iteration for traversing the above example.
+
+Best-first Search
+
+Expand the nodes of S and put in the CLOSED list Initialization: Open \[A, B\], Closed \[S\]
+
+Iteration 1: Open \[A\], Closed \[S, B\]
+
+Iteration 2: Open \[E, F, A\], Closed \[S, B\]
+
+: Open \[E, A\], Closed \[S, B, F\]
+
+Iteration 3: Open \[I, G, E, A\], Closed \[S, B, F\]
+
+: Open \[I, E, A\], Closed \[S, B, F, G\]
+
+Hence the final solution path will be: S----\> B-----\>F----\> G
+
+Time Complexity: The worst case time complexity of Greedy best first
+
+search is O(bd).
+
+Space Complexity: The worst case space complexity of Greedy best first search is O(bd). Where, m is the maximum depth of the search space.
+
+Complete: Greedy best-first search is also incomplete, even if the given state space is finite.
+
+Optimal: Greedy best first search algorithm is not optimal.

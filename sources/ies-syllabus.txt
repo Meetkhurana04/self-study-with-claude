@@ -1,0 +1,55 @@
+SOURCE: IES SYALLBUS.pdf | https://drive.google.com/file/d/1gqP8tB3oLC8QPreUj2dzmkiaTZNUnrvQ/view?usp=drivesdk
+(Scanned PDF, 2 pages. Transcribed by hand from the page images; no text layer.)
+
+INTELLIGENT AND EXPERT SYSTEM
+
+Semester            | VII
+Course code         | (blank)
+Category            | Professional Core Courses
+Course title        | Intelligent and Expert System
+Scheme and Credits  | L 3 | T 0 | P 0 | Credits 3
+Classwork           | 30 Marks
+Exam                | 70 Marks
+Total               | 100 Marks
+Duration of Exam    | 03 Hours
+
+Note: The examiner will set nine questions in total. Question one will be compulsory. Question one will have seven parts of 2 marks each from all units, and the remaining eight questions of 14 marks each to be set by taking two questions from each unit. The students have to attempt five questions in total, the first being compulsory and selecting one from each unit.
+
+COURSE OBJECTIVE:
+1. Understanding AI programming as base of Intelligent System.
+2. Understand the Expert system architecture and its development cycle.
+3. Understand problem with Expert system.
+4. Gaining knowledge of tools and their implementation.
+5. Building expert system for a real-world problem, optimize the models learned and report on the expected accuracy that can be achieved by applying the models.
+
+UNIT - I
+Introduction to Intelligent System: AI programming, Blind search strategies, Breadth-first – Depth-first – Heuristic search techniques Hill Climbing – Best first – A Algorithms AO* algorithm – game tress, Minmax algorithms, game playing – Alpha-beta pruning.
+Introduction to Expert Systems: Architecture of expert systems, Representation and organization of knowledge, Basics characteristics, and types of problems handled by expert systems.
+
+UNIT - II
+Expert system development life cycle: Problem selection, Prototype construction, Formalization, Implementation, Evaluation, Knowledge acquisition: Knowledge engineer, Cognitive behavior, Acquisition techniques.
+Problems with Expert Systems: Difficulties, common pitfalls in planning, dealing with domain experts, difficulties during development
+
+UNIT – III
+Expert System Tools: Techniques of knowledge representations in expert systems, knowledge engineering, system-building aids, support facilities, stages in the development of expert systems.
+Building an Expert System: Expert system development, Selection of the tool, Acquiring Knowledge, Building process.
+
+UNIT – IV
+Expert Systems and their Applications: Justification, structure, knowledge sources; Expert knowledge acquisition; Expert system languages; ES building tools/shells; Applications of AI in CAD, CAPP, process selection, GT, MRP II, adaptive control, robotics, process control, fault diagnosis, failure analysis, etc
+
+COURSE OUTCOMES:
+At the end of this course, students will demonstrate the ability to
+CO1: Understand the fundamentals of Intelligent System and the main research activities in this field.
+CO2: Emphasizing knowledge on various Artificial Intelligence algorithms.
+CO3: Understanding the architecture of an expert system and its tools for real-world applications.
+CO4: Understand the importance of building an expert system
+CO5: Understanding the various challenges involved and problems with an expert system.
+
+TEXT AND REFERENCE BOOKS:
+1. Elain Rich and Kevin Knight, "Artificial Intelligence", Tata McGraw-Hill, New Delhi.
+2. Waterman D.A., "A Guide to Expert Systems", Addison Wesley Longman.
+3. Stuart Russel and other Peter Norvig, "Artificial Intelligence – A Modern Approach", Prentice-Hall.
+4. Patrick Henry Winston, "Artificial Intelligence", Addison Wesley.
+5. Patterson, Artificial Intelligence & Expert System, Prentice Hall India, 1999.
+6. Hayes-Roth, Lenat, and Waterman: Building Expert Systems, Addison Wesley
+7. Weiss S.M. and Kulikowski C.A., "A Practical Guide to Designing Expert Systems", Rowman & Allanheld, New Jersey.

@@ -1,0 +1,121 @@
+SOURCE: 859740545-Cryptarithm-Presentation.pptx | https://drive.google.com/file/d/1DYPwf9fJ1Ppu-cVgkFtiDD9zre_UXXVX/view?usp=drivesdk
+
+# index.html
+
+Cryptarithms
+
+Cryptarithms
+
+A Fun and Logical Math Puzzle
+
+Introduction to Cryptarithms
+
+• Cryptarithms are mathematical puzzles where digits are replaced by letters or symbols.
+
+• The goal is to find the original digits.
+
+• Every letter stands for a unique digit.
+
+History of Cryptarithms
+
+• Originated in the early 20th century.
+
+• Popularized in puzzle magazines and recreational math books.
+
+• Famous cryptarithm: SEND + MORE = MONEY
+
+Rules of Cryptarithms
+
+• Each letter represents a unique digit from 0 to 9.
+
+• Same letters must represent the same digit.
+
+• No two different letters can represent the same digit.
+
+• The leftmost digit of a number cannot be zero.
+
+Types of Cryptarithms
+
+1\. Alphametic puzzles (e.g., SEND + MORE = MONEY)
+
+2\. Multiplication-based puzzles
+
+3\. Division-based puzzles
+
+4\. Puzzles with missing operators
+
+Solving Techniques (Part 1)
+
+• Start with the rightmost column (units digit).
+
+• Use logical deduction and trial-and-error.
+
+• Eliminate impossible combinations.
+
+• Use pencil and paper or spreadsheets for organization.
+
+Solving Techniques (Part 2)
+
+• Look for carry-over clues in addition.
+
+• Check uniqueness of digits at every step.
+
+• Backtrack if you reach a contradiction.
+
+• Try to assign digits to letters that appear most frequently.
+
+Example Puzzle
+
+SEND
+
+\+ MORE
+
+\= MONEY
+
+• Analyze digit placement
+
+• Identify potential carries
+
+• Solve step by step
+
+Step-by-Step Solution
+
+• M must be 1 (because it's the first digit of the 5-digit sum)
+
+• O must be 0 (E + R causes a carry to the thousands)
+
+• Use logical steps to assign remaining letters
+
+• Final solution: S=9, E=5, N=6, D=7, M=1, O=0, R=8, Y=2
+
+Practice Puzzle
+
+CROSS
+
+\+ ROADS
+
+\= DANGER
+
+(Try solving this with your classmates\!)
+
+Applications and Benefits
+
+• Enhances logical thinking and deduction skills
+
+• Fun way to practice math
+
+• Useful in computer science and cryptography
+
+Summary
+
+• Cryptarithms are fun and educational puzzles.
+
+• They combine logic and arithmetic.
+
+• Practice helps develop problem-solving skills.
+
+Questions & Discussion
+
+• Any questions?
+
+• Want to try more puzzles together?

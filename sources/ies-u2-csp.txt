@@ -1,0 +1,93 @@
+SOURCE: CSP.pptx | https://drive.google.com/file/d/18XVPYOU1fUiFg4pE14_NjYxS5uEkyZjW/view?usp=drivesdk
+
+# index.html
+
+CSP
+
+CSP
+
+CONSTRAINT SATISFCATION PROBLEM
+
+CSP
+
+CONSTRAINT = LIMITATION/CONDITION
+
+CSP= PROBLEM THAT REQUIRES ITS SOLUTION WITHIN SOME CONSTRAINTS
+
+Popular problems CSP
+
+1\. CRYPTARITHMETIC
+
+2\. N-QUEEN
+
+3\. MAP COLOURING
+
+4\. SUDOKO
+
+CSP
+
+A Constraint Satisfaction Problem is a mathematical problem where the objective is to assign values to variables such that all the constraints are satisfied. Many AI applications use CSPs to solve decision-making problems. Common applications of CSPs include:
+
+Scheduling: It assigns resources like employees or equipment while respecting time and availability constraints.
+
+Planning: Organize tasks with specific deadlines or sequences.
+
+Resource Allocation: Distributing resources efficiently without overuse
+
+CSP
+
+Components
+
+1\. Variables: Things we need to find values for. For example, in a Sudoku puzzle each empty cell is a variable that needs a number.
+
+2\. Domains: The set of possible values that a variable can have. In Sudoku the domain for each cell is the numbers 1 to 9.
+
+3\. Constraints: The rules that restrict how variables can be assigned values. There are different types of constraints:
+
+Unary: Apply to a single variable like "this cell cannot be 5".
+
+Binary: Involve two variables like "these two cells cannot have the same number".
+
+Higher-order: Involve three or more variables like "each row in Sudoku must have all numbers from 1 to 9 without repetition".
+
+Types
+
+CSPs can be classified based on the number and importance of their constraints:
+
+Binary CSPs: Each constraint involves only two variables. Like in a scheduling problem the constraint could specify that task A must be completed before task B.
+
+Non-Binary CSPs: Involve more than two variables. For instance in a seating arrangement problem a constraint could state that three people cannot sit next to each other.
+
+Hard and Soft Constraints: Hard constraints must be strictly satisfied while soft constraints can be violated but at a certain cost. This is often used in real-world applications where not all constraints are equally important.
+
+Representation
+
+A constraint can be represented using a scope and a relation:
+
+Scope: The variables involved in the constraint.
+
+Relation: The valid combinations of values for those variables.
+
+Example: For two variables V1 and V2, a constraint such as V1≠V2
+
+V1=V2 means that the two variables cannot have the same value.
+
+Applications
+
+Scheduling: Assigning employees, rooms or resources while satisfying time and availability constraints.
+
+Puzzle Solving: Solving Sudoku, crosswords and N-Queens by representing puzzle elements as variables and constraints.
+
+Configuration: Selecting compatible components for products or systems, such as computer configurations.
+
+Robotics and Planning: Planning robot movements and tasks while avoiding obstacles and satisfying operational constraints.
+
+Natural Language Processing: Applying linguistic constraints to tasks such as sentence parsing and grammatical analysis.
+
+Scalability: Large numbers of variables and constraints can create a very large search space.
+
+Dynamic Constraints: Real-world problems may change over time, requiring the solution to be updated.
+
+No Feasible Solution: Strict or conflicting constraints may make it impossible to find a valid assignment.
+
+Challenges

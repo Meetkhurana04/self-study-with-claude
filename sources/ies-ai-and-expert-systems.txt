@@ -1,0 +1,1971 @@
+SOURCE: AI & EXPERT SYSTEMS.pdf | https://drive.google.com/file/d/1IVgd0CHjoM6aj23E-15Tt_zJsuQYm_br/view?usp=drivesdk
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS
+
+By
+
+Dr. S. Rethinavalli, Ms.V.Manibabu, Ms. Viji Parthasarathy
+
+Ryan Publishers
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+ISBN : 978-93-341-5454-2
+
+Publisher : Ryan Publishers
+
+15, Sivan Koil 1st Street, Banker’s colony Extension, Kumaran Nagar, Trichy - 620017, Tamil Nadu, India. Website: www.ryanpublishers.co.in Email: editor@ryanpublishers.co.in Ph: +91 6374561101
+
+Price: Rs. 120\\-
+
+Copyright © 2024 by Ryan Publishers
+
+No part of this book shall be reproduced or transmitted in any form or by any means (electronic or mechanical including photocopy, recording, or any information storage or retrieval system) without the permission in writing of the publisher.
+
+ii
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+ABOUT THE AUTHOR
+
+Dr.S.Rethinavalli M.C.A., M.Phil.,Ph.D., Academic Director
+
+iii Dr. S. Rethinavalli, with over 24 years of teaching experience and 10 years in research, serves as the Academic Director of the MCA Department at Shrimati Indira Gandhi College. She has guided mor than 10 research students, published 16 papers in esteemed journals, and obtained six patents. Her excellence in research earned her the Best Researcher Award in 2024. As a member of the Board of Studies for PG Computer Science at Bharathidasan University. she is committed to academic leadership and student development. Dr. Rethinavalli continues to inspire and guide the next generation of computer science professionals with her passion for research, innovation, and excellence in education.
+
+Ms.V.Manibabu M.Sc(Maths).,M.Phil., PGDCA.,MCA.,M.Phi l(CS).,Ph.D(doing) Assistant Professor
+
+Ms.V.Manibabu is a seasoned educator and researcher with 23 years of distinguished service in the field of Computer Sciences. Currently, serving as a faculty member at Shrimati Indira Gandhi college Trichy, a renowned private institution, Ms.V.Manibabu has consistently demonstrated exceptional teaching and mentoring skills, guiding numerous students to achieve academic excellence. A distinguished academic, Ms.V.Manibabu is pursuing Ph.D. in Computer Science, currently in the second year. With an impressive research portfolio, Ms.V.Manibabu has presented and published numerous papers in esteemed conferences, showcasing expertise in cutting-edge technologies.Throughout their illustrious career, Ms.V.Manibabu has effectively handled various
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+papers, producing outstanding results and earning recognition for innovative teaching methodologies. This book, tailored to student syllabi, embodies Ms.V.Manibabu's rich experience and passion for empowering the next generation of computer science professionals.
+
+Ms.Vijiparthasarsathy M.Sc(IT).,M.Phil.,MCA Assistant Professor
+
+iv Ms. Viji Parthasarathy is a dedicated Assistant Professor with extensive experience in the Department of Computer Applications at Shrimati Indira Gandhi College. She has actively participated in professional development through various orientation and faculty programs, presented more than five papers at international conferences, and published research articles on current advancements in her field. Currently, she is pursuing a Ph.D. in Computer Science. Recognized for her expertise, Ms. Viji Parthasarathy has received several honors, including the Best Teacher and Best Women Faculty awards, and she was a top 100 finalist in the Global Best Teachers Awards for the 2024–2025 cycle. She holds six AI-based patents from India and the UK, has completed certificate courses in advanced technologies, and has authored books on Java, Python, and Artificial Intelligence & Machine Learning.
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Introduction
+
+Artificial Intelligence (AI) has emerged as one of the most transformative forces of our time, reshaping industries, enhancing productivity, and redefining the ways we interact with technology. From virtual assistants and self-driving cars to sophisticated recommendation systems, AI is integrated into many aspects of our daily lives. Its potential to analyze vast amounts of data, learn from experience, and make decisions autonomously positions it as a cornerstone of modern innovation.
+
+Expert Systems, a subset of AI, have played a crucial role in this evolution. These systems emulate the decision-making abilities of a human expert, utilizing knowledge bases and inference engines to solve complex problems across various fields. They have been instrumental in sectors like healthcare, finance, and engineering, where they assist professionals in making informed decisions based on data-driven insights.
+
+This book aims to provide a thorough exploration of both AI and Expert Systems, grounded in the curriculum of BDU. It covers fundamental concepts, algorithms, and methodologies, while also addressing practical applications and challenges faced in the field.
+
+Throughout this text, you will find:
+
+Foundational Concepts: An introduction to AI, its history, and key components, laying the groundwork for deeper exploration.
+
+Core Technologies: Detailed discussions on machine learning, natural language processing, computer vision, and more, explaining how these technologies drive AI application
+
+v
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Expert Systems: Insights into the architecture and functionality of expert systems, including knowledge representation, reasoning, and learning mechanism
+
+Real-World Applications: Case studies and examples that illustrate how AI and expert systems are being used to solve real-world problems, demonstrating their impact across various sectors.
+
+Ethical Considerations: A critical examination of the ethical implications and societal impacts of AI, encouraging readers to think critically about the technology they are engaging with.
+
+This book is designed for students, educators, and professionals seeking a comprehensive understanding of AI and Expert Systems. Whether you are new to the field or looking to deepen your knowledge, we hope this text serves as a valuable resource on your journey through the fascinating world of artificial intelligence.
+
+vi
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+PREFACE
+
+In the rapidly evolving landscape of technology, the significance of Artificial Intelligence (AI) and Expert Systems cannot be overstated. This book is crafted with the intent to provide a comprehensive and accessible resource for students, educators, and professionals who are keen to explore the principles, applications, and future of these transformative fields.
+
+Rooted in the syllabus of BDU, this book is designed to bridge theoretical concepts with practical implementations. It addresses foundational topics such as machine learning, natural language processing, and the architecture of expert systems, while also delving into advanced applications across various domains, including healthcare, finance, and robotics.
+
+We recognize that AI is not merely a collection of algorithms and data; it is a field that blends creativity and analytical thinking. Therefore, this book emphasizes not only the technical skills necessary for developing AI solutions but also the ethical considerations and societal impacts that come with them.
+
+Our aim is to foster a deep understanding of AI and expert systems, equipping readers with the knowledge and tools to innovate and contribute meaningfully to this exciting field. Each chapter is structured to build upon the last, encouraging a step-by-step progression through complex topics, accompanied by real-world examples and hands-on exercises.
+
+vii
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+We hope this book serves as a valuable guide on your journey through the world of Artificial Intelligence and Expert Systems, inspiring you to push boundaries and explore the limitless possibilities of technology.
+
+Happy learning
+
+Authors Dr.S.Rethinavalli, Ms.V.Manibabu Ms.Viji Parthasarathy Department of Computer Applications Shrimati Indira Gandhi College ,Trichy
+
+viii
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+AI SYLLABUS
+
+UNIT-I Problems and search-searching strategies-uninformed search-breadth first search,depth first search,uniform cost search,depth limited search,iterractive deepening search,bidirectional search-informed search-best first search-greedy best-first search,A\*search-constraint satisfaction problem,local searching strategies.
+
+UNIT-II
+
+Reasoning- Symbolic Reasoning under uncertainity- statistical Reasoning -week slot and filler structure - semantic nets- Frames, strong slot and Filler structure - conceptual dependency –scripts- cyc
+
+UNIT-III
+
+Knowledge Representation- knowledge representation issue- using predicate logic- representing knowledge using rules, syntatic- semantic of Representation, logic and slot filler- Game playing Minimal search,- Alpha Beta cuttoff- iterative Deepening planning- component of planning system - Goal stack planning.
+
+UNIT IV
+
+NP (Natural language processing)- Syntatic processes, semantic analysis -parallel and distributed AI psychological modelling ,parallelism and distributed in reasoning system ,learning connectionist model- hopefield networks, neural networks.
+
+UNIT V
+
+Expert system, common sense -Qualitative physics, common sense ontologist, Memory organization, expert system, expert system cell explanation.
+
+ix
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+CONTENT
+
+S.No UNIT Pg.No
+
+1 Unit - I 1
+
+2 Unit - II 26
+
+3 Unit - III 37
+
+4 Unit - IV 90
+
+5 Unit - V 112
+
+x
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+UNIT 1
+
+Problem:
+
+A problem is a particular task or challenge that calls for decision- making or solution-finding. In artificial intelligence, an issue is simply a task that needs to be completed; these tasks can be anything from straightforward math problems to intricate decision-making situations. Artificial intelligence encompasses various jobs and challenges, from basic math operations to sophisticated ones like picture recognition, natural language processing, game play, and optimization. Every problem has a goal state that must be attained, a defined set of initial states, and potential actions or moves.
+
+Search Algorithms in Artificial Intelligence:
+
+Introduction:
+
+Search algorithms in AI are the algorithms that are created to aid the searchers in getting the right solution. The search issue contains search space, first start and end point. Now by performing simulation of scenarios and alternatives, searching algorithms help AI agents find the optimal state for the task.
+
+Logic used in algorithms processes the initial state and tries to get the expected state as the solution. Because of this, AI machines and applications just functioning using search engines and solutions that come from these algorithms can only be as effective as the algorithms.
+
+AI agents can make the AI interfaces usable without any software literacy. The agents that carry out such activities do so with the aim of reaching an end goal and develop action plans that in the end will bring the mission to an end. Completion of the action is gained after the steps of these different actions. The AI-agents finds the best way through the process by evaluating all the alternatives which are present. Search systems are a common task in artificial intelligence by which you are going to find the optimum solution for the AI agents.
+
+1
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Problem-solving agents:
+
+In Artificial Intelligence, Search techniques are universal problem- solving methods. Rational agents or Problem-solving agents in AI mostly used these search strategies or algorithms to solve a specific problem and provide the best result. Problem-solving agents are the goal-based agents and use atomic representation. In this topic, we will learn various problem-solving search algorithms.
+
+Search Algorithm Terminologies:
+
+• Search: Searching is a step by step procedure to solve a search-problem in a given search space. A search problem can have three main factors:
+
+1\. Search Space: Search space represents a set of
+
+possible solutions, which a system may have.
+
+2\. Start State: It is a state from where agent begins the
+
+search.
+
+3\. Goal test: It is a function which observe the current state and returns whether the goal state is achieved or not.
+
+• Search tree: A tree representation of search problem is called Search tree. The root of the search tree is the root node which is corresponding to the initial state.
+
+• Actions: It gives the description of all the available actions to the agent.
+
+• Transition model: A description of what each action do, can be represented as a transition model.
+
+• Path Cost: It is a function which assigns a numeric cost to each path.
+
+• Path Cost: It is a function which assigns a numeric cost to
+
+2
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+each path.
+
+• Solution: It is an action sequence which leads from the start node to the goal node.
+
+• Optimal Solution: If a solution has the lowest cost among all solutions. Properties of Search Algorithms:
+
+• Following are the four essential properties of search algorithms to compare the efficiency of these algorithms:
+
+Completeness: A search algorithm is said to be complete if it guarantees to return a solution if at least any solution exists for any random input.
+
+Optimality: If a solution found for an algorithm is guaranteed to be the best solution (lowest path cost) among all other solutions, then such a solution for is said to be an optimal solution.
+
+Time Complexity: Time complexity is a measure of time for an algorithm to complete its task.
+
+Space Complexity: It is the maximum storage space required at any point during the search, as the complexity of the problem.
+
+Types of search algorithms:
+
+3
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Uninformed/Blind Search:
+
+The uninformed search does not contain any domain knowledge such as closeness, the location of the goal. It operates in a brute-force way as it only includes information about how to traverse the tree and how to identify leaf and goal nodes. Uninformed search applies a way in which search tree is searched without any information about the search space like initial state operators and test for the goal, so it is also called blind search. It examines each node of the tree until it achieves the goal node.
+
+It can be divided into six main types:
+
+• Breadth-first search
+
+• Uniform cost search
+
+• Depth-first search
+
+• Depth limited search
+
+• Iterative deepening depth-first search
+
+• Bidirectional Search Informed Search
+
+Informed search algorithms use domain knowledge. In an informed search, problem information is available which can guide the search. Informed search strategies can find a solution more efficiently than an uninformed search strategy. Informed search is also called a Heuristic search.
+
+A heuristic is a way which might not always be guaranteed for best solutions but guaranteed to find a good solution in reasonable time.
+
+Informed search can solve much complex problem which could not be solved in another way.
+
+An example of informed search algorithms is a traveling salesman problem:
+
+• Greedy Search
+
+4
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+• A\* Search
+
+1\. Breadth-first Search:
+
+• Breadth-first search is the most common search strategy for traversing a tree or graph. This algorithm searches breadthwise in a tree or graph, so it is called breadth-first search.
+
+• BFS algorithm starts searching from the root node of the tree and expands all successor node at the current level before moving to nodes of next level.
+
+• The breadth-first search algorithm is an example of a general-graph search algorithm.
+
+• Breadth-first search implemented using FIFO queue data structure.
+
+Advantages:
+
+• BFS will provide a solution if any solution exists.
+
+• If there are more than one solutions for a given problem, then BFS will provide the minimal solution which requires the least number of steps.
+
+• It also helps in finding the shortest path in goal state, since it needs all nodes at the same hierarchical level before making a move to nodes at lower levels.
+
+• It is also very easy to comprehend with the help of this we can assign the higher rank among path types.
+
+Disadvantages:
+
+Advertisement
+
+• It requires lots of memory since each level of the tree must be saved into memory to expand the next level.
+
+• BFS needs lots of time if the solution is far away from the root node.
+
+5
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+• It can be very inefficient approach for searching through deeply layered spaces, as it needs to thoroughly explore all nodes at each level before moving on to the next.
+
+Example:
+
+In the below tree structure, we have shown the traversing of the tree using BFS algorithm from the root node S to goal node K. BFS search algorithm traverse in layers, so it will follow the path which is shown by the dotted arrow, and the traversed path will be:
+
+1\. S---\> A---\>B----\>C---\>D----\>G---\>H---\>E----\>F----\>I \>K
+
+Time Complexity: Time Complexity of BFS algorithm can be obtained by the number of nodes traversed in BFS until the shallowest Node. Where the d= depth of shallowest solution and b is a node at every state.
+
+T (b) = 1+b2+b3+ + bd= O (bd)
+
+Space Complexity: Space complexity of BFS algorithm is given by the Memory size of frontier which is O(bd).
+
+Completeness: BFS is complete, which means if the shallowest goal node is at some finite depth, then BFS will find a solution.
+
+6
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Optimality: BFS is optimal if path cost is a non-decreasing function of the depth of the node.
+
+2\. Depth-first Search
+
+• Depth-first search isa recursive algorithm for traversing a tree or graph data structure.
+
+• It is called the depth-first search because it starts from the root node and follows each path to its greatest depth node before moving to the next path.
+
+• DFS uses a stack data structure for its implementation.
+
+• The process of the DFS algorithm is similar to the BFS algorithm.
+
+Note: Backtracking is an algorithm technique for finding all possible solutions using recursion.
+
+Advantage:
+
+• DFS requires very less memory as it only needs to store a stack of the nodes on the path from root node to the current node.
+
+• It takes less time to reach to the goal node than BFS algorithm (if it traverses in the right path).
+
+• With the help of this we can stores the route which is being tracked in memory to save time as it only needs to keep one at a particular time.
+
+Disadvantage:
+
+• There is the possibility that many states keep re-occurring, and there is no guarantee of finding the solution.
+
+• DFS algorithm goes for deep down searching and sometime it may go to the infinite loop.
+
+• The depth-first search (DFS) algorithm does not always find the shortest path to a solution.
+
+7
+
+Example:
+
+In the below search tree, we have shown the flow of depth-first search, and it will follow the order as:
+
+Root node---\>Left node------------------- \> right node.
+
+It will start searching from root node S, and traverse A, then B, then D and E, after traversing E, it will backtrack the tree as E has no other successor and still goal node is not found. After backtracking it will traverse node C and then G, and here it will terminate as it found goal node.
+
+Completeness: DFS search algorithm is complete within finite state space as it will expand every node within a limited search tree.
+
+Time Complexity: Time complexity of DFS will be equivalent to the node traversed by the algorithm. It is given by:
+
+T(n)= 1+ n2+ n3 + + nm=O(nm)
+
+Where, m= maximum depth of any node and this can be much larger than d (Shallowest solution depth)
+
+Space Complexity: DFS algorithm needs to store only single path
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+8
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+from the root node, hence space complexity of DFS is equivalent to the size of the fringe set, which is O(bm).
+
+Optimal: DFS search algorithm is non-optimal, as it may generate a large number of steps or high cost to reach to the goal node.
+
+3\. Depth-Limited Search Algorithm:
+
+A depth-limited search algorithm is similar to depth-first search with a predetermined limit. Depth-limited search can solve the drawback of the infinite path in the Depth-first search. In this algorithm, the node at the depth limit will treat as it has no successor nodes further.
+
+Depth-limited search can be terminated with two Conditions of failure:
+
+• Standard failure value: It indicates that problem does not have any solution.
+
+• Cutoff failure value: It defines no solution for the problem within a given depth limit.
+
+Advantages:
+
+• Depth-Limited Search will restrict the search depth of the tree, thus, the algorithm will require fewer memory resources than the straight BFS (Breadth-First Search) and IDDFS (Iterative Deepening Depth-First Search). After all, this implies automatic selection of more segments of the search space and the consequent why consumption of the resources. Due to the depth restriction, DLS omits a predicament of holding the entire search tree within memory which contemplatively leaves room for a more memory-efficient vice for solving a particular kind of problems.
+
+• When there is a leaf node depth which is as large as the highest level allowed, do not describe its children, and then discard it from the stack.
+
+• Depth-Limited Search does not explain the infinite loops
+
+9
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+which can arise in classical when there are cycles in graph of cities.
+
+Disadvantages:
+
+• Depth-limited search also has a disadvantage of incompleteness.
+
+• It may not be optimal if the problem has more than one solution.
+
+• The effectiveness of the Depth-Limited Search (DLS) algorithm is largely dependent on the depth limit specified. If the depth limit is set too low, the algorithm may fail to find the solution altogether.
+
+Example:
+
+Completeness: DLS search algorithm is complete if the solution is above the depth-limit.
+
+10
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Time Complexity: Time complexity of DLS algorithm is O(bℓ) where b is the branching factor of the search tree, and l is the depth limit.
+
+Space Complexity: Space complexity of DLS algorithm is O(b×ℓ) where b is the branching factor of the search tree, and l is the depth limit.
+
+Optimal: Depth-limited search can be viewed as a special case of DFS, and it is also not optimal even if ℓ\>d.
+
+Uniform-cost Search Algorithm:
+
+Uniform-cost search is a searching algorithm used for traversing a weighted tree or graph. This algorithm comes into play when a different cost is available for each edge. The primary goal of the uniform-cost search is to find a path to the goal node which has the lowest cumulative cost. Uniform-cost search expands nodes according to their path costs form the root node. It can be used to solve any graph/tree where the optimal cost is in demand. A uniform-cost search algorithm is implemented by the priority queue. It gives maximum priority to the lowest cumulative cost. Uniform cost search is equivalent to BFS algorithm if the path cost of all edges is the same.
+
+Advantages:
+
+• Uniform cost search is optimal because at every state the path with the least cost is chosen.
+
+• It is an efficient when the edge weights are small, as it explores the paths in an order that ensures that the shortest path is found early.
+
+• It's a fundamental search method that is not overly complex, making it accessible for many users.
+
+• It is a type of comprehensive algorithm that will find a solution if one exists. This means the algorithm is complete, ensuring it can locate a solution whenever a viable one is available. The algorithm covers all the necessary steps to
+
+11
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+arrive at a resolution.
+
+Disadvantages:
+
+• It does not care about the number of steps involve in searching and only concerned about path cost. Due to which this algorithm may be stuck in an infinite loop.
+
+• When in operation, UCS shall know all the edge weights to start off the search.
+
+• This search holds constant the list of the nodes that it has already discovered in a priority queue. Such is a much weightier thing if you have a large graph. Algorithm allocates the memory by storing the path sequence of prioritizes, which can be memory intensive as the graph gets larger.With the help of Uniform cost search we can end up with the problem if the graph has edge's cycles with smaller cost than that of the shortest path.
+
+• The Uniform cost search will keep deploying priority queue so that the paths explored can be stored in any case as the graph size can be even bigger that can eventually result in too much memory being used.
+
+Example:
+
+12
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Completeness:
+
+Uniform-cost search is complete, such as if there is a solution, UCS will find it.
+
+Time Complexity:
+
+Let C\* is Cost of the optimal solution, and ε is each step to get closer to the goal node. Then the number of steps is = C\*/ε+1. Here we have taken +1, as we start from state 0 and end to C\*/ε.
+
+Hence, the worst-case time complexity of Uniform-cost search isO(b1 + \[C\*/ε\])/.
+
+Space Complexity:
+
+The same logic is for space complexity so, the worst-case space complexity of Uniform-cost search is O(b1 + \[C\*/ε\]).
+
+Optimal:
+
+Uniform-cost search is always optimal as it only selects a path with the lowest path cost.
+
+4\. Iterative deepeningdepth-first Search:
+
+The iterative deepening algorithm is a combination of DFS and BFS algorithms. This search algorithm finds out the best depth limit and does it by gradually increasing the limit until a goal is found.
+
+This algorithm performs depth-first search up to a certain "depth limit", and it keeps increasing the depth limit after each iteration until the goal node is found.
+
+This Search algorithm combines the benefits of Breadth-first search's fast search and depth-first search's memory efficiency.
+
+The iterative search algorithm is useful uninformed search when search space is large, and depth of goal node is unknown.
+
+13
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Here are the steps for Iterative deepening depth first search algorithm:
+
+• Set the depth limit to 0.
+
+• Perform DFS to the depth limit.
+
+• If the goal state is found, return it.
+
+• If the goal state is not found and the maximum depth has not been reached, increment the depth limit and repeat steps 2-4.
+
+• If the goal state is not found and the maximum depth has been reached, terminate the search and return failure.
+
+Advantages:
+
+• It combines the benefits of BFS and DFS search algorithm in terms of fast search and memory efficiency.
+
+• It is a type of straightforward which is used to put into practice since it builds upon the conventional depth-first search algorithm.
+
+• It is a type ofsearch algorithm which provides guarantees to find the optimal solution, as long as the cost of each edge in the search space is the same.
+
+• It is a type ofcomplete algorithm, and the meaning of this is it will always find a solution if one exists.
+
+• The Iterative Deepening Depth-First Search (IDDFS) algorithm uses less memory compared to Breadth-First Search (BFS) because it only stores the current path in memory, rather than the entire search tree.
+
+Disadvantages:
+
+• The main drawback of IDDFS is that it repeats all the work of the previous phase.
+
+14
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Example:
+
+Following tree structure is showing the iterative deepening depth-first search. IDDFS algorithm performs various iterations until it does not find the goal node. The iteration performed by the algorithm is given as:
+
+1st Iteration--\> A 2nd Iteration-----\> A, B, C 3rd Iteration--\>A, B, D, E, C, G 4th Iteration--\>A D, I, H, E, C, G
+
+In the fourth iteration, the algorithm will find the goal node.
+
+Completeness:
+
+This algorithm is complete is if the branching factor is finite.
+
+Time Complexity:
+
+Let's suppose b is the branching factor and depth is d then the worst- case time complexity is O(bd).
+
+15
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Space Complexity:
+
+The space complexity of IDDFS will be O(bd). Optimal:
+
+IDDFS algorithm is optimal if path cost is a non- decreasing function of the depth of the node.
+
+5\. Bidirectional Search Algorithm:
+
+Bidirectional search algorithm runs two simultaneous searches, one form initial state called as forward-search and other from goal node called as backward-search, to find the goal node. Bidirectional search replaces one single search graph with two small subgraphs in which one starts the search from an initial vertex and other starts from goal vertex. The search stops when these two graphs intersect each other.
+
+Bidirectional search can use search techniques such as BFS, DFS, DLS, etc.
+
+Advantages:
+
+• Bidirectional search is fast.
+
+• Bidirectional search requires less memory
+
+• The graph can be extremely helpful when it is very large in size and there is no way to make it smaller. In such cases, using this tool becomes particularly useful.
+
+• The cost of expanding nodes can be high in certain cases. In such scenarios, using this approach can help reduce the number of nodes that need to be expanded.
+
+Disadvantages:
+
+• Implementation of the bidirectional search tree is difficult.
+
+• In bidirectional search, one should know the goal state in advance.
+
+• Finding an efficient way to check if a match exists between
+
+16
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+search trees can be tricky, which can increase the time it takes to complete the task.
+
+Example:
+
+In the below search tree, bidirectional search algorithm is applied. This algorithm divides one graph/tree into two sub-graphs. It starts traversing from node 1 in the forward direction and starts from goal node 16 in the backward direction.
+
+The algorithm terminates at node 9 where two searches meet.
+
+Completeness: Bidirectional Search is complete if we use BFS in both searches.
+
+Time Complexity: Time complexity of bidirectional search using BFS is O(bd). Space Complexity: Space complexity of bidirectional search is O(bd).
+
+Optimal: Bidirectional search is Optimal.
+
+Greedy Algorithm
+
+A greedy algorithm is a problem-solving technique that makes the
+
+17
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+best local choice at each step in the hope of finding the global optimum solution. It prioritizes immediate benefits over long-term consequences, making decisions based on the current situation without considering future implications. While this approach can be efficient and straightforward, it doesn‘t guarantee the best overall outcome for all problems.
+
+However, it‘s important to note that not all problems are suitable for greedy algorithms. They work best when the problem exhibits the following properties:
+
+• Greedy Choice Property: The optimal solution can be constructed by making the best local choice at each step.
+
+• Optimal Substructure: The optimal solution to the problem contains the optimal solutions to its subproblems.
+
+Characteristics of Greedy Algorithm
+
+Here are the characteristics of a greedy algorithm:
+
+• Greedy algorithms are simple and easy to implement.
+
+• They are efficient in terms of time complexity, often providing quick solutions.
+
+• Greedy algorithms are used for optimization problems where a locally optimal choice leads to a globally optimal solution.
+
+• These algorithms do not reconsider previous choices, as they make decisions based on current information without looking ahead.
+
+• Greedy algorithms are suitable for problems for optimal substructure.
+
+A\*Search:
+
+A\* Search is an informed best-first search algorithm that efficiently determines the lowest cost path between any two nodes in a directed weighted graph with non-negative edge weights. This algorithm is a
+
+18
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+variant of Dijkstra‘s algorithm. A slight difference arises from the fact that an evaluation function is used to determine which node to explore next.
+
+Evaluation Function
+
+The evaluation function, f(x), for the A\* search algorithm is the following: f(x) = g(x) + h(x)
+
+Where g(x) represents the cost to get to node x and h(x) represents the estimated cost to arrive at the goal node from node x.
+
+For the algorithm to generate the correct result, the evaluation function must be admissible, meaning that it never overestimates the cost to arrive at the goal node.
+
+The A\* Algorithm:
+
+The A\* algorithm is implemented in a similar way to Dijkstra‘s algorithm. Given a weighted graph with non-negative edge weights, to find the lowest-cost path from a start node S to a goal node G, two lists are used:
+
+• An open list, implemented as a priority queue, which stores the next nodes to be explored. Because this is a priority queue, the most promising candidate node (the one with the lowest value from the evaluation function) is always at the top. Initially, the only node in this list is the start node S.
+
+• A closed list which stores the nodes that have already been evaluated. When a node is in the closed list, it means that the lowest-cost path to that node has been found.
+
+To find the lowest cost path, a search tree is constructed in the following way:
+
+1\. Initialize a tree with the root node being the start node S. 2. Remove the top node from the open list for exploration. 3. Add the current node to the closed list.
+
+19
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+4\. Add all nodes that have an incoming edge from the current
+
+node as child nodes in the tree. 5. Update the lowest cost to reach the child node
+
+current\_lowest\_cost = min(current\_lowest\_cost, parent\_node\_cost + edge\_weight)
+
+All nodes except for the start node start with a lowest cost of infinity. The start node has an initial lowest cost of 0.
+
+The algorithm concludes when the goal node G is removed from the open list and explored, indicating that a shortest path has been found. The shortest path is the path from the start node S to the goal node G in the tree.
+
+Note: The algorithm ends when the goal node G has been explored, NOT when it is added to the open list.
+
+Example
+
+Consider the following example of trying to find the shortest path from S to G
+
+20
+
+Each edge has an associated weight, and each node has a heuristic cost (in parentheses).
+
+An open list is maintained in which the node S is the only node in the list. The search tree can now be constructed. Exploring S:
+
+A is the current most promising path, so it is explored next:
+
+Exploring D:
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+21
+
+Exploring F:
+
+Notice that the goal node G has been found. However, it hasn‘t been explored, so the algorithm continues because there may be a shorter path to G. The node B has two entries in the open list: one at a cost of 16 (child of S) and one at a cost of 18 (child of A). The one with the lowest cost is explored next:
+
+Exploring C:
+
+The next node in the open list is again B. However, because B has already been explored, meaning the shortest path to B has been found, it is not explored again, and the algorithm continues to the next candidate.
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+22
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+The next node to be explored is the goal node G, meaning the shortest path to G has been found\! The path is constructed by tracing the graph backwards from G to S:
+
+Constraint Satisfaction Problem (CSP):
+
+A Constraint Satisfaction Problem is a mathematical problem where the solution must meet a number of constraints. In a CSP, the objective is to assign values to variables such that all the constraints are satisfied. CSPs are used extensively in artificial intelligence for decision-making problems where resources must be managed or arranged within strict guidelines.
+
+Common applications of CSPs include:
+
+• Scheduling: Assigning resources like employees or equipment while respecting time and availability constraints.
+
+• Planning: Organizing tasks with specific deadlines or sequences.
+
+• Resource Allocation: Distributing resources efficiently without overuse.
+
+23
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Components of Constraint Satisfaction Problems
+
+CSPs are composed of three key elements:
+
+1\. Variables: The things that need to be determined are variables. Variables in a CSP are the objects that must have values assigned to them in order to satisfy a particular set of constraints. Boolean, integer, and categorical variables are just a few examples of the various types of variables, for instance, could stand in for the many puzzle cells that need to be filled with numbers in a sudoku puzzle.
+
+2\. Domains: The range of potential values that a variable can have is represented by domains. Depending on the issue, a domain may be finite or limitless. For instance, in Sudoku, the set of numbers from 1 to 9 can serve as the domain of a variable representing a problem cell.
+
+3\. Constraints: The guidelines that control how variables relate to one another are known as constraints. Constraints in a CSP define the ranges of possible values for variables. Unary constraints, binary constraints, and higher-order constraints are only a few examples of the various sorts of constraints. For instance, in a sudoku problem, the restrictions might be that each row, column, and 3×3 box can only have one instance of each number from 1 to 9.
+
+Types of Constraint Satisfaction Problems
+
+CSPs can be classified into different types based on their constraints and problem characteristics:
+
+1\. Binary CSPs: In these problems, each constraint involves only two variables. For example, in a scheduling problem, the constraint could specify that task A must be completed before task B.
+
+2\. Non-Binary CSPs: These problems have constraints that involve more than two variables. For instance, in a seating arrangement problem, a constraint could state that three people cannot sit next to each other.
+
+24
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+3\. Hard and Soft Constraints: Hard constraints must be strictly satisfied, while soft constraints can be violated, but at a certain cost. This distinction is often used in real-world applications where not all constraints are equally important.
+
+Representation of Constraint Satisfaction Problems (CSP)
+
+In Constraint Satisfaction Problems (CSP), the solution process involves the interaction of variables, domains, and constraints. Below is a structured representation of how CSP is formulated:
+
+1\. Finite Set of Variables (V1,V2,…,Vn) (V1,V2,…,Vn): The problem consists of a set of variables, each of which needs to be assigned a value that satisfies the given constraints.
+
+2\. Non-Empty Domain for Each Variable (D1,D2,…,Dn) (D1,D2,…,Dn): Each variable has a domain—a set of possible values that it can take. For example, in a Sudoku puzzle, the domain could be the numbers 1 to 9 for each cell.
+
+3\. Finite Set of Constraints (C1,C2,…,Cm)(C1,C2,…,Cm): Constraints restrict the possible values that variables can take. Each constraint defines a rule or relationship between variables.
+
+4\. Constraint Representation: Each constraint CiCi is represented as a pair \<scope, relation\>, where:
+
+• Scope: The set of variables involved in the constraint.
+
+• Relation: A list of valid combinations of variable values that satisfy the constraint.
+
+25
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+UNIT II
+
+REASONING:
+
+• The reasoning is the mental process of deriving logical conclusion and making predication from available knowledge, facts, beliefs.
+
+• Reasoning is a way to infer facts from existing data. It is a general process of thinking rationally, to find valid conclusions.
+
+• In AI, the reasoning is essential s0 that the machine can also think rationally as a human brain, and can perform like a human.
+
+Types of Reasoning:
+
+• Deductive reasoning
+
+• Inductive reasoning
+
+• Abductive reasoning
+
+• Common sense reasoning
+
+• Monotonic reasoning
+
+• Non-monotonic reasoning
+
+1\. Deductive reasoning: Deductive reasoning is deducing new. information from logically related known information. It is the form of valid reasoning which means the argument's conclusion must be true when the premises are true.
+
+In deductive reasoning, the truth of the premises guarantees the truth of the Conclusion.
+
+Example:
+
+Premise-1: All the human eats veggies Premise-2: Suresh is human Conclusion: Suresh eats veggies
+
+26
+
+General process of deductive reasoning:
+
+2\. Inductive reasoning: Inductive reasoning is a form of reasoning to arrive at a conclusion using limited sets of facts by the process of generalization. Series facts It starts with the series of or data and reaches to a general statement or conclusion.
+
+Inductive reasoning is a type of propositional logic, which is also known as cause- effect reasoning or bottom-up reasoning.
+
+In inductive reasoning, premises provide Probable supports to the conclusion, so the truth of Premises does not guarantee the truth of the conclusion.
+
+Eg: premise: All of the pigeons we have seen in the zoo are white conclusion: Therefore, we can expect all the Pigeons to be white
+
+General process of Inductive reasoning:
+
+3\. Abductive reasoning: Abductive reasoning is a form of logical reasoning which starts with single or multiple observations then seeks to find the most likely explanation or conclusion for the observation. Example:
+
+Implication: Cricket ground is wet if it is raining Axiom: Cricket ground is wet Conclusion. It is raining.
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+27
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+4\. Common Sense Reasoning: Common Sense reasoning is an informal form of reasoning, which can be gained through experiences.
+
+Common sense reasoning simulates the human ability to make presumptions about events which occurs on every day
+
+Example:
+
+• One person can be at one place at a time
+
+5\. Monotonic Reasoning: In this reasoning, once the conclusion is taken then it will remain the same even if we add some other information to existing information in our knowledge base. I not useful for the real-time system.
+
+In this, adding Knowledge does not decrease the set of prepositions that can be derived.
+
+It is used in conventional reasoning systems, and a logic-based system is monotonic.
+
+Example:
+
+• Earth revolves around the Sun
+
+• It is a true fact, & it cannot be changed even if we add another sentence in knowledge base like, "The moon revolves around the earth‖ or "Earth is not round‖, etc. 6. Non-monotonic Reasoning: In Non-monotonic reasoning some conclusions may be invalidated if we add some more information to our knowledge base.
+
+Non-monotonic reasoning deals with incomplete and uncertain models.
+
+Example:
+
+• Birds can fly.
+
+• Penguins cannot fly.
+
+28
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+• Pitty is a bird.
+
+We conclude pitty can fly. If we add one another sentence in to knowledge base "pitty is a penguin", which concludes "pitty cannot fly‖, so it invalidates the above conclusion.
+
+SYMBOLIC REASONING:
+
+• Symbol Artificial Intelligence (AI) is a subfield of AI that focuses on the processing and manipulation of Symbols or concepts, rather than numerical data.
+
+• Eg: If the patient reports having a fever, the system might use the following rule.
+
+• IF patient has a fever AND patient has a cough AND patient has difficulty breathing THEN patient may have pneumonia
+
+Uncertainty:
+
+• Knowledge representation with first-order logic and propositional logic is based on certainity, means we are sure about the predicates.
+
+• For eg A-\>B, which means if A is true then B is true, but what about the. Situation cohere we are not sure about whether A is true or not then we cannot express this statement, this situation comes under uncertainity.
+
+Causes of uncertainity:
+
+• Information occured from unreliable sources.
+
+• Experimental Errors.
+
+• Equipment fault.
+
+• Temperature Variation.
+
+• Climate change.
+
+29
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Probabilistic Reasoning:
+
+• Unpredictable outcomes
+
+• Predicates are too large to handle.
+
+• Unknown error occurs. There are two methods:
+
+• Bayes rule.
+
+• Bayesian statistics.
+
+1\. Bayes rule:
+
+It determines the probability of an event with uncertain knowledge.Value of P(B|A) with the knowledge of P(A|B)
+
+P(A) is called the prior probability. Probability of hypothesis before considering the evidence.
+
+P(B) is called marginal probability, pure Probability of an evidence.
+
+Example:
+
+A doctor is aware that disease meningitis causes a patient to have a stiff neck and it occurs 80% of the time. He & also aware of some more facts which are given as follows,
+
+The known probability that a patient has meningitis disease is 1/30,000. The known Probability that a patient has a stiff neck is 2%.
+
+P(a|b) = 0.8 P(b) = 1/30000 P(a) = 0.2 P(b|a) = P(a|b) P(b) / P(a)
+
+30
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+\= 0.8\[(1/30000)\] / 0.02
+
+\= 0.001333333
+
+Application of Bayes' theorem:
+
+• It is used to calculate the next step of the robot when the already executed step is given.
+
+• Bayes' theorem is helpful in weather forecasting.
+
+• It can solve the Monty Hall problem problem.
+
+2\. Bayesian Network:
+
+A Bayesian network is a probabilistic graphical model which represents a set of variables and their conditional dependencies using a directed acyclic graph. Bayesian Network consist of two parts:
+
+• Directed cyclic Graph.
+
+• Table of Conditional probabilities.
+
+Bayesian network graph is made up of nodes and arcs.
+
+• In above diagram A, B, C, D are random Variables represented by the nodes of the network graph.
+
+• Considering node B, which is connected with node A by a directed arrow, then node A is called the parent of Node B.
+
+• Node C is independent of node A.
+
+31
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+SLOT AND FILLER STRUCTURES:
+
+Slot and filler structures
+
+Weak slot and filler structures Strong slot and filler structures
+
+Conceptual dependency Weak slot and filler structures:
+
+"Knowledge-poor" or "weak" as very little importance is given to the specific knowledge the structure should contain.
+
+Attribute slot & its value – filler
+
+1\. Semantic Network: A Semantic Network (SN) is a simple notation scheme for logical knowledge representation.
+
+A SN consists of a concepts and relations between concepts. Representing a SN with a directed graph:
+
+• Vertices: denote concepts
+
+• Edges: represent relation between concepts.
+
+32
+
+Script s
+
+CYC
+
+The graphical depiction associated with a SN is significant reason for their popularity.
+
+Semantic networks can show natural relationships between objects/concepts. Uses of Semantic Net's:
+
+• Coding static World knowledge
+
+• Built-in fast inference method (inheritance)
+
+• Localization of information
+
+Example:
+
+2\. Frames: Frame is a collection of attributes called as slots and associated values that describe some entity in the world (filler)
+
+It contains information as attribute -value pairs, default values etc. Example: An example frame corresponding to the semantic net. (Tweety (SPECIES (VALUE bird)) (COLOUR (VALUE Yellow)) (ACTIVITY (VALUE fly))
+
+Strong slot and filler structures:
+
+• Conceptual Dependency
+
+• Scripts
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+33
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+• СYC
+
+Conceptual Dependency:
+
+• Conceptual Dependency originally developed to represent knowledge acquired from natural language input.
+
+• CD is collection of Symbols which are used to represent knowledge.
+
+• CD is a theory of how to represent the kind of natural about events that is usually Contained in natural language sentences.
+
+Various Primitives (Symbols) used in CD:
+
+• ATRANS: Transfer of an abstract entity (eg: Give).
+
+• PTRANS: Transfer of an physical Location of an object (eg:go).
+
+• PROPEL: Application of physical force to an Object (eg: push).
+
+• MTRANS: Transfer of mental information (eg: Tell).
+
+• MBUILD: Building a new information out of old. (eg: Decide).
+
+• SPEAK: Utter a sound (eg: Say).
+
+• ATTEND: Focus a sense on a stimulus (eg: Listen, watch).
+
+• INGEST: Actor ingesting an object (eg: eat) .
+
+• MOVE: Movement of a body part by owner (eg: punch, kick).
+
+• GRASP: Actor grasping an object (eg: clutch).
+
+• EXPEL: Actor getting rid of an child object from body ( eg: ????\! CRY, Sweat).
+
+Six primitive Conceptual categories:
+
+• PP= Real World objects.
+
+• ACT= Real World actions.
+
+• PA= Attributes of objects.
+
+• AA= Attributes of actions
+
+• T= Times
+
+34
+
+• LOC= Locations
+
+Example:
+
+I gave a book to the man. It should be noted that this representation is same for different saying with same meaning. For eg:
+
+• I gave the man a book,
+
+• The man got book from me,
+
+• The book was given to man by me etc.
+
+Scripts:
+
+• Scripts is a structure that describe a sequence of events in particular context.
+
+• Scripts are frame like structures used to represent commonly occuring experiences such as going to movies, shopping in supermarket, eating in restaurant, banking.
+
+• A Script consist set of slots and information (knowledge) contained in it.
+
+Various Components of Scripts are:
+
+• Script Name: Title.
+
+• Track: Special situation, specific variation Roles Peoples involve in the event described in script.
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+35
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+• Entry condition: required pre situation to execute the script.
+
+• Props: non live object involve in the Script.
+
+• Scenes: The actual sequence of events that occur Result Condition that will be true after events described in the script are occured.
+
+CYC: • An ambitious attempt to form a very large knowledge
+
+base aimed at capturing Commonsense reasoning.
+
+• Initial goals to capture Knowledge from a hundred randomly selected.
+
+• Both Implicit & Explicit knowledge encoded.
+
+Eg., Suppose we read that Wellington Learned of Napoleon's death.
+
+Then we (humans) can conclude Napoleon never new that Wellington had died. We require special implicit knowledge or commonsense such as,
+
+• We only die once.
+
+• You stay dead.
+
+• you cannot learn of anything when dead.
+
+• Time cannot go backward.
+
+36
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+UNIT-III
+
+KNOWLEDGE REPRESENTATION
+
+Humans are best at understanding, reasoning, and interpreting knowledge. Human knows things, which is knowledge and as per their knowledge they perform various actions in the real world. But how machines do all these things comes under knowledge representation and reasoning.
+
+Kinds of knowledge which needs to be represented in AI systems:
+
+• OBJECT: All the facts about objects in our world domain. E.g., Guitars contains strings, trumpets are brass instruments.
+
+• EVENTS: Events are the actions which occur in our world.
+
+• PERFORMANCE: It describe behavior which involves knowledge about how to do things.
+
+• META-KNOWLEDGE: It is knowledge about what we know.
+
+• FACTS: Facts are the truths about the real world and what we represent.
+
+• KNOWLEDGE-BASE: The central component of the knowledge-based agents is the knowledge base. It is represented as KB. The Knowledgebase is a group of the Sentences (Here, sentences are used as a technical term and not identical with the English language).
+
+KNOWLEDGE: Knowledge is awareness or familiarity gained by experiences of facts, data, and situations. Following are the types of knowledge in artificial intelligence.
+
+37
+
+TYPES OF KNOWLEDGE:
+
+DECLARATIVE KNOWLEDGE:
+
+• Declarative knowledge is to know about something.
+
+• It includes concepts, facts, and objects.
+
+• It is also called descriptive knowledge.
+
+• It is simpler than procedural language.
+
+PROCEDURAL KNOWLEDGE
+
+• It is also known as imperative knowledge.
+
+• Procedural knowledge is a type of knowledge which is responsible for knowing how to do something.
+
+• It can be directly applied to any task.
+
+• It includes rules, strategies, procedures, agendas, etc.
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+38
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+• Procedural knowledge depends on the task on which it can be applied.
+
+META-KNOWLEDGE:
+
+Knowledge about the other types of knowledge is called Meta- knowledge.
+
+HEURISTIC KNOWLEDGE:
+
+• Heuristic knowledge is representing knowledge of some experts in a filed or subject.
+
+• Heuristic knowledge is rules of thumb based on previous experiences, awareness of approaches, and which are good to work but not guaranteed.
+
+STRUCTURAL KNOWLEDGE:
+
+• Structural knowledge is basic knowledge to problem-solving.
+
+• It describes relationships between various concepts such as kind of, part of, and grouping of something.
+
+• It describes the relationship that exists between concepts or objects.
+
+AI KNOWLEDGE CYCLE:
+
+An Artificial intelligence system has the following components for displaying intelligent behavior:
+
+• Perception
+
+• Learning
+
+• Knowledge Representation and Reasoning
+
+• Planning
+
+• Execution
+
+39
+
+The above diagram is showing how an AI system can interact with the real world and what components help it to show intelligence. AI system has Perception component by which it retrieves information from its environment. It can be visual, audio or another form of sensory input. The learning component is responsible for learning from data captured by Perception comportment. In the complete cycle, the main components are knowledge representation and Reasoning. These two components are involved in showing the intelligence in machine-like humans. These two components are independent with each other but also coupled together. The planning and execution depend on analysis of Knowledge representation and reasoning.
+
+THE RELATION BETWEEN KNOWLEDGE AND INTELLIGENCE:
+
+Knowledge of real-worlds plays a vital role in intelligence and same for creating artificial intelligence. Knowledge plays an important role in demonstrating intelligent behavior in AI agents. An agent is only able to accurately act on some input when he has some knowledge or experience about that input.
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+40
+
+Let's suppose if you met some person who is speaking in a language which you don't know, then how you will able to act on that. The same thing applies to the intelligent behavior of the agents. As we can see in below diagram, there is one decision maker which act by sensing the environment and using knowledge. But if the knowledge part will not present then, it cannot display intelligent behavior.
+
+TECHNIQUES OF KNOWLEDGE REPRESENTATION
+
+There are mainly four ways of knowledge representation which are given as follows:
+
+• Logical Representation
+
+• Semantic Network Representation
+
+• Frame Representation
+
+• Production Rules
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+41
+
+LOGICAL REPRESENTATION
+
+Logical representation is a language with some concrete rules which deals with propositions and has no ambiguity in representation. Logical representation means drawing a conclusion based on various conditions. This representation lays down some important communication rules. It consists of precisely defined syntax and semantics which supports the sound inference. Each sentence can be translated into logics using syntax and semantics.
+
+SYNTAX:
+
+• Syntaxes are the rules which decide how we can construct legal sentences in the logic.
+
+• It determines which symbol we can use in knowledge representation.
+
+• How to write those symbols.
+
+SEMANTICS:
+
+• Semantics are the rules by which we can interpret the sentence
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+42
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+in the logic.
+
+• Semantic also involves assigning a meaning to each sentence.
+
+Logical representation can be categorised into mainly two logics:
+
+• Propositional Logics
+
+• Predicate logics
+
+Advantages of logical representation:
+
+• Logical representation enables us to do logical reasoning.
+
+• Logical representation is the basis for the programming languages.
+
+Disadvantages of logical Representation:
+
+• Logical representations have some restrictions and are challenging to work with.
+
+• Logical representation technique may not be very natural, and inference may not be so efficient.
+
+SEMANTIC NETWORK REPRESENTATION
+
+Semantic networks are alternative of predicate logic for knowledge representation. In Semantic networks, we can represent our knowledge in the form of graphical networks. This network consists of nodes representing objects and arcs which describe the relationship between those objects. Semantic networks can categorize the object in different forms and can also link those objects. Semantic networks are easy to understand and can be easily extended.
+
+This representation consist of mainly two types of relations:
+
+1\. IS-A relation (Inheritance) 2. Kind-of-relation
+
+43
+
+Example: Following are some statements which we need to represent in the form of nodes and arcs.
+
+Statements:
+
+1\. Jerry is a cat. 2. Jerry is a mammal 3. Jerry is owned by Priya. 4. Jerry is brown colored. 5. All Mammals are animal.
+
+DRAWBACKS IN SEMANTIC REPRESENTATION:
+
+• Semantic networks take more computational time at runtime as we need to traverse the complete network tree to answer some questions. It might be possible in the worst case scenario that after traversing the entire tree, we find that the solution does not exist in this network.
+
+• Semantic networks try to model human-like memory (Which has 1015 neurons and links) to store the information, but in practice, it is not possible to build such a vast semantic network.
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+44
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+• These types of representations are inadequate as they do not have any equivalent quantifier, e.g., for all, for some, none, etc.
+
+• Semantic networks do not have any standard definition for the link names.
+
+• These networks are not intelligent and depend on the creator of the system.
+
+Advantages of Semantic network:
+
+• Semantic networks are a natural representation of knowledge.
+
+• Semantic networks convey meaning in a transparent manner.
+
+• These networks are simple and easily understandable.
+
+FRAME REPRESENTATION
+
+A frame is a record like structure which consists of a collection of attributes and its values to describe an entity in the world. Frames are the AI data structure which divides knowledge into substructures by representing stereotypes situations. It consists of a collection of slots and slot values. These slots may be of any type and sizes. Slots have names and values which are called facets.
+
+Facets: The various aspects of a slot is known as Facets. Facets are features of frames which enable us to put constraints on the frames. Example: IF-NEEDED facts are called when data of any particular slot is needed. A frame may consist of any number of slots, and a slot may include any number of facets and facets may have any number of values. A frame is also known as slot-filter knowledge representation in artificial intelligence.
+
+Frames are derived from semantic networks and later evolved into our modern-day classes and objects. A single frame is not much useful. Frames system consist of a collection of frames which are connected. In the frame, knowledge about an object or event can be stored together in the knowledge base. The frame is a type of technology which is widely used in various applications including Natural language processing and 45
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+machine visions.
+
+Advantages of frame representation:
+
+• The frame knowledge representation makes the programming easier by grouping the related data.
+
+• The frame representation is comparably flexible and used by many applications in AI.
+
+• It is very easy to add slots for new attribute and relations.
+
+• It is easy to include default data and to search for missing values.
+
+• Frame representation is easy to understand and visualize.
+
+Disadvantages of frame representation:
+
+• In frame system inference mechanism is not be easily processed.
+
+• Inference mechanism cannot be smoothly proceeded by frame representation.
+
+• Frame representation has a much generalized approach. Example: 1 Let's take an example of a frame for a book
+
+Slots Filters Title Artificial Intelligence Genre Computer Science Author Peter Norvig Edition Third Edition
+
+Year 1996 Page 1152
+
+PRODUCTION RULES
+
+Production rules system consist of (condition, action) pairs which mean, "If condition then action". It has mainly three parts:
+
+46
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+• The set of production rules
+
+• Working Memory
+
+• The recognize-act-cycle
+
+In production rules agent checks for the condition and if the condition exists then production rule fires and corresponding action is carried out. The condition part of the rule determines which rule may be applied to a problem. And the action part carries out the associated problem-solving steps. This complete process is called a recognize-act cycle. The working memory contains the description of the current state of problems- solving and rule can write knowledge to the working memory. This knowledge match and may fire other rules.
+
+If there is a new situation (state) generates, then multiple production rules will be fired together, this is called conflict set. In this situation, the agent needs to select a rule from these sets, and it is called a conflict resolution.
+
+Example:
+
+• IF (at bus stop AND bus arrives) THEN action (get into the bus)
+
+• IF (on the bus AND paid AND empty seat) THEN action (sit down).
+
+• IF (on bus AND unpaid) THEN action (pay charges).
+
+• IF (bus arrives at destination) THEN action (get down from the bus). Advantages of Production rule:
+
+1\. The production rules are expressed in natural language. 2. The production rules are highly modular, so we can easily
+
+remove, add or modify an individual rule.
+
+47
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Disadvantages of Production rule:
+
+1\. Production rule system does not exhibit any learning capabilities, as it does not store the result of the problem for the future uses. 2. During the execution of the program, many rules may be active
+
+hence rule- based production systems are inefficient.
+
+ISSUES IN KNOWLEDGE REPRESENTATION
+
+• Important Attributed
+
+• Relationship Among Attributes
+
+• Choosing the Granularity of Representation
+
+• Representing Set of Objects.
+
+• Finding the Right Structures as Needed
+
+48
+
+IMPORTANT ATTRIBUTES
+
+• There are attributes that are of general significance
+
+• There are two attributes ―instance‖ and ―isa‖ that are of general importance. These attributes or important because they support property inheritance.
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+49
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+RELATIONSHIP AMONG ATTRIBUTES
+
+• The attributes to describe objects are themselves entities they represent.
+
+• The relationship between the attributes of an object independent of specific knowledge day in code may hold properties like: Inverse, existence in an isa hierarchy ,techniques for reasoning about values and single valued attributes.
+
+Inverse:
+
+This is about consistency check, while a value is added to one attribute. The entities are related to each other in many different ways. The figure show attributes (is a, instance and team) each with a directed arrow, originating at the object being described and terminating either at the object or its value.
+
+There are two ways of realizing this:
+
+• First, represent two relationships in a single representation; e.g., a logical representation, team (Pee-Wee-Reese, Brooklyn- Dodgers), that can be interpreted as a statement about Pee-Wee- Reese or Brooklyn-Dodger.
+
+• Second, use attributes that focus on a single entity but use them in pairs, one the inverse of the other; for e.g., one, team = Brooklyn-Dodgers, and the other, team = Pee-Wee-Reese,....
+
+This second approach is followed in semantic net and frame-based systems, accompanied by a knowledge acquisition tool that guarantees the consistency of inverse slot by checking, each time a value is added to one attribute then the corresponding value is added to the inverse.
+
+Existence in an "is a" hierarchy:
+
+This is about generalization-specialization, like, classes of objects and
+
+50
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+specialized subsets of those classes. There are attributes and specialization of attributes.
+
+Example: the attribute "height" is a specialization of general attribute "physical-size" which is, in turn, a specialization of "physical-attribute".
+
+These generalization-specialization relationships for attributes are Important because they support inheritance.
+
+Techniques for reasoning about values:
+
+This is about reasoning values of attributes not given explicitly.
+
+Several kinds of information are used in reasoning, like, Height: must be in a unit of length, Age: of person can not be greater than the age of person's parents.
+
+Single valued attributes:
+
+This is about a specific attribute that is guaranteed to take a unique value.
+
+Example: A baseball player can at time have only a single height and be a member of only one team. KR systems take different approaches to provide support for single valued attributes.
+
+CHOOSING GRANULARITY
+
+What level should the knowledge be represented and What are the primitives?
+
+• Should there be a small number or should there be a large number of low-level primitives or High-level facts.
+
+• High-level facts may not be adequate for Inference while Low-level primitives may require a lot of storage.
+
+51
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Example of Granularity:
+
+• Suppose we are interested in following facts John spotted Sue.
+
+• This could be represented as
+
+• Spotted (agent (John), object (Sue))
+
+• Such a representation would make it easy to answer questions such are
+
+• Who spotted Sue?
+
+• Suppose we want to know
+
+Did John see Sue?
+
+• Given only one fact, we cannot discover that answer.
+
+• We can add other facts, such as Spotted (x, y) saw (x, y)
+
+• We can now infer the saw (x, y) answer to the question.
+
+SET OF OBJECTS
+
+Certain properties of objects that are true as member of a set but not as Individual;
+
+Example: Consider the assertion made in the sentences "there are more sheep than people in Australia", and "English speakers can be found all over the world."
+
+To describe these facts, the only way is to attach assertion to the sets representing people, sheep, and English.
+
+The reason to represent sets of objects is:
+
+• If a property is true for all or most elements of a set,
+
+• then it is more efficient to associate it once with the set
+
+• rather than to associate it explicitly with every elements of the set.
+
+52
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+This is done in different ways:
+
+• In logical representation through the use of universal quantifier, and
+
+• In hierarchical structure where node represent sets, the inheritance propagate set level assertion down to individual. Example: assert large (elephant);
+
+Remember to make clear distinction between,
+
+• whether we are asserting some property of the set Itself, means, the set of elephants is large, (or)
+
+• asserting some property that holds for individual elements of the set, means, any thing that is an elephant is large.
+
+FINDING RIGHT STRUCTURE
+
+Access to right structure for describing a particular situation.
+
+It requires, selecting an initial structure and then revising the choice. While doing so, it is necessary to solve following problems:
+
+• how to perform an initial selection of the most appropriate structure.
+
+• how to fill in appropriate details from the current situations.
+
+• how to find a better structure if the one chosen Initially turns out not to be appropriate.
+
+• what to do if none of the available structures is appropriate.
+
+• when to create and remember a new structure.
+
+There is no good, general purpose method for solving all these problems. Some knowledge representation techniques solve some of them.
+
+53
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+PREDICATE LOGIC
+
+Predicate Logic deals with predicates, which are propositions, consist of variables.
+
+Predicate Logic - Definition
+
+A predicate is an expression of one or more variables determined on some specific domain. A predicate with variables can be made a proposition by either authorizing a value to the variable or by quantifying the variable. The following are some examples of predicates.
+
+• Consider E(x, y) denote "x = y"
+
+• Consider X(a, b, c) denote "a + b + c = 0"
+
+• Consider M(x, y) denote "x is married to y."
+
+Quantifier:
+
+The variable of predicates is quantified by quantifiers. There are two types of quantifier in predicate logic - Existential Quantifier and Universal Quantifier.
+
+Existential Quantifier:
+
+If p(x) is a proposition over the universe U. Then it is denoted as ∃x p(x) and read as "There exists at least one value in the universe of variable x such that p(x) is true. The quantifier ∃ is called the existential quantifier.
+
+There are several ways to write a proposition, with an existential quantifier, i.e.,
+
+(∃x∈A)p(x) or ∃x∈A such that p (x) or (∃x)p(x) or p(x) is true for some x ∈A.
+
+54
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Universal Quantifier:
+
+If p(x) is a proposition over the universe U. Then it is denoted as ∀x, p(x) and read as "For every x∈U, p(x) is true." The quantifier ∀ is called the Universal Quantifier.
+
+There are several ways to write a proposition, with a universal quantifier.
+
+∀x∈A, p(x) or p(x), ∀x ∈A Or ∀x, p(x) or p(x) is true for all x ∈A.
+
+Negation of Quantified Propositions:
+
+When we negate a quantified proposition, i.e., when a universally quantified proposition is negated, we obtain an existentially quantified proposition, and when an existentially quantified proposition is negated, we obtain a universally quantified proposition.
+
+The two rules for negation of quantified proposition are as follows. These are also called DeMorgan's Law.
+
+LOGIC SYMBOLS USED IN PREDICATE LOGIC
+
+55
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+First-Order Logic in Artificial Intelligence
+
+First-order logic (FOL), also known as predicate logic or first-order predicate calculus, is a powerful framework used in various fields such as mathematics, philosophy, linguistics, and computer science. In artificial intelligence (AI), FOL plays a crucial role in knowledge representation, automated reasoning, and natural language processing.
+
+Fundamentals of First-Order Logic
+
+1\. Constants: Constants represent specific objects within the domain of discourse. For example, in a given domain, Alice, 2, and NewYork could be constants. 2. Variables: Variables stand for unspecified objects in the domain.
+
+Commonly used symbols for variables include x, y, and z. 3. Predicates: Predicates are functions that return true or false, representing properties of objects or relationships between them. For example, Likes(Alice, Bob) indicates that Alice likes Bob, and Greater Than(x, 2) means that x is greater than 2. 4. Functions: Functions map objects to other objects. For instance,
+
+Mother Of(x) might denote the mother of x. 5. Quantifiers: Quantifiers specify the scope of variables. The two
+
+main quantifiers are:
+
+• Universal Quantifier (∀): Indicates that a predicate applies to all elements in the domain.
+
+For example, ∀x (Person(x) → Mortal(x)) means "All persons are mortal."
+
+• Existential Quantifier (∃): Indicates that there is at least one element in the domain for which the predicate holds.
+
+For example, ∃x (Person(x) ð  Likes(x, Ice Cream)) means "There exists a person who likes ice cream."
+
+1\. Logical Connectives: Logical connectives include conjunction (ð ), disjunction (∨), implication (→), biconditional (↔), and negation (¬). These connectives are used to form complex logical statements.
+
+56
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Example: Using First-Order Logic for Reasoning
+
+To illustrate the use of FOL in reasoning, consider the following knowledge base:
+
+1\. ∀x (Cat(x) → Mammal(x)) (All cats are mammals) 2. ∀x (Mammal(x) → Animal(x)) (All mammals are animals) 3. Cat(Tom) (Tom is a cat).
+
+From these statements, we can infer:
+
+1\. Mammal(Tom) (Since Tom is a cat, and all cats are mammals) 2. Animal(Tom) (Since Tom is a mammal, and all mammals are
+
+animals).
+
+KNOWLEDGE REPRESENTATION USING RULES
+
+Knowledge representation using rules in AI refers to the way in which a computer program stores and organizes knowledge in the form of rules. These rules are used to reason, make decisions, and solve problems. Here's a detailed explanation:
+
+Rule-Based Systems
+
+A rule-based system consists of a set of rules, a knowledge base, and an inference engine. The knowledge base contains a collection of rules, and the inference engine uses these rules to draw conclusions or make decisions.
+
+Types of Rules
+
+There are two primary types of rules:
+
+1\. Forward Chaining Rules: These rules are used to reason from a set of premises to a conclusion. They have the form: "IF A AND B THEN C"
+
+57
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+2\. Backward Chaining Rules: These rules are used to reason from a conclusion to the premises. They have the form: "IF C THEN A AND B" Components of a Rule
+
+A rule consists of
+
+1\. Antecedent: The condition or premise of the rule (A AND B) 2. Consequent: The conclusion or action of the rule (C) 3. Confidence Factor: A measure of the rule's certainty or reliability
+
+(optional)
+
+How Rules are Used in AI
+
+Rules are used in various AI applications, including:
+
+1\. Expert Systems: Mimic the decision-making process of a
+
+human expert in a particular domain 2. Decision Support Systems: Provide recommendations or
+
+guidance based on rules and data 3. Natural Language Processing: Used in parsing and
+
+understanding language 4. Computer Vision: Used in image recognition and classification
+
+Advantages of Rule-Based Systems
+
+1\. Transparency: Rules provide clear and understandable
+
+reasoning 2. Flexibility: Easy to add or modify rules as knowledge changes 3. Explanation Capability: Can provide explanations for
+
+decisions made
+
+Challenges and Limitations
+
+1\. Knowledge Acquisition: Difficult to obtain and encode
+
+knowledge in rule form
+
+58
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+2\. Complexity: Large numbers of rules can lead to complexity and
+
+difficulty in maintenance 3. Incompleteness: Rules may not cover all possible situations or
+
+exceptions.
+
+SYNTACTIC REPRESENTATION
+
+Syntactic representation refers to the formal structure or arrangement of symbols and rules used to construct valid statements or expressions in a give language.
+
+Key aspects of syntactic Representation
+
+• Symbols: Basic units of representation.
+
+• (e.g, characters, words, tokens)
+
+• Grammar: A set of rules that define the structure of valid expressions.
+
+• Syntax trees: Hierarchical structures that represent the syntactic structure of expressions
+
+• parsing :The process of analyzing a string of symbols according to the grammar rules.
+
+Examples:
+
+(Syntax: \\/ x (P(x) → Q(x)) . The structure and placement of quantifiers, Predicates, connectives follow specific syntactic rules.
+
+SEMANTIC REPRESENTATION
+
+Semantic representation refers to the meaning conveyed by syntactic structures. It deals with the interpretation of symbols, expressions and their relationships.
+
+59
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Key aspects of Semantic Representation
+
+Meaning: What the symbols and structures represent.
+
+Interpretation: Assigning meaning to syntactic elements.
+
+Models: Structures that satisfy the interpretations of the syntactic elements.
+
+Ontologies: Formal representations of a set of concepts within a domain and the relationships between those concepts.
+
+Examples:
+
+Semantics: VX (P(x) -\> Q(x))
+
+• Here, PLX) might mean "x is a human" and Q (x) might mean "x is mortal."
+
+• The statement means "For all x, if x is a human, then x is mortal."
+
+LOGIC AND SLOT FILLERS
+
+• Logic is used to represent knowledge using logical statements, rules and inference techniques.
+
+• It provides a formal way to reason about knowledge, making it possible to draw conclusions, make decisions and solve problems.
+
+• Slot is an attribute Value pair' in its simplest form. Filler is a value that a slot can take could be a numeric, string Value or a pointer to another slot.
+
+• Slot filler are used to represent knowledge using a frame a- based structure, slots represent attributes or properties
+
+• Fillers represent the values or instances of those attributes
+
+60
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Slot fillers are often used in semantic networks, frames, and ontologies to represent Knowledge in a structured and organized way.
+
+Example:
+
+Frame: Person
+
+Slots: name, age, occupation
+
+Fillers: John, 30, doctor.
+
+For eg: consider a knowledge base that represents information about people, including their name, age, and occupation.
+
+Logic can be used to represent rules such as
+
+• "If a person is a doctor, then they have a medical degree."
+
+• "If a person is over 30, then they are Considered experienced.
+
+Slot fillers can be used to represent the attributes and values of individual people, such as:
+
+• John: name John, age = 30, occupation= doctor
+
+• Jane: name: Jane, age= 25, Occupation= engineer.
+
+By combining logic and slot fillers, the Knowledge base can reason about the knowledge and make inferences, such as:
+
+• John has a medical degree because he is a doctor.
+
+• Jane is not considered experienced because she is under 30.
+
+GAME PLAYING
+
+Game playing in artificial intelligence refers to the development and application of algorithms that enable computers to engage in strategic decision-making within the context of games. These algorithms, often 61
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+termed game playing algorithms in AI, empower machines to mimic human-like gameplay by evaluating potential moves, predicting opponent responses, and making informed choices that lead to favorable outcomes. This concept extends the capabilities of AI systems beyond mere computation and calculation, enabling them to participate in interactive scenarios and make choices based on strategic thinking.
+
+The essence of game playing in AI lies in creating intelligent agents that can navigate the complexities of various games, whether they are traditional board games or digital simulations. The goal is to equip these agents with the ability to assess the current state of the game, anticipate the implications of different moves, and ultimately choose the best course of action. This involves a combination of pattern recognition, probabilistic analysis, and strategic planning, all of which are encapsulated in the game playing algorithm in AI.
+
+Types of Game Playing in Artificial Intelligence
+
+Game playing in artificial intelligence encompasses a diverse array of strategies, each aimed at enabling AI systems to excel in games and strategic decision-making scenarios. These strategies, often referred to as game playing algorithms in AI, can be broadly classified into two main categories: rule-based systems and machine learning-based systems.
+
+RULE-BASED SYSTEMS
+
+Rule-based systems, a cornerstone of game playing in AI, rely on predefined sets of rules to govern the behavior of AI agents during gameplay. These rules encapsulate strategies, tactics, and heuristics designed by human experts. These experts analyze the game, anticipate possible moves, and formulate guidelines that the AI adheres to.
+
+In rule-based systems, decisions are based on a deterministic process where each move is evaluated against the predefined rules. These rules dictate how the AI should react to various game states, opponent moves, and potential outcomes. Rule-based approaches are particularly
+
+62
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+effective in games with well-defined rules and relatively simple decision trees, such as Tic-Tac-Toe.
+
+MACHINE LEARNING-BASED SYSTEMS
+
+• Machine learning-based systems, on the other hand, represent a paradigm shift in game playing in AI. Instead of relying on fixed rules, these systems utilize algorithms to learn from experience and adapt their strategies accordingly. These algorithms process vast amounts of data generated through gameplay, identifying patterns, correlations, and optimal moves.
+
+• Reinforcement learning is a prominent example of machine learning-based systems in game playing algorithms in AI. Here, AI agents play games repeatedly, receiving rewards for favorable moves and penalties for unfavorable ones. Over time, the AI learns to maximize rewards by exploring different strategies and refining its decision-making processes. This approach has propelled AI achievements in complex games like Go and chess, showcasing the capacity to tackle intricate decision trees.
+
+ADVANTAGES OF GAME PLAYING
+
+• Enhanced Strategic Thinking: Game-playing algorithms empower AI to strategize and make optimal choices, improving decision-making in various scenarios.
+
+• Adaptive Learning: Machine learning-driven approaches enable AI to learn and refine strategies, adapting over time for better performance.
+
+• Real-world Relevance: Strategies developed in games find applications in diverse fields, enhancing decision-making in practical situations.
+
+• Efficient Decision-making: Algorithms like Alpha-Beta Pruning optimize computation, enabling AI to efficiently explore complex
+
+63
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+game scenarios.
+
+• Benchmarking AI Progress: AI's success in games serves as a marker of advancement, showcasing the growth of AI's strategic capabilities.
+
+DISADVANTAGES OF GAME PLAYING
+
+• Computational Complexity: Game-playing algorithms can be computationally intensive, limiting their real-time application in complex scenarios.
+
+• Limited Generalization: Strategies developed for specific games might not readily apply to broader real- world decision-making contexts.
+
+• Lack of Creativity: AI's decisions are based on algorithms and past experiences, lacking the creativity and intuition that humans possess.
+
+• Complexity of Game Rules: Adapting game-playing algorithms to diverse games with intricate rules can be challenging and time- consuming.
+
+• Overfitting: In machine learning-based approaches, there's a risk of overfitting to limited training data, leading to suboptimal decisions in novel situations.
+
+64
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Game: Tic-Tac-Toe
+
+Computer to play a game against a human opponent.
+
+Objective: Max aims to win or draw the game by making optimal moves AI program
+
+Game play:
+
+Initial State: The game starts with an empty board.
+
+Max’s Turn: Max makes the 1st move placing its symbol(x) in position 5. Human’sTurn: The human places their symbol (0) in position 2
+
+65
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Max’s Turn: Max analyzes the board and decides to place its symbol(x) in position 9 Human Turn: The human places their symbol(0) in position 8.
+
+Max’s Turn: Max analyzes the board again and decides to place its symbol(x) in position 6.
+
+Human Turn: The human places their symbol(0) in position 3.
+
+Max’s Turn: Max analyses the board and decicdes to place its symbol(x) in position 4.
+
+66
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+GAME OVER: MAX WINS THE GAME\! MINIMAL SEARCH
+
+Minimax search is a decision-making algorithm used in Artificial Intelligence (AI) to find the best move in a game or decision-making situation. It's commonly used in games like chess, tic-tac-toe, and Go, but also has applications in other fields like economics and resource allocation. How Minimax Search Works
+
+1\. Game Tree: The algorithm starts by building a game tree, which
+
+represents all possible moves and their outcomes. 2. Node Evaluation: Each node in the tree is evaluated using a
+
+heuristic function, which estimates the node's value. 3. Minimax: The algorithm applies the minimax principle, which states that the best move is the one that minimizes the maximum potential loss (or maximizes the minimum potential gain). 4. Recursive Search: Minimax search recursively explores the
+
+game tree, considering all possible moves and their outcomes. 5. Alpha-Beta Pruning: To optimize the search, alpha-beta pruning is used to eliminate branches that will not affect the final decision.
+
+67
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Key Concepts
+
+• Maximizer: The player who wants to maximize their score (usually the AI).
+
+• Minimizer: The player who wants to minimize their score (usually the opponent).
+
+• Ply: A single move in the game.
+
+• Depth: The number of plies explored in the search.
+
+• Heuristic Function: Estimates the value of a node.
+
+Minimax Search Algorithm
+
+1\. Initialize the game tree and set the current node to the root. 2. Evaluate the current node using the heuristic function. 3. If the current node is a leaf node, return its value. 4. If the current node is a maximizer node:
+
+o For each child node, recursively call the minimax
+
+function. o Return the maximum value of the child nodes. 5. If the current node is a minimizer node:
+
+o For each child node, recursively call the minimax
+
+function. o Return the minimum value of the child nodes. 6. Apply alpha-beta pruning to eliminate branches. 7. Return the best move (the one that maximizes the minimum
+
+potential gain).
+
+Advantages and Disadvantages Advantages:
+
+• Finds the optimal move in a game or decision-making situation.
+
+• Can handle complex games with many possible moves.
+
+68
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Disadvantages:
+
+• Can be computationally expensive.
+
+• May get stuck in an infinite loop if the game tree is too deep.
+
+Real-World Applications
+
+• Game playing (chess, Go, tic-tac-toe, etc.)
+
+• Resource allocation
+
+• Economics
+
+• Decision-making under uncertainty
+
+EXAMPLE FOR MINMAX SEARCH
+
+Working of Min-Max Algorithm:
+
+• The working of the minimax algorithm can be easily described using an example. Below we have taken an example of game-tree which is representing the two-player game.
+
+• In this example, there are two players one is called Maximizer and other is called Minimizer.
+
+• Maximizer will try to get the Maximum possible score, and Minimizer will try to get the minimum possible score.
+
+• This algorithm applies DFS, so in this game-tree, we have to go all the way through the leaves to reach the terminal nodes.
+
+• At the terminal node, the terminal values are given so we will compare those value and backtrack the tree until the initial state occurs. Following are the main steps involved in solving the two-player game tree:
+
+69
+
+ARTIFICIAL INTELLIGENCE AND EXPERT SYSTEMS 2024
+
+Step-1: In the first step, the algorithm generates the entire game-tree and apply the utility function to get the utility values for the terminal states. In the below tree diagram, let's take A is the initial state of the tree. Suppose maximizer takes first turn which has worst-case initial value =- infinity, and minimizer will take next turn which has worst- case initial value = +infinity.
+
+Step 2: Now, first we find the utilities value for the Maximizer, its initial value is - ∞, so we will compare each value in terminal state with initial value of Maximizer and determines the higher nodes values. It will find the maximum among the all.
+
+• For node D max(-1,- -∞) =\> max(-1,4)= 4
+
+• For Node E max(2, -∞) =\> max(2, 6)= 6
+
+• For Node F max(-3, -∞) =\> max(-3,-5) = -3
+
+• For node G max(0, -∞) = max(0, 7) =

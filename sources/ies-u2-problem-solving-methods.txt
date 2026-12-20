@@ -1,0 +1,367 @@
+SOURCE: PROBLEM SOLVING METHODS.pptx | https://drive.google.com/file/d/1u2F8wP91hLPQyYBSDyv7Ro10v26Gnhth/view?usp=drivesdk
+
+# index.html
+
+PROBLEM SOLVING METHODS
+
+PROBLEM SOLVING METHODS
+
+UNIT II
+
+predicate
+
+20 is smaller then 10 false
+
+6 is even no true
+
+Xi smaller than 10
+
+(x me hum koi fix value nhi dal skte isme hum value ko change krskte )tbhi yeh variable hota h
+
+X is even no
+
+Na true na false
+
+Jha pe variable hota h vha predicate logic
+
+PROBLEM SOLVING
+
+Problem solving in artificial intelligence refers to the process of finding a sequence of actions that transforms an initial state into a goal state.
+
+AI systems analyze available information, evaluate possible actions, and select the most effective path to achieve a desired objective.
+
+The first is the initial state, which is the starting point from which the agent begins its search.
+
+The second is the goal state, which is the desired condition that the agent is trying to achieve.
+
+PROBLEM SOLVING APPROACH TO TYPICAL AI PROBLEMS
+
+What is Problem?
+
+A problem is a situation where we do not know clearly how to achieve the desired result.
+
+For example: You want to reach college, but you don't know which route is the fastest. So, reaching college is the goal, and finding the best route is the problem-solving task.
+
+
+What is Problem Solving?
+
+Problem solving means finding a suitable solution to a problem by following a series of steps.
+
+In AI, a computer or intelligent agent uses available information, knowledge and possible actions to find the best solution.
+
+Problem
+
+A robot is at Room A and needs to reach Room D. There are three possible routes.
+
+B
+
+/ \\
+
+2 / \\ 4
+
+/ \\
+
+A D
+
+\\ /
+
+3 \\ / 2
+
+\\ /
+
+C
+
+PROBLEM SOLVING PROCESS
+
+Problem Identification|
+
+Problem identification means understanding and clearly defining the problem that needs to be solved.
+
+Before solving a problem, AI needs to know:
+
+What is the problem?
+
+What is the starting situation?
+
+What is the desired result?
+
+What actions are possible?
+
+Example
+
+A person wants to go from Home to College.
+
+Initial State: Home
+
+Problem: Find a suitable route
+
+Goal: Reach College
+
+Explore Information
+
+After identifying the problem, AI collects the necessary information related to it.
+
+The information may include:
+
+Facts
+
+Rules
+
+Available options
+
+Previous information
+
+Possible solutions
+
+Environmental conditions
+
+Example
+
+For finding a route, AI collects information about:
+
+Roads
+
+Distance
+
+Traffic
+
+Road conditions
+
+Alternative routes
+
+Travel time
+
+Create KB (Knowledge Base)
+
+KB stands for Knowledge Base.
+
+A knowledge base contains the facts, information, rules, and relationships that AI uses to solve a problem.
+
+After collecting information, AI organizes it so that it can be used for decision-making.
+
+Example
+
+For a route-finding problem:
+
+Home is connected to Road A.
+
+Road A is connected to Road B.
+
+Road B leads to College.
+
+Road A has heavy traffic.
+
+Road C is longer but has less traffic.
+
+AI can use this knowledge to select a suitable route.
+
+Action Selection
+
+After collecting and organizing information, AI decides what action should be taken.
+
+AI may have several possible actions. It evaluates them and selects the most suitable one.
+
+Example
+
+There are three routes:
+
+Route A → Short but heavy traffic
+
+Route B → Slightly longer but less traffic
+
+Route C → Very long
+
+AI compares the routes and selects the best option.
+
+Intermediate States
+
+An intermediate state is a state or situation that occurs between the initial state and the goal state.
+
+AI normally reaches the goal through a series of intermediate states.
+
+Example
+
+Suppose:
+
+Home → Main Road → Highway → College Road → College
+
+Here:
+
+Home = Initial State
+
+Main Road = Intermediate State
+
+Highway = Intermediate State
+
+College Road = Intermediate State
+
+College = Goal State
+
+Search for a Solution
+
+This is one of the most important parts of AI problem solving.
+
+AI searches through possible states to find a path from the initial state to the goal state.
+
+Different search techniques can be used, such as:
+
+Breadth-First Search (BFS)
+
+Depth-First Search (DFS)
+
+Uniform Cost Search
+
+Greedy Best-First Search
+
+A\* Search
+
+Example
+
+Suppose there are several routes from Home to College.
+
+AI searches the possible routes and finds a suitable path:
+
+Home → A → C → College
+
+Evaluate the Solution
+
+If multiple solutions are available, AI may compare them and select the best solution.
+
+The solution can be evaluated based on:
+
+Cost
+
+Distance
+
+Time
+
+Number of steps
+
+Safety
+
+Resources required
+
+| Route | Distance | Time |
+| :-: | :-: | :-: |
+| Route A | 10 km | 40 min |
+| Route B | 12 km | 20 min |
+| Route C | 15 km | 30 min |
+
+Execute the Solution
+
+After selecting the best solution, AI performs the required actions.
+
+Example:
+
+Home → Road B → Highway → College
+
+The AI follows this sequence to reach the destination.
+
+Execute the Solution
+
+After selecting the best solution, AI performs the required actions.
+
+Example:
+
+Home → Road B → Highway → College
+
+The AI follows this sequence to reach the destination.
+
+Check the Goal
+
+Finally, AI checks whether the desired goal has been achieved.
+
+Example
+
+If the robot reaches the target:
+
+Goal achieved ✅
+
+If it does not reach the target:
+
+Search again → Select another action → Continue
+
+PROBLEM SOLVING AGENT
+
+1
+
+A
+
+/ \\
+
+B C
+
+/ \\ \\
+
+D E F
+
+| Step | Queue | Visited |
+| :-: | :-: | :-: |
+| Start | A | — |
+| 1 | B, C | A |
+| 2 | C, D, E | A, B |
+| 3 | D, E, F | A, B, C |
+| 4 | E, F | A, B, C, D |
+| 5 | F | A, B, C, D, E |
+| 6 | Empty | A, B, C, D, E, F |
+
+Real-Life Example
+
+Imagine students standing in a line of rooms:
+
+Teacher → Room 1, Room 2 → Room 3, Room 4, Room 5
+
+BFS checks all rooms at the current level first,
+
+then moves to the next level.
+
+Easy definition to remember:
+
+BFS = Visit level by level using a Queue.
+
+Teacher
+
+A
+
+/ \\
+
+Room B Room C
+
+/ \\ \\
+
+D E Room F
+
+Step-by-Step BFS
+
+Starting point: A (Teacher)
+
+Step 1: Visit A
+→ Queue: A
+
+Step 2: Visit A's nearby rooms
+→ B, C
+
+Step 3: Visit B's nearby rooms
+→ D, E
+
+Step 4: Visit C's nearby room
+→ F
+
+Final BFS Order
+
+A → B → C → D → E → F
+
+| Step | Remove from Queue | Add to Queue | Queue After Step |
+| :-: | :-: | :-: | :-: |
+| 1 | A | B, C | B, C |
+| 2 | B | D, E | C, D, E |
+| 3 | C | F | D, E, F |
+| 4 | D | — | E, F |
+| 5 | E | — | F |
+| 6 | F | — | Empty |
+
+A robot starts in Room A and wants to find a lost student in Room H. The robot uses BFS and always checks rooms from left to right. It cannot visit any room more than once. Given the following map, determine the order in which the robot searches the rooms and identify the shortest path from A to H.
+
+Universal
+
+x is smaller then

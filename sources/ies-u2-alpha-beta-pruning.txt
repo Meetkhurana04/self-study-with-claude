@@ -1,0 +1,60 @@
+SOURCE: alpha beta pruning.pptx | https://drive.google.com/file/d/1rgouioZi5OhnW29DJdEwKO-9GQO8O52g/view?usp=drivesdk
+
+# index.html
+
+Presentation of AI topic Alpha-Beta prunning
+
+
+
+
+PRESENTATION TOPIC:
+
+ALPHA-BETA PRUNING
+
+
+
+Contents:
+
+What is Alpha-Beta?
+
+Why we use Alpha-Beta pruning?
+
+What happened for reducing the time limit?
+
+Advantages
+
+What is Alpha and Beta in it?
+
+What is Alpha? What is Beta?
+
+Alpha Beta pruning (overview)
+
+What is Alpha Beta?
+
+Alpha Beta pruning is advanced part of minimax.
+
+It is anything but another calculation. We consider it an enhancement strategies for minimax calculation.
+
+Why we use Alpha Beta pruning?
+
+Because which time limit we required or have to solve a problem of minimax it will reduce the time.
+
+What happened for reducing the time limit?
+
+It lessen the calculation time, enable us to look a lot quicker.
+
+It cut off branches in the amusement tree which require not be looked (In diversion tree we go to more profound dimension for looking through an esteem)
+
+Advantages:
+
+The principle advantage is that when we influence a diversion tree then it to can remove those branches that we have no need (So we have no compelling reason to go at that dimension to fathom it)
+
+Because we have better move to go there.
+
+What is Alpha ? What is Beta?
+
+Alpha is the best value that maximizer currently can guarantee at that level or above.
+
+Beta is the best value that minimizer currently can guarantee at that level or above.
+
+ALPHA-BETA PRUNING (Overview):

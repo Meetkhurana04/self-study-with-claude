@@ -1,0 +1,21 @@
+Cyber Security Threats (PEC-IV-IOT-701), Gurugram University, B.Tech VII CSE(AIML). Pasted by Meet, 17 Dec 2026 (official).
+
+UNIT - I
+Introduction: Security threats - Sources of security threats- Motives - Target Assets and
+vulnerabilities – Consequences of threats- E-mail threats - Web-threats - Intruders and Hackers,
+Insider threats, Cyber crimes. Network Threats: Active/ Passive – Interference – Interception –
+Impersonation – Worms –Virus – Spam's – Ad ware - Spy ware – Trojans and covert channels –
+Backdoors – Bots – IP, Spoofing - ARP spoofing - Session Hijacking - Sabotage-Internal treats
+Environmental threats - Threats to Server security.
+UNIT - II
+Security Threat Management: Risk Assessment - Forensic Analysis - Security threat correlation
+–Threat awareness - Vulnerability sources and assessment- Vulnerability assessment tools –Threat
+identification - Threat Analysis - Threat Modelling - Model for Information Security Planning.
+UNIT - III
+Security Elements: Authorization and Authentication - types, policies and techniques – Security
+certification - Security monitoring and Auditing - Security Requirements Specifications – Security
+Policies and Procedures, Firewalls, IDS, Log Files, Honey Pots
+UNIT - IV
+Access control, Trusted Computing and multilevel security - Security models, Trusted Systems,
+Software security issues, Physical and infrastructure security, Human factors – Security awareness,
+training, Email and Internet use policies.
